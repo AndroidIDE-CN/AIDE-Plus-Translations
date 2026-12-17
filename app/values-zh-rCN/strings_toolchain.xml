@@ -3,7 +3,7 @@
     <string name="toolchain_title">工具链管理</string>
     <string name="toolchain_version_count">%1$s · %2$d 个可选项</string>
     <string name="toolchain_summary">Android SDK 平台、NDK、CMake 与 Kotlin 编译器集中管理</string>
-    <string name="toolchain_intro">按需安装不同版本。CMake 项目使用项目配置中的版本；传统 ndk-build 使用下方选定的 NDK。CMake 3.31 需要高于 r24 的 NDK。</string>
+    <string name="toolchain_intro">按需安装可在 Android 上运行的 NDK、CMake、SDK 构建工具与 LLVM。项目里写了版本就用项目的；没写时 CMake 构建用“默认版本与用途”里选的版本，传统 ndk-build 用为它选定的 NDK。CMake 3.31 需要高于 r24 的 NDK。</string>
     <string name="toolchain_select_ndk">选择 NDK 版本</string>
     <string name="toolchain_select_cmake">选择 CMake 版本</string>
     <string name="toolchain_download">下载并安装</string>
@@ -50,7 +50,7 @@
     <string name="toolchain_arm64_only">这些工具包仅支持 ARM64 Android 设备。</string>
     <string name="toolchain_requires_api">需要 Android API %1$d 或更高版本</string>
     <string name="toolchain_sources">来源与许可</string>
-    <string name="toolchain_sources_info">下载清单仅收集自 MrIkso/AndroidIDE-NDK 与 ZeroAicy/AIDE-Ndk-Install，包括它们安装脚本明确引用的第三方资产。标签注明实际托管仓库，每个条目记录来源脚本或发布位置。清单外已安装的旧版本仍可使用（含 OLLVM）；当前不提供 OLLVM 下载。\n\nhttps://github.com/MrIkso/AndroidIDE-NDK\nhttps://github.com/ZeroAicy/AIDE-Ndk-Install\n\n安装适配：ZeroAicy/AIDE-Ndk-Install（AGPL-3.0），原安装脚本作者 MrIkso。安装包原许可文件及 assets/toolchains 中的上游许可保留。下载经 SHA-256 校验，各版本独立目录，不覆盖已安装工具链。</string>
+    <string name="toolchain_sources_info">AndroidIDE-CN 按上游版本号构建并发布工具链。目录在后台刷新，无法访问的仓库使用内置清单。标记为“旧来源”的已安装工具链和默认选择会保留。\n\nhttps://github.com/AndroidIDE-CN/AIDE-Plus-NDK\nhttps://github.com/AndroidIDE-CN/AIDE-Plus-CMake\nhttps://github.com/AndroidIDE-CN/AIDE-Plus-SDK\nhttps://github.com/AndroidIDE-CN/AIDE-Plus-LLVM\n\n安装适配：ZeroAicy/AIDE-Ndk-Install（AGPL-3.0），原安装脚本作者 MrIkso。安装包原许可文件及 assets/toolchains 中的上游许可保留。下载经 SHA-256 校验，各版本独立目录，不覆盖已安装工具链。</string>
     <string name="toolchain_kotlin_missing">未安装。请在工具链管理中下载 kotlinc 或从文件安装，安装前无法编译 .kt 文件。</string>
     <string name="toolchain_status_heading">状态</string>
     <string name="toolchain_search_versions">搜索版本</string>
@@ -59,7 +59,7 @@
     <string name="toolchain_sdk_summary_ready">%1$s · 项目 compileSdk %2$s 已下载</string>
     <string name="toolchain_sdk_summary_missing">%1$s · 项目 compileSdk %2$s 未下载</string>
     <string name="toolchain_shared_title">使用主包的 NDK / CMake</string>
-    <string name="toolchain_shared_on">已开启：使用 %1$s 安装的 NDK 与 CMake，在此安装或删除会作用于主包</string>
+    <string name="toolchain_shared_on">已开启：聚合本包与 %1$s 的 NDK / CMake 资源，在此安装或删除仍作用于主包</string>
     <string name="toolchain_shared_off">已关闭：使用本应用自己的 NDK 与 CMake</string>
     <string name="toolchain_shared_not_installed">未安装主包 %1$s，使用本应用自己的 NDK 与 CMake</string>
     <string name="toolchain_shared_different_user">主包 %1$s 签名不同，无法共享，使用本应用自己的 NDK 与 CMake</string>
@@ -111,7 +111,7 @@
     <string name="toolchain_package_summary">%1$s · %2$s</string>
     <string name="toolchain_package_info">版本：%1$s\n\nURL：%2$s\n\nSHA-256：%3$s\n\n压缩包根目录：%4$s\n解压大小：%5$s\n\n来源：%6$s\n\n安装目录：%7$s</string>
     <string name="toolchain_local_title">%1$s %2$s</string>
-    <string name="toolchain_local_source">本地目录 · 不在下载目录中</string>
+    <string name="toolchain_local_source">本地工具链资源</string>
     <string name="toolchain_download_storage">下载与存储</string>
     <string name="toolchain_no_matches">没有匹配的版本，请调整搜索或筛选。</string>
     <string name="toolchain_compat_warning">当前 ndk-build NDK 未安装或不兼容。请安装或启用兼容的 NDK；CMake 构建仍使用项目配置的版本。</string>
@@ -125,4 +125,25 @@
     <string name="toolchain_command_timeout">命令超时：%1$s</string>
     <string name="toolchain_check_failed">工具检查失败（退出码 %1$d）：%2$s</string>
     <string name="toolchain_unknown_version">未知工具链版本。</string>
+    <string name="toolchain_build_default">本地默认 · CMake 构建</string>
+    <string name="toolchain_build_defaults">本地 CMake 默认资源（按环境优先级及项目版本选择）\nNDK：%1$s\nCMake / Ninja：%2$s</string>
+    <string name="toolchain_source_order">构建环境优先级</string>
+    <string name="toolchain_source_local">本地环境 · 主包与本包</string>
+    <string name="toolchain_source_main">主包</string>
+    <string name="toolchain_source_own">本包</string>
+    <string name="toolchain_provider_source">Shell 提供者 · %1$s</string>
+    <string name="toolchain_local_boundary">主包与本包属于同一执行环境，可交叉使用工具。优先使用项目指定版本；缺版时使用本环境可用的最新默认版本。</string>
+    <string name="toolchain_provider_boundary">通过 Shell 提供者 API 发现并执行工具，连接方式由提供者决定。NDK、CMake 与 Ninja 均在本环境内使用。优先使用项目指定版本；缺版时用“默认版本与用途”里为本环境选的版本，再是本环境可用的最新版本。项目与产物须共享可见；路径映射不会同步文件。</string>
+    <string name="toolchain_provider_failed">探测失败 · 点按查看详情</string>
+    <string name="toolchain_provider_no_sdk">未设置 ANDROID_HOME</string>
+    <string name="toolchain_provider_count">%1$d 项可用工具链</string>
+    <string name="toolchain_source_position">%1$d · %2$s</string>
+    <string name="toolchain_source_up">提高环境优先级</string>
+    <string name="toolchain_source_down">降低环境优先级</string>
+    <string name="toolchain_provider_refresh">刷新提供者工具链</string>
+    <string name="toolchain_environment_policy">构建按优先级选择工具齐全的环境。在选定环境内优先使用项目指定版本，缺版时使用可用默认版本。不同 Shell 环境之间不混用工具。传统 ndk-build 使用已启用的本地 NDK。CMake 3.31 需要高于 r24 的 NDK。</string>
+    <string name="toolchain_source_priority">优先级 %1$d</string>
+    <string name="toolchain_source_state">%1$s · %2$s</string>
+    <string name="toolchain_provider_environment">%1$s · %2$s（%3$s）</string>
+    <string name="toolchain_provider_pending">尚未探测</string>
 </resources>

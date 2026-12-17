@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="editor_action_running">正在运行 %1$s…</string>
+    <string name="editor_action_failed">%1$s 出错</string>
+    <string name="editor_action_text_changed">%1$s 运行期间文字改过了，结果没有写回。</string>
+    <string name="main_menu_plugin_actions">插件</string>
+</resources>

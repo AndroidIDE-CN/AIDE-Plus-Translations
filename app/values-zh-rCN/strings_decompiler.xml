@@ -5,4 +5,6 @@
     <string name="decompiler_show_source_title">查看 class 时显示反编译源码</string>
     <string name="decompiler_show_source_summary">打开 .class 文件和没有源代码的库类时显示反编译出的 Java 源码（只读）；关闭时显示类结构概要</string>
     <string name="decompiler_engine_title">反编译引擎</string>
+    <string name="decompiler_vineflower_missing_message">安装 Vineflower 插件即可使用此引擎。</string>
+    <string name="decompiler_vineflower_install">安装插件</string>
 </resources>

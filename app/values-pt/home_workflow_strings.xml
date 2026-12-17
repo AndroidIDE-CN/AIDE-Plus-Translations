@@ -27,6 +27,9 @@
     <string name="hw_template_library">Biblioteca Android</string>
     <string name="hw_template_ndk">Aplicativo Android · NDK</string>
     <string name="hw_git_branch">Git: %1$s</string>
+    <string name="hw_continue_project">Continuar</string>
+    <string name="hw_last_opened">Última abertura: %1$s</string>
+    <string name="hw_type_branch">%1$s · %2$s</string>
     <string name="hw_branches">Todas as ramificações</string>
     <string name="hw_branch_search">Pesquisar ramificações</string>
     <string name="hw_branch_scope">Ramificações locais e de rastreamento remoto. Consulte o remoto para ver as ainda não obtidas. A visualização não altera o repositório.</string>

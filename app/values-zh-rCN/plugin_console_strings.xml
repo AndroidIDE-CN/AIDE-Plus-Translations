@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="plugin_console_waiting">等待输入</string>
+    <string name="plugin_console_missing">这个控制台已不可用（插件已停用或卸载）。</string>
+    <string name="plugin_console_new_session">新会话</string>
+</resources>

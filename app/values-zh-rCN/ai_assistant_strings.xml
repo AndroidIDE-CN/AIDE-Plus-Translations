@@ -146,4 +146,23 @@
     <string name="ai_voice_input">语音输入</string>
     <string name="ai_voice_prompt">说出你想改什么</string>
     <string name="ai_voice_unavailable">这台设备没有语音识别。</string>
+    <string name="ai_rotation_title">轮询</string>
+    <string name="ai_rotation_note">依次使用几个已保存的配置。上下文窗口按其中最小的一个计算。</string>
+    <string name="ai_rotation_off">关闭</string>
+    <string name="ai_rotation_round_robin">每条消息轮流</string>
+    <string name="ai_rotation_failover">出错时切换</string>
+    <string name="ai_rotation_off_note">只用当前的模型设置。</string>
+    <string name="ai_rotation_round_robin_note">每发一条新消息就换下一个配置。请求失败且还没收到文字时（限流、额度用完、密钥无效、服务器或网络错误），由下一个配置接着发。</string>
+    <string name="ai_rotation_failover_note">总是先用第一个配置；请求失败时（限流、额度用完、密钥无效、服务器或网络错误）才换下一个。</string>
+    <string name="ai_rotation_need_two">至少保存两个配置才能轮询。</string>
+    <string name="ai_rotation_pick_two">请在下面至少打开两个配置。</string>
+    <string name="ai_rotation_chip">轮询（%1$d）</string>
+    <string name="ai_rotation_turned_off">已切换到 %1$s，轮询已关闭。</string>
+    <string name="ai_agent_save_as">另存为配置…</string>
+    <string name="ai_context_fixed_note">说明和工具定义约占窗口的 %1$d%%，压缩缩不掉这部分。可以关掉用不到的 MCP 服务器或工具，或在模型设置里调大上下文窗口。</string>
+    <string name="ai_context_reserved">每次请求最多给回复留 %1$d tokens。</string>
+    <string name="ai_context_window_detected">服务商说这个模型的窗口是 %1$d tokens，比设置里的 %2$d 小；本对话按小的算。可在模型设置里改成这个值，下次就不会先被拒一次。</string>
+    <plurals name="ai_rotation_profiles">
+        <item quantity="other">%1$d 个配置</item>
+    </plurals>
 </resources>

@@ -49,4 +49,19 @@
     <string name="logcat_ui_rule_level">Linha %1$d: nível desconhecido %2$s</string>
     <string name="logcat_ui_rule_field">Linha %1$d: campo desconhecido %2$s</string>
     <string name="logcat_ui_rule_quote">Linha %1$d: aspas não fechadas</string>
+    <string name="logcat_settings_category">LogCat</string>
+    <string name="logcat_visible_lines_title">Linhas mostradas no LogCat</string>
+    <string name="logcat_visible_lines_summary">As %1$s linhas mais recentes que correspondem ao filtro</string>
+    <string name="logcat_search_hint_query">Pesquisar, ou tag:, package:mine, level:, is:crash …</string>
+    <string name="logcat_search_problem">Consulta não entendida (%1$s); pesquisando o texto como está</string>
+    <string name="logcat_last_crash">Última falha</string>
+    <string name="logcat_no_crash">Nenhuma falha no log guardado</string>
+    <string name="logcat_copy_crash">Copiar</string>
+    <string name="logcat_ask_ai">Perguntar à IA</string>
+    <string name="logcat_ask_ai_prompt">Meu app falhou. Explique a causa e como corrigir:\n\n%1$s</string>
+    <string name="logcat_export">Salvar em arquivo</string>
+    <string name="logcat_share">Compartilhar</string>
+    <string name="logcat_exported">%1$d linhas salvas em %2$s</string>
+    <string name="logcat_export_failed">Não foi possível salvar o log: %1$s</string>
+    <string name="logcat_nothing_to_export">Nenhuma linha corresponde ao filtro</string>
 </resources>

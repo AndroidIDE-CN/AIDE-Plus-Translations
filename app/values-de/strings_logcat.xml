@@ -74,4 +74,19 @@
     <string name="project_logging_removed">liblog wurde aus dem Projekt entfernt.</string>
     <string name="project_logging_kept">liblog wurde aus dem Projekt entfernt. Von dir geändert oder hinzugefügt und daher behalten:\n%1$s</string>
     <string name="project_logging_failed">liblog konnte nicht entfernt werden: %1$s</string>
+    <string name="logcat_settings_category">LogCat</string>
+    <string name="logcat_visible_lines_title">In LogCat angezeigte Zeilen</string>
+    <string name="logcat_visible_lines_summary">Die neuesten %1$s Zeilen, die zum Filter passen</string>
+    <string name="logcat_search_hint_query">Suchen oder tag:, package:mine, level:, is:crash …</string>
+    <string name="logcat_search_problem">Abfrage nicht verstanden (%1$s); es wird nach dem Text gesucht</string>
+    <string name="logcat_last_crash">Letzter Absturz</string>
+    <string name="logcat_no_crash">Kein Absturz im aufbewahrten Log</string>
+    <string name="logcat_copy_crash">Kopieren</string>
+    <string name="logcat_ask_ai">KI fragen</string>
+    <string name="logcat_ask_ai_prompt">Meine App ist abgestürzt. Erkläre die Ursache und wie ich sie behebe:\n\n%1$s</string>
+    <string name="logcat_export">In Datei speichern</string>
+    <string name="logcat_share">Teilen</string>
+    <string name="logcat_exported">%1$d Zeilen in %2$s gespeichert</string>
+    <string name="logcat_export_failed">Log konnte nicht gespeichert werden: %1$s</string>
+    <string name="logcat_nothing_to_export">Keine Zeilen passen zum Filter</string>
 </resources>

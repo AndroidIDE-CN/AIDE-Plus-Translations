@@ -14,6 +14,10 @@
     <string name="app_update_download_title">更新到 AIDE+ %1$s</string>
     <string name="app_update_metered">当前网络按流量计费，安装包约 %1$s，现在下载吗？</string>
     <string name="app_update_size_unknown">大小未知</string>
+    <string name="app_update_source">下载来源</string>
+    <string name="app_update_source_direct">直连 GitHub</string>
+    <string name="app_update_source_mirror">GitHub 代理（%1$s）</string>
+    <string name="app_update_source_configure">配置代理</string>
     <string name="app_update_download">下载</string>
     <string name="app_update_downloading">正在下载…</string>
     <string name="app_update_download_progress">%1$s / %2$s</string>

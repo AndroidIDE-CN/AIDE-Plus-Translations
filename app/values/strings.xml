@@ -34,6 +34,8 @@
     <string name="command_find_implementations">Find implementations</string>
     <string name="preference_title_cpp_language_server">C/C++ language server</string>
     <string name="preference_summary_cpp_language_server">Choose the language server for C/C++ code: clangd (default, uses the installed NDK) or clice (installed separately, background index and clang-tidy). clangd is used while clice is not installed.</string>
+    <string name="preference_title_cpp_project_compile_commands">Write compile_commands.json into the project</string>
+    <string name="preference_summary_cpp_project_compile_commands">When the built-in C/C++ language server sets up a module, also write its compilation database into the project (module folder, or the root of an ndk-build project) for clangd in the terminal, plugin language servers and the AI assistant. It holds absolute paths of this device; add it to .gitignore.</string>
     <string name="cpp_server_rename_not_ready">The C/C++ language server is not ready yet. Try again in a moment.</string>
     <string name="cpp_server_rename_select_symbol">Select a symbol to rename.</string>
     <string name="cpp_server_rename_failed">Could not rename this symbol.</string>

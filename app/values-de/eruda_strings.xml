@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="eruda_ui_terms">
+        <item>Konsole</item>
+        <item>Elemente</item>
+        <item>Netzwerk</item>
+        <item>Ressourcen</item>
+        <item>Quellen</item>
+        <item>Info</item>
+        <item>Snippets</item>
+        <item>Einstellungen</item>
+        <item>Filtern</item>
+        <item>Alle</item>
+        <item>Warnung</item>
+        <item>Fehler</item>
+        <item>Attribute</item>
+        <item>Stile</item>
+        <item>Event-Listener</item>
+        <item>Berechneter Stil</item>
+        <item>Name</item>
+        <item>Methode</item>
+        <item>Status</item>
+        <item>Typ</item>
+        <item>Größe</item>
+        <item>Zeit</item>
+        <item>Anfrage</item>
+        <item>Antwort</item>
+        <item>Header</item>
+        <item>Anfrage-Header</item>
+        <item>Antwort-Header</item>
+        <item>Vorschau</item>
+        <item>Leer</item>
+        <item>Schlüssel</item>
+        <item>Wert</item>
+        <item>Skript</item>
+        <item>Stylesheet</item>
+        <item>Bild</item>
+        <item>Adresse</item>
+        <item>User-Agent</item>
+        <item>Gerät</item>
+        <item>System</item>
+        <item>Über</item>
+        <item>Dieses Projekt unterstützen</item>
+        <item>Alle Elemente umranden</item>
+        <item>Seite neu laden</item>
+        <item>Text suchen</item>
+        <item>Seite bearbeiten</item>
+        <item>An Bildschirm anpassen</item>
+        <item>Vue-Plugin laden</item>
+        <item>Touches-Plugin laden</item>
+        <item>Timing-Plugin laden</item>
+        <item>Orientation-Plugin laden</item>
+        <item>Monitor-Plugin laden</item>
+        <item>Geolocation-Plugin laden</item>
+        <item>Features-Plugin laden</item>
+        <item>Code-Plugin laden</item>
+        <item>Benchmark-Plugin laden</item>
+        <item>Angegebenen Text auf der Seite hervorheben</item>
+        <item>Bildschirmberührungen anzeigen</item>
+        <item>Leistung und Ressourcen-Timing anzeigen</item>
+        <item>Geolokalisierung testen</item>
+        <item>Orientation-API testen</item>
+        <item>Browser-Funktionserkennung</item>
+        <item>Vue-Devtools</item>
+        <item>Design</item>
+        <item>Transparenz</item>
+        <item>Anzeigegröße</item>
+        <item>Standard wiederherstellen und neu laden</item>
+        <item>Position des Startknopfs merken</item>
+        <item>Eruda-Einstellung ausblenden</item>
+        <item>Konsole übernehmen</item>
+        <item>Zusatzinformationen anzeigen</item>
+        <item>Nicht aufzählbare Eigenschaften anzeigen</item>
+        <item>Getter-Werte lesen</item>
+        <item>Verzögerte Auswertung</item>
+        <item>Globale Fehler abfangen</item>
+        <item>Bei Fehlern automatisch anzeigen</item>
+        <item>Asynchrones Rendern</item>
+        <item>Maximale Anzahl Logs</item>
+        <item>Zeilennummern anzeigen</item>
+        <item>Event-Listener erfassen</item>
+        <item>Elemente automatisch aktualisieren</item>
+        <item>Systemeinstellung</item>
+        <item>Hell</item>
+        <item>Dunkel</item>
+        <item>Abbrechen</item>
+        <item>Ausführen</item>
+        <item>Text eingeben</item>
+        <item>Kopiert</item>
+        <item>Aktualisiert</item>
+    </string-array>
+    <string name="eruda_page_access_title">Webseiten dürfen Eruda verwenden</string>
+    <string name="eruda_page_access_summary">Aus blendet window.eruda aus und verwendet ein geschlossenes Shadow DOM für das Panel. Nur für vertrauenswürdige Seiten aktivieren, die Eruda aufrufen müssen. Danach die Vorschau neu laden. Dies ist keine Sicherheits-Sandbox.</string>
+</resources>

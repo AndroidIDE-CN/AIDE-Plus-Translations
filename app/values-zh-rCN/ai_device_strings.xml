@@ -23,6 +23,7 @@
     <string name="device_root_title">以 root 身份操控手机？</string>
     <string name="device_root_message">使用 root 时，AI 会以超级用户身份执行 input、uiautomator 等命令。每个操控手机的工具默认仍会先征求你同意；但如果把这些工具改成自动执行，模型的一次误判就可能点到任何东西、修改系统设置、发送消息或删除数据，而且 root 会绕过 Android 平时的保护。\n\n只在你自己掌控的设备上启用，保持“每次确认”，并留意 AI 的每一步操作。随时可以在这里关闭。</string>
     <string name="device_approval_warning">此操作作用于整台手机，而不只是当前项目：它能在任何应用里点按、输入和打开应用。允许前请看清当前屏幕与目标；不是你要求的付款、转账、安全设置修改或发送消息，一律不要允许。</string>
+    <string name="device_approve_scope_session">“本次对话允许”后，这次对话里的操控手机操作（点按、滑动、输入、按键、打开应用）都不再询问，新对话会重新询问。</string>
     <string name="device_root_confirm">确认启用</string>
     <string name="device_root_confirm_wait">确认启用（%1$d 秒）</string>
 </resources>

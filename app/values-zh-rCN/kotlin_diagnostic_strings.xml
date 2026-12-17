@@ -21,6 +21,8 @@
     <string name="kotlin_diagnostic_suspend_context_advice">从协程或另一个 suspend 函数中调用；Compose 中的副作用应放在合适的 effect 中，例如 LaunchedEffect。</string>
     <string name="kotlin_diagnostic_unsafe_call">调用对象可能为 null</string>
     <string name="kotlin_diagnostic_unsafe_call_advice">先判断 null 或使用安全调用（?.）；不能保证非空时，不要直接使用 !!。</string>
+    <string name="kotlin_diagnostic_language_version">需要 Kotlin %1$s 语言支持</string>
+    <string name="kotlin_diagnostic_language_version_advice">请在工具链管理器中选择或下载 Kotlin %1$s，或在已安装的组件中启用所需语言特性。</string>
     <string name="kotlin_diagnostic_other_advice">请结合下方完整诊断查看具体原因；原文已保留，可复制排查。</string>
     <string name="kotlin_diagnostic_unknown">Kotlin 编译器诊断</string>
 </resources>

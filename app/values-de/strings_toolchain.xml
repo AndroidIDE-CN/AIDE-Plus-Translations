@@ -26,7 +26,7 @@
     <string name="toolchain_package_summary">%1$s · %2$s</string>
     <string name="toolchain_package_info">Version: %1$s\n\nURL: %2$s\n\nSHA-256: %3$s\n\nArchivwurzel: %4$s\nEntpackte Größe: %5$s\n\nQuelle: %6$s\n\nInstallationsordner: %7$s</string>
     <string name="toolchain_local_title">%1$s %2$s</string>
-    <string name="toolchain_local_source">Lokaler Ordner · nicht im Katalog</string>
+    <string name="toolchain_local_source">Lokale Toolchain-Ressource</string>
     <string name="toolchain_download_storage">Download und Speicher</string>
     <string name="toolchain_no_matches">Keine passenden Versionen. Suche oder Filter ändern.</string>
     <string name="toolchain_compat_warning">Das aktive ndk-build-NDK fehlt oder ist inkompatibel. Ein kompatibles NDK installieren oder aktivieren; CMake verwendet weiterhin die im Projekt konfigurierte Version.</string>
@@ -40,4 +40,25 @@
     <string name="toolchain_command_timeout">Zeitüberschreitung beim Befehl: %1$s</string>
     <string name="toolchain_check_failed">Werkzeugprüfung fehlgeschlagen (Exit %1$d): %2$s</string>
     <string name="toolchain_unknown_version">Unbekannte Toolchain-Version.</string>
+    <string name="toolchain_build_default">Lokaler Standard · CMake</string>
+    <string name="toolchain_build_defaults">Lokale CMake-Standardwerkzeuge (Umgebungspriorität und Projektversionen gelten)\nNDK: %1$s\nCMake / Ninja: %2$s</string>
+    <string name="toolchain_source_order">Priorität der Build-Umgebungen</string>
+    <string name="toolchain_source_local">Lokale Umgebung · Haupt-App + diese App</string>
+    <string name="toolchain_source_main">Haupt-App</string>
+    <string name="toolchain_source_own">Diese App</string>
+    <string name="toolchain_provider_source">Shell-Anbieter · %1$s</string>
+    <string name="toolchain_local_boundary">Haupt-App und diese App teilen eine Ausführungsumgebung. Projektversionen werden bevorzugt; fehlende Versionen werden durch die neuesten verfügbaren Standardversionen dieser Umgebung ersetzt.</string>
+    <string name="toolchain_provider_boundary">Werkzeuge werden über die Shell-Anbieter-API gefunden und ausgeführt; der Anbieter bestimmt die Verbindung. NDK, CMake und Ninja bleiben in dieser Umgebung. Projektversionen werden bevorzugt; fehlende Versionen werden durch die unter „Standardversionen“ für diese Umgebung gewählte, sonst durch die neueste verfügbare ersetzt. Projekt und Ausgaben müssen gemeinsam zugänglich sein; die Pfadzuordnung synchronisiert keine Dateien.</string>
+    <string name="toolchain_provider_failed">Erkennung fehlgeschlagen · Details anzeigen</string>
+    <string name="toolchain_provider_no_sdk">ANDROID_HOME ist nicht gesetzt</string>
+    <string name="toolchain_provider_count">%1$d nutzbare Werkzeugketten</string>
+    <string name="toolchain_source_position">%1$d · %2$s</string>
+    <string name="toolchain_source_up">Umgebung nach oben</string>
+    <string name="toolchain_source_down">Umgebung nach unten</string>
+    <string name="toolchain_provider_refresh">Anbieter-Werkzeugketten aktualisieren</string>
+    <string name="toolchain_environment_policy">Der Build wählt die erste vollständige Umgebung nach Priorität. Darin werden Projektversionen bevorzugt; fehlende Versionen werden durch verfügbare Standardversionen ersetzt. Werkzeuge aus verschiedenen Shell-Umgebungen werden nicht kombiniert. ndk-build verwendet das aktivierte lokale NDK. CMake 3.31 benötigt ein NDK neuer als r24.</string>
+    <string name="toolchain_source_priority">Priorität %1$d</string>
+    <string name="toolchain_source_state">%1$s · %2$s</string>
+    <string name="toolchain_provider_environment">%1$s · %2$s (%3$s)</string>
+    <string name="toolchain_provider_pending">Noch nicht geprüft</string>
 </resources>

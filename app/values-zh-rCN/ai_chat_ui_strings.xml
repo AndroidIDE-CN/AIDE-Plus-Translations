@@ -47,7 +47,7 @@
     <string name="ai_stop_empty">模型返回了空回复</string>
     <string name="ai_stop_filtered">回复被服务商拦截</string>
     <string name="ai_stop_context">对话超出了上下文上限</string>
-    <string name="ai_stop_context_detail">压缩对话后再继续，或换一个上下文更大的模型。</string>
+    <string name="ai_stop_context_detail">压缩对话后再继续、开一个新对话，或换一个上下文更大的模型。</string>
     <string name="ai_stop_scope">工程或对话已切换，本轮已停止</string>
     <string name="ai_stop_interrupted">本轮进行中应用被关闭</string>
     <string name="ai_stop_error_network">连不上服务商</string>

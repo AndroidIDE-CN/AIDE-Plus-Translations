@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="lua_debug_title">Lua debugger</string>
+    <string name="lua_debug_action">Debug (LuaJ)</string>
+    <string name="lua_debug_failed">Failed: %1$s</string>
+    <string name="lua_debug_output">Output</string>
+    <string name="lua_debug_input_hint">Input (sent to io.read)</string>
+    <string name="lua_debug_send">Send</string>
+    <string name="lua_debug_luaj_note">Runs in LuaJ (Lua 5.2): no C modules, and some Lua 5.3/5.4 syntax is not supported. Breakpoints set in the editor gutter are used.</string>
+    <string name="lua_debug_running_hint">Running… Set breakpoints in the editor gutter of .lua files; use Pause to stop at the next line.</string>
+    <string name="lua_debug_ended">Finished</string>
+    <string name="lua_debug_stopped">Stopped</string>
+    <string name="lua_debug_paused">Paused at %1$s:%2$d (%3$s)</string>
+    <string name="lua_debug_frame">%1$s · %2$s:%3$d</string>
+    <string name="lua_debug_variable">%1$s · %2$s</string>
+    <string name="lua_debug_copied">Copied</string>
+    <string name="lua_debug_restart">Run again</string>
+    <string name="lua_debug_open_editor">Open in editor</string>
+    <string name="lua_debug_expression_hint">Lua expression, e.g. t.name or #list</string>
+</resources>

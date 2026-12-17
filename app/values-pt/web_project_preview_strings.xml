@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="web_project_preview_title">Pré-visualização do projeto Web…</string>
+    <string name="web_project_preview_message">Inicie primeiro o servidor de desenvolvimento no terminal. Abra o endereço HTTP(S) no editor ou numa página separada.</string>
+    <string name="web_project_preview_inline">Pré-visualizar no editor</string>
+    <string name="web_project_preview_address">Alterar endereço do servidor…</string>
+    <string name="web_project_preview_external">Abrir num navegador externo</string>
+    <string name="web_project_preview_failed">Não foi possível carregar %1$s. Verifique o servidor e o endereço e atualize a página.</string>
+    <string name="web_project_preview_unavailable">Execute o projeto ou abra novamente a pré-visualização web no painel de compilação.</string>
+</resources>

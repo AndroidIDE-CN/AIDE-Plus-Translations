@@ -29,6 +29,9 @@
     <string name="ps_lsp_restart_note">Saving or restoring the defaults restarts this language server.</string>
     <string name="ps_lsp_command">Executable</string>
     <string name="ps_lsp_command_default">Empty uses the declared one: %1$s</string>
+    <string name="ps_lsp_replace_args">Replace all default arguments</string>
+    <string name="ps_lsp_custom_args">All arguments</string>
+    <string name="ps_lsp_custom_args_help">Replaces the defaults (%1$s). Leave blank for no arguments. Quote arguments that contain spaces.</string>
     <string name="ps_lsp_args">Extra arguments</string>
     <string name="ps_lsp_args_help">Added after the declared arguments (%1$s); quote arguments that contain spaces</string>
     <string name="ps_lsp_env">Environment variables</string>
@@ -45,7 +48,7 @@
     <string name="ps_invalid_text_too_long">The text is longer than %1$d characters or contains a null character</string>
     <string name="ps_invalid_environment">Unknown terminal environment: %1$s</string>
     <string name="ps_invalid_command_lines">The executable must be on a single line</string>
-    <string name="ps_lsp_reset_confirm">Clear the executable, extra arguments, environment variables and terminal environment set here, and restart %1$s?</string>
+    <string name="ps_lsp_reset_confirm">Reset the executable, argument mode, arguments, environment variables and terminal environment, and restart %1$s?</string>
     <string name="editorconfig_follow_title">Follow .editorconfig</string>
     <string name="editorconfig_follow_summary">Indent style, tab width and formatting options from .editorconfig files above the file override these settings</string>
 </resources>

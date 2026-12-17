@@ -3,7 +3,7 @@
     <string name="toolchain_title">Toolchains</string>
     <string name="toolchain_version_count">%1$s · %2$d available options</string>
     <string name="toolchain_summary">Android SDK platforms, NDK, CMake and the Kotlin compiler in one place</string>
-    <string name="toolchain_intro">Install only the versions you need. CMake projects use the versions configured in the project; ndk-build uses the NDK selected below. CMake 3.31 requires NDK newer than r24.</string>
+    <string name="toolchain_intro">Install only the versions you need: NDK, CMake, SDK Build-Tools and LLVM that run on Android. A version set in the project wins; otherwise CMake builds use the defaults chosen under “Defaults &amp; usage”, and ndk-build uses the NDK selected for it. CMake 3.31 requires NDK newer than r24.</string>
     <string name="toolchain_select_ndk">Select NDK version</string>
     <string name="toolchain_select_cmake">Select CMake version</string>
     <string name="toolchain_download">Download and install</string>
@@ -50,7 +50,7 @@
     <string name="toolchain_arm64_only">These packages require an ARM64 Android device.</string>
     <string name="toolchain_requires_api">Requires Android API %1$d or later</string>
     <string name="toolchain_sources">Sources and licenses</string>
-    <string name="toolchain_sources_info">Download catalog: collected only from MrIkso/AndroidIDE-NDK and ZeroAicy/AIDE-Ndk-Install, including third-party assets explicitly referenced by their installation scripts. Labels name the actual hosting repository; each entry records its source script or release. Existing installed versions outside the catalog remain usable, including OLLVM; no OLLVM download is currently offered.\n\nhttps://github.com/MrIkso/AndroidIDE-NDK\nhttps://github.com/ZeroAicy/AIDE-Ndk-Install\n\nInstaller adaptations: ZeroAicy/AIDE-Ndk-Install (AGPL-3.0), originally by MrIkso. Original package licenses and upstream notices in assets/toolchains are retained. Downloads use SHA-256 verification and separate version directories without overwriting installed tools.</string>
+    <string name="toolchain_sources_info">AndroidIDE-CN publishes the packages with upstream version numbers. The catalog refreshes in the background and uses bundled entries if a repository is unavailable. Packages marked as legacy remain installed and keep their defaults.\n\nhttps://github.com/AndroidIDE-CN/AIDE-Plus-NDK\nhttps://github.com/AndroidIDE-CN/AIDE-Plus-CMake\nhttps://github.com/AndroidIDE-CN/AIDE-Plus-SDK\nhttps://github.com/AndroidIDE-CN/AIDE-Plus-LLVM\n\nInstaller adaptations: ZeroAicy/AIDE-Ndk-Install (AGPL-3.0), originally by MrIkso. Original package licenses and upstream notices in assets/toolchains are retained. Downloads use SHA-256 verification and separate version directories without overwriting installed tools.</string>
     <string name="toolchain_kotlin_missing">Not installed. Download kotlinc or install it from a file in toolchain management; .kt files cannot be compiled until then.</string>
     <string name="toolchain_status_heading">Status</string>
     <string name="toolchain_search_versions">Search versions</string>
@@ -59,7 +59,7 @@
     <string name="toolchain_sdk_summary_ready">%1$s · project compileSdk %2$s downloaded</string>
     <string name="toolchain_sdk_summary_missing">%1$s · project compileSdk %2$s not downloaded</string>
     <string name="toolchain_shared_title">Use NDK / CMake of the main app</string>
-    <string name="toolchain_shared_on">On: using the NDK and CMake installed by %1$s. Installing or removing here changes that app\'s copy</string>
+    <string name="toolchain_shared_on">On: combines this app’s NDK and CMake with %1$s. Installing or removing here changes the main app’s copy</string>
     <string name="toolchain_shared_off">Off: this app uses its own NDK and CMake</string>
     <string name="toolchain_shared_not_installed">%1$s is not installed; this app uses its own NDK and CMake</string>
     <string name="toolchain_shared_different_user">%1$s is signed differently and cannot be shared; this app uses its own NDK and CMake</string>
@@ -113,7 +113,7 @@
     <string name="toolchain_package_summary">%1$s · %2$s</string>
     <string name="toolchain_package_info">Version: %1$s\n\nURL: %2$s\n\nSHA-256: %3$s\n\nArchive root: %4$s\nExpanded size: %5$s\n\nSource: %6$s\n\nInstall directory: %7$s</string>
     <string name="toolchain_local_title">%1$s %2$s</string>
-    <string name="toolchain_local_source">Local directory · not in catalog</string>
+    <string name="toolchain_local_source">Local toolchain resource</string>
     <string name="toolchain_download_storage">Download &amp; storage</string>
     <string name="toolchain_no_matches">No matching versions. Change the search or filters.</string>
     <string name="toolchain_compat_warning">The active ndk-build NDK is missing or incompatible. Install or activate a compatible NDK; CMake builds still use the project’s configured version.</string>
@@ -127,4 +127,25 @@
     <string name="toolchain_command_timeout">Command timed out: %1$s</string>
     <string name="toolchain_check_failed">Tool check failed (exit %1$d): %2$s</string>
     <string name="toolchain_unknown_version">Unknown toolchain version.</string>
+    <string name="toolchain_build_default">Local default · CMake builds</string>
+    <string name="toolchain_build_defaults">Local CMake defaults (environment priority and project versions apply)\nNDK: %1$s\nCMake / Ninja: %2$s</string>
+    <string name="toolchain_source_order">Build environment priority</string>
+    <string name="toolchain_source_local">Local environment · main app + this app</string>
+    <string name="toolchain_source_main">Main app</string>
+    <string name="toolchain_source_own">This app</string>
+    <string name="toolchain_provider_source">Shell provider · %1$s</string>
+    <string name="toolchain_local_boundary">The main app and this app share one execution environment. Requested versions are preferred; missing versions use the latest available defaults in this environment.</string>
+    <string name="toolchain_provider_boundary">Tools are discovered and executed through the Shell provider API; the provider determines the connection method. NDK, CMake and Ninja stay in this environment. Requested versions are preferred; missing versions use the version chosen for this environment under Default versions, then its newest one. Project and output files must be shared; path mapping does not synchronize files.</string>
+    <string name="toolchain_provider_failed">Discovery failed · tap for details</string>
+    <string name="toolchain_provider_no_sdk">ANDROID_HOME is not set</string>
+    <string name="toolchain_provider_count">%1$d usable toolchains</string>
+    <string name="toolchain_source_position">%1$d · %2$s</string>
+    <string name="toolchain_source_up">Move environment up</string>
+    <string name="toolchain_source_down">Move environment down</string>
+    <string name="toolchain_provider_refresh">Refresh provider toolchains</string>
+    <string name="toolchain_environment_policy">Builds select the first complete environment in priority order. Requested versions are preferred within that environment; missing versions use its available defaults. Tools never mix across Shell environments. ndk-build uses the activated local NDK. CMake 3.31 requires NDK newer than r24.</string>
+    <string name="toolchain_source_priority">Priority %1$d</string>
+    <string name="toolchain_source_state">%1$s · %2$s</string>
+    <string name="toolchain_provider_environment">%1$s · %2$s (%3$s)</string>
+    <string name="toolchain_provider_pending">Not probed</string>
 </resources>

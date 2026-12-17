@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="gradle_task_no_type">没有写任务类型；AIDE+ 不执行 doFirst / doLast 里的代码。</string>
+    <string name="gradle_task_unknown_type">没有插件提供任务类型 %1$s</string>
+    <string name="gradle_task_conflict">没有运行：它的 dependsOn / finalizedBy 要求在 AIDE+ 的构建顺序里排不开（%1$s）</string>
+    <string name="gradle_task_unresolved">这些设置要运行脚本才知道值，没有用上：%1$s</string>
+    <string name="gradle_task_actions_ignored">AIDE+ 不执行 doFirst / doLast 里的代码</string>
+    <string name="gradle_task_ignored_settings">AIDE+ 不支持，已忽略：%1$s</string>
+    <string name="gradle_task_exec_missing">要写 commandLine 或 executable</string>
+    <string name="gradle_task_exec_exit">命令以退出码 %1$d 结束</string>
+    <string name="gradle_task_outside">不碰工程目录以外的路径：%1$s</string>
+    <string name="gradle_task_copy_missing">要写 from 和 into</string>
+    <string name="gradle_task_missing_source">找不到，已跳过：%1$s</string>
+    <string name="gradle_task_delete_missing">没有要删的：写 delete</string>
+    <plurals name="gradle_task_copied">
+        <item quantity="other">复制了 %1$d 个文件</item>
+    </plurals>
+    <plurals name="gradle_task_deleted">
+        <item quantity="other">删除了 %1$d 项</item>
+    </plurals>
+    <string name="gradle_task_lifecycle_not_run">单独运行：它依赖的构建任务（%1$s）不会运行</string>
+    <string name="gradle_task_run_title">运行 %1$s</string>
+    <string name="build_menu_declared_tasks">build.gradle 里的任务…</string>
+    <string name="gradle_tasks_title">build.gradle 里的任务</string>
+    <string name="gradle_task_in_build">构建时运行</string>
+    <string name="gradle_task_not_in_build">不在构建里</string>
+</resources>

@@ -42,4 +42,5 @@
     <string name="course_pack_removed">Das Plugin, das „%1$s“ bereitstellt, wurde deaktiviert oder entfernt. Das Lektionsprojekt bleibt als normales Projekt geöffnet, dein Fortschritt bleibt erhalten.</string>
     <string name="course_exit">Kurs verlassen</string>
     <string name="course_exited">Kurs verlassen. Dein Fortschritt bleibt erhalten.</string>
+    <string name="course_open_complete">Vollständigen Kurs öffnen</string>
 </resources>

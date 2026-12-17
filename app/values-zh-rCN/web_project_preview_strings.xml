@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="web_project_preview_title">Web 项目预览…</string>
+    <string name="web_project_preview_message">请先在终端启动开发服务器。可在编辑器内预览它的 HTTP(S) 地址，也可打开单独页面。</string>
+    <string name="web_project_preview_inline">在编辑器内预览</string>
+    <string name="web_project_preview_address">修改服务器地址…</string>
+    <string name="web_project_preview_external">用外部浏览器打开</string>
+    <string name="web_project_preview_failed">无法加载 %1$s。请检查服务器和地址，然后刷新。</string>
+    <string name="web_project_preview_unavailable">请运行项目，或从“构建”面板重新打开此项目的预览。</string>
+</resources>

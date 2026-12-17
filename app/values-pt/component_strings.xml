@@ -46,7 +46,7 @@
     <string name="component_switching">Mudando para %1$s %2$s…</string>
     <string name="component_switched">%1$s %2$s agora está em uso</string>
     <string name="component_installed_message">%1$s %2$s está instalado e em uso</string>
-    <string name="component_details">Versão: %1$s\nOrigem: %2$s\nCommit: %3$s\nLicença: %4$s\nRequisitos: %5$s, Android API %6$d ou superior</string>
+    <string name="component_details">Versão do componente: %1$s\nPágina da versão original: %2$s\nCommit: %3$s\nLicença: %4$s\nRequisitos: %5$s, Android API %6$d ou superior</string>
     <string name="component_details_download">Download: %1$s\nSHA-256: %2$s\nTamanho: %3$s, %4$s após a extração</string>
     <string name="component_details_published">Publicado: %1$s</string>
     <string name="component_details_directory">Diretório: %1$s</string>

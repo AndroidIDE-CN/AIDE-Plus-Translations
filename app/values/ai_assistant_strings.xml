@@ -148,4 +148,24 @@
     <string name="ai_voice_input">Dictate</string>
     <string name="ai_voice_prompt">Say what you want changed</string>
     <string name="ai_voice_unavailable">No speech recognition on this device.</string>
+    <string name="ai_rotation_title">Rotation</string>
+    <string name="ai_rotation_note">Use several saved setups one after another. The context window follows the smallest of them.</string>
+    <string name="ai_rotation_off">Off</string>
+    <string name="ai_rotation_round_robin">Take turns</string>
+    <string name="ai_rotation_failover">Fall back on errors</string>
+    <string name="ai_rotation_off_note">Only the current model settings are used.</string>
+    <string name="ai_rotation_round_robin_note">Each new message goes to the next setup. If a request fails before any text arrives (rate limit, used-up quota, invalid key, server or network error), the next setup takes over.</string>
+    <string name="ai_rotation_failover_note">The first setup is always tried first; the next one takes over only when a request fails (rate limit, used-up quota, invalid key, server or network error).</string>
+    <string name="ai_rotation_need_two">Save at least two setups to rotate between them.</string>
+    <string name="ai_rotation_pick_two">Turn on at least two setups below.</string>
+    <string name="ai_rotation_chip">Rotation (%1$d)</string>
+    <string name="ai_rotation_turned_off">Switched to %1$s; rotation is off.</string>
+    <string name="ai_agent_save_as">Save as setup…</string>
+    <string name="ai_context_fixed_note">Instructions and tool definitions take about %1$d%% of the window, and compacting cannot shrink them. Turn off MCP servers or tools you do not need, or raise the context window in the model settings.</string>
+    <string name="ai_context_reserved">Each request keeps up to %1$d tokens free for the reply.</string>
+    <string name="ai_context_window_detected">The service says this model\'s window is %1$d tokens, smaller than the %2$d in your settings; this chat uses the smaller one. Set it in the model settings to avoid the first rejected request next time.</string>
+    <plurals name="ai_rotation_profiles">
+        <item quantity="one">%1$d setup</item>
+        <item quantity="other">%1$d setups</item>
+    </plurals>
 </resources>

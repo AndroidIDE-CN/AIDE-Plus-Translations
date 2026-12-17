@@ -29,6 +29,9 @@
     <string name="ps_lsp_restart_note">Salvar ou restaurar os padrões reinicia este servidor de linguagem.</string>
     <string name="ps_lsp_command">Executável</string>
     <string name="ps_lsp_command_default">Vazio usa o declarado: %1$s</string>
+    <string name="ps_lsp_replace_args">Substituir todos os argumentos padrão</string>
+    <string name="ps_lsp_custom_args">Todos os argumentos</string>
+    <string name="ps_lsp_custom_args_help">Substitui os argumentos padrão (%1$s). Deixe em branco para iniciar sem argumentos. Coloque entre aspas os argumentos com espaços.</string>
     <string name="ps_lsp_args">Argumentos extras</string>
     <string name="ps_lsp_args_help">Adicionados após os argumentos declarados (%1$s); coloque entre aspas os argumentos com espaços</string>
     <string name="ps_lsp_env">Variáveis de ambiente</string>
@@ -45,7 +48,7 @@
     <string name="ps_invalid_text_too_long">O texto tem mais de %1$d caracteres ou contém um caractere nulo</string>
     <string name="ps_invalid_environment">Ambiente de terminal desconhecido: %1$s</string>
     <string name="ps_invalid_command_lines">O executável deve ficar em uma única linha</string>
-    <string name="ps_lsp_reset_confirm">Limpar o executável, os argumentos extras, as variáveis de ambiente e o ambiente de terminal definidos aqui e reiniciar %1$s?</string>
+    <string name="ps_lsp_reset_confirm">Restaurar o executável, o modo de argumentos, os argumentos, as variáveis de ambiente e o ambiente do terminal e reiniciar %1$s?</string>
     <string name="editorconfig_follow_title">Seguir .editorconfig</string>
     <string name="editorconfig_follow_summary">Estilo de recuo, largura da tabulação e opções de formatação dos arquivos .editorconfig acima do arquivo substituem estas configurações</string>
 </resources>

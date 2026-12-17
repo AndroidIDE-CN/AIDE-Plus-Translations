@@ -18,7 +18,7 @@
     <string name="toolchain_package_summary">%1$s · %2$s</string>
     <string name="toolchain_package_info">Versão: %1$s\n\nURL: %2$s\n\nSHA-256: %3$s\n\nRaiz do arquivo: %4$s\nTamanho extraído: %5$s\n\nOrigem: %6$s\n\nPasta de instalação: %7$s</string>
     <string name="toolchain_local_title">%1$s %2$s</string>
-    <string name="toolchain_local_source">Pasta local · fora do catálogo</string>
+    <string name="toolchain_local_source">Recurso local da cadeia de ferramentas</string>
     <string name="toolchain_download_storage">Download e armazenamento</string>
     <string name="toolchain_no_matches">Nenhuma versão encontrada. Altere a pesquisa ou os filtros.</string>
     <string name="toolchain_compat_warning">O NDK ativo para ndk-build está ausente ou é incompatível. Instale ou ative um NDK compatível; o CMake continua a usar a versão configurada no projeto.</string>

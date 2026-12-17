@@ -74,4 +74,19 @@
     <string name="project_logging_removed">liblog was removed from the project.</string>
     <string name="project_logging_kept">liblog was removed from the project. These were changed or added by you and are kept:\n%1$s</string>
     <string name="project_logging_failed">Unable to remove liblog: %1$s</string>
+    <string name="logcat_settings_category">LogCat</string>
+    <string name="logcat_visible_lines_title">Lines shown in LogCat</string>
+    <string name="logcat_visible_lines_summary">The newest %1$s lines that match the filter</string>
+    <string name="logcat_search_hint_query">Search, or tag:, package:mine, level:, is:crash …</string>
+    <string name="logcat_search_problem">Query not understood (%1$s); searching for the text as written</string>
+    <string name="logcat_last_crash">Last crash</string>
+    <string name="logcat_no_crash">No crash in the kept log</string>
+    <string name="logcat_copy_crash">Copy</string>
+    <string name="logcat_ask_ai">Ask AI</string>
+    <string name="logcat_ask_ai_prompt">My app crashed. Explain the cause and how to fix it:\n\n%1$s</string>
+    <string name="logcat_export">Save to file</string>
+    <string name="logcat_share">Share</string>
+    <string name="logcat_exported">Saved %1$d lines to %2$s</string>
+    <string name="logcat_export_failed">Could not save the log: %1$s</string>
+    <string name="logcat_nothing_to_export">No lines match the filter</string>
 </resources>

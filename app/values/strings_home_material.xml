@@ -79,7 +79,7 @@
     <string name="hm_bundle_markdown">Markdown</string>
     <string name="hm_bundle_markdown_desc">Markdown preview, Markdown entries inside archives and GitHub-style extensions: tables, footnotes, alerts, diagrams, math and code highlighting</string>
     <string name="hm_bundle_plist">Property lists (plist)</string>
-    <string name="hm_bundle_plist_desc">Tree view of XML and binary plist files</string>
+    <string name="hm_bundle_plist_desc">Tree view of XML plist files</string>
     <string name="hm_bundle_binary">Android binaries</string>
     <string name="hm_bundle_binary_desc">DEX classes, resources.arsc, binary XML and .so (ELF) sections and symbols</string>
     <string name="hm_bundle_security">Certificates and keystores</string>
@@ -109,7 +109,7 @@
     <string name="hm_lsp_install_third_party">The commands come from the plugin “%1$s”. Read them before installing.</string>
     <string name="hm_lsp_install_run">Install</string>
     <string name="hm_lsp_install_started">Installing in the terminal…</string>
-    <string name="hm_lsp_install_no_package_manager">The language server runs in “%1$s”, which has no package manager. Choose a Termux or Linux environment as the build container in the run menu, then install again.</string>
+    <string name="hm_lsp_install_no_package_manager">The language server runs in “%1$s”, which has no package manager. Choose a Termux or Linux environment as the build container in the build panel, then install again.</string>
     <string name="hm_lsp_install_no_steps">This plugin has no install commands for “%1$s”. Install the server yourself as the plugin\'s README describes.</string>
     <string name="hm_lsp_install_failed">Could not open the terminal: %1$s</string>
     <string name="hm_lsp_details">Language server details</string>

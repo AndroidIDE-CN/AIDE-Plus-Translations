@@ -50,7 +50,7 @@
     <string name="ai_stop_empty">Das Modell hat leer geantwortet</string>
     <string name="ai_stop_filtered">Der Anbieter hat diese Antwort blockiert</string>
     <string name="ai_stop_context">Das Gespräch passt nicht mehr in das Kontextfenster</string>
-    <string name="ai_stop_context_detail">Komprimiere das Gespräch und setze fort, oder wechsle zu einem Modell mit größerem Kontext.</string>
+    <string name="ai_stop_context_detail">Komprimiere das Gespräch und setze fort, beginne einen neuen Chat oder wechsle zu einem Modell mit größerem Kontext.</string>
     <string name="ai_stop_scope">Projekt oder Chat wurde gewechselt, diese Runde wurde gestoppt</string>
     <string name="ai_stop_interrupted">Die App wurde während dieser Runde geschlossen</string>
     <string name="ai_stop_error_network">Anbieter nicht erreichbar</string>

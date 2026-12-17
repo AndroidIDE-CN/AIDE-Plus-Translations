@@ -18,6 +18,8 @@
     <string name="preference_title_keystore_password">设置自定义密钥密码</string>
     <string name="preference_title_cpp_language_server">C/C++ 语言服务器</string>
     <string name="preference_summary_cpp_language_server">选择 C/C++ 代码的语言服务器：clangd（默认，使用已安装的 NDK）或 clice（需安装，后台索引 + clang-tidy）；没安装 clice 时使用 clangd</string>
+    <string name="preference_title_cpp_project_compile_commands">在工程里写出 compile_commands.json</string>
+    <string name="preference_summary_cpp_project_compile_commands">内置 C/C++ 语言服务器配置模块时，同时把编译数据库写到工程里（模块目录；ndk-build 工程为根目录），供终端里的 clangd、插件的语言服务器与 AI 助手使用。文件里是本机的绝对路径，建议加进 .gitignore。</string>
     <string name="course_android_app_basics_7_designer_task">点选画布上的%1$s，用右边缘的“属性”打开属性面板，把 !_android:text_! 改成 %2$s。</string>
     <string name="course_android_app_basics_8_designer_task">点选%1$s，打开右边缘的“属性”，把 !_android:textSize_! 设为 %2$s。</string>
     <string name="course_android_app_basics_9_designer_task">点选%1$s，打开右边缘的“属性”，把 !_android:textSize_! 设为 %2$s。</string>

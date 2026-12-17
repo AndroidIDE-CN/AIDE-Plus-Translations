@@ -27,6 +27,9 @@
     <string name="hw_template_library">Android library</string>
     <string name="hw_template_ndk">Android app · NDK</string>
     <string name="hw_git_branch">Git: %1$s</string>
+    <string name="hw_continue_project">Continue</string>
+    <string name="hw_last_opened">Last opened %1$s</string>
+    <string name="hw_type_branch">%1$s · %2$s</string>
     <string name="hw_branches">All branches</string>
     <string name="hw_branch_search">Search branch names</string>
     <string name="hw_branch_scope">Local and remote-tracking branches. Query the remote to see branches not fetched yet. Viewing never switches or updates the repository.</string>

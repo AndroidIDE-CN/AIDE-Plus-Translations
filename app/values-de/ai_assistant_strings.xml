@@ -148,4 +148,24 @@
     <string name="ai_voice_input">Diktieren</string>
     <string name="ai_voice_prompt">Sag, was geändert werden soll</string>
     <string name="ai_voice_unavailable">Auf diesem Gerät gibt es keine Spracherkennung.</string>
+    <string name="ai_rotation_title">Rotation</string>
+    <string name="ai_rotation_note">Mehrere gespeicherte Profile nacheinander verwenden. Das Kontextfenster richtet sich nach dem kleinsten.</string>
+    <string name="ai_rotation_off">Aus</string>
+    <string name="ai_rotation_round_robin">Abwechselnd</string>
+    <string name="ai_rotation_failover">Bei Fehlern wechseln</string>
+    <string name="ai_rotation_off_note">Es werden nur die aktuellen Modelleinstellungen verwendet.</string>
+    <string name="ai_rotation_round_robin_note">Jede neue Nachricht geht an das nächste Profil. Schlägt eine Anfrage fehl, bevor Text ankommt (Ratenlimit, aufgebrauchtes Kontingent, ungültiger Schlüssel, Server- oder Netzwerkfehler), übernimmt das nächste.</string>
+    <string name="ai_rotation_failover_note">Zuerst wird immer das erste Profil versucht; das nächste übernimmt nur, wenn eine Anfrage fehlschlägt (Ratenlimit, aufgebrauchtes Kontingent, ungültiger Schlüssel, Server- oder Netzwerkfehler).</string>
+    <string name="ai_rotation_need_two">Speichere mindestens zwei Profile, um zwischen ihnen zu wechseln.</string>
+    <string name="ai_rotation_pick_two">Schalte unten mindestens zwei Profile ein.</string>
+    <string name="ai_rotation_chip">Rotation (%1$d)</string>
+    <string name="ai_rotation_turned_off">Zu %1$s gewechselt; Rotation ist aus.</string>
+    <string name="ai_agent_save_as">Als Profil speichern…</string>
+    <string name="ai_context_fixed_note">Anweisungen und Werkzeugdefinitionen belegen etwa %1$d%% des Fensters, und Komprimieren kann sie nicht verkleinern. Schalte nicht benötigte MCP-Server oder Werkzeuge aus oder vergrößere das Kontextfenster in den Modelleinstellungen.</string>
+    <string name="ai_context_reserved">Jede Anfrage hält bis zu %1$d Tokens für die Antwort frei.</string>
+    <string name="ai_context_window_detected">Laut Dienst hat dieses Modell ein Fenster von %1$d Tokens, kleiner als die %2$d in deinen Einstellungen; dieser Chat verwendet den kleineren Wert. Trage ihn in den Modelleinstellungen ein, damit die erste Anfrage beim nächsten Mal nicht abgelehnt wird.</string>
+    <plurals name="ai_rotation_profiles">
+        <item quantity="one">%1$d Profil</item>
+        <item quantity="other">%1$d Profile</item>
+    </plurals>
 </resources>

@@ -33,6 +33,7 @@
     <string name="lsp_status_phase_given_up">多次失败，已停止</string>
     <string name="lsp_status_cpp_missing">没有安装带 clangd 的 NDK。在工具链管理器里安装后才有 C/C++ 的诊断与补全。</string>
     <string name="lsp_status_component_missing">设置里为 C/C++ 选了 %1$s，但还没有安装；装好之前使用 clangd。</string>
+    <string name="lsp_status_flutter_sdk_missing">Flutter 自带的 Dart SDK 还没下载好，Dart 语言服务器起不来。在终端里运行一次 flutter --version 让它下完，再重启语言服务器。</string>
     <string name="lsp_status_completion_preparing">%1$s 正在初始化… 就绪后自动显示结果</string>
     <string name="lsp_status_completion_indexing">%1$s 正在建立索引… 结果可能不完整</string>
     <string name="lsp_status_completion_indexing_percent">%1$s 正在建立索引（%2$d%%）… 结果可能不完整</string>

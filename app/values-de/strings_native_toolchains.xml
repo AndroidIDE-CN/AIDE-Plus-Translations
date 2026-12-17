@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="toolchain_kind_build_tools">SDK-Build-Tools</string>
+    <string name="toolchain_kind_llvm">LLVM</string>
+    <string name="toolchain_build_tools_installed_message">%1$s wurde installiert und die passenden platform-tools wurden geprüft.</string>
+    <string name="toolchain_llvm_installed_message">%1$s installiert. Unter „Standards &amp; Verwendung“ für clangd und das Terminal nutzbar.</string>
+    <string name="toolchain_sdk_companion_installed">%1$s %2$s installiert</string>
+    <string name="toolchain_sdk_companion_kept">Vorhandene %1$s beibehalten: %2$s</string>
+    <string name="toolchain_default_badge">Standard</string>
+    <string name="toolchain_set_default">Als Standard festlegen</string>
+    <string name="toolchain_default_changed">Standard-%1$s: %2$s</string>
+    <string name="toolchain_default_auto_option">Automatisch (neueste)</string>
+    <string name="toolchain_defaults_title">Standards &amp; Verwendung</string>
+    <string name="toolchain_default_ndk">NDK für CMake-Builds und clangd</string>
+    <string name="toolchain_default_ndk_info">CMake-Builds verwenden dieses NDK, wenn das Projekt kein ndkVersion setzt; clangd bezieht die Header daraus. „Automatisch“ behält die bisherige Regel bei: das neueste NDK ohne OLLVM.\n\nDas NDK für ndk-build wird in der NDK-Liste mit „Für ndk-build verwenden“ gewählt.\n\nAuch ein in einer Shell-Anbieter-Umgebung gefundenes NDK kann gewählt werden: Setzt das Projekt kein ndkVersion, läuft der CMake-Build dann in dieser Umgebung mit deren CMake. Auch clangd läuft dann in dieser Umgebung mit dem clangd dieses NDK.</string>
+    <string name="toolchain_default_cmake">CMake für CMake-Builds</string>
+    <string name="toolchain_default_cmake_info">Wird verwendet, wenn das Projekt externalNativeBuild { cmake { version } } nicht setzt. Eine im Projekt gesetzte Version passt auch zu einer anderen Quelle derselben Version (z. B. 3.22.1-homu).\n\nAb CMake 4 wird -DCMAKE_POLICY_VERSION_MINIMUM=3.5 ergänzt, sofern das Projekt es nicht selbst übergibt, damit Projekte mit cmake_minimum_required unter 3.5 weiterhin konfiguriert werden.\n\nAuch ein in einer Shell-Anbieter-Umgebung gefundenes CMake kann gewählt werden: Der CMake-Build läuft dann in dieser Umgebung und verwendet deren NDK.</string>
+    <string name="toolchain_default_build_tools">Build-Tools für das Terminal</string>
+    <string name="toolchain_default_build_tools_info">Wird in Termux- und Linux-Terminals zum PATH hinzugefügt: aapt2, aapt, aidl, zipalign, dexdump, apksigner, d8. Die platform-tools (adb, fastboot) ebenfalls; ANDROID_HOME zeigt auf dieses SDK, sofern Sie es nicht selbst setzen.</string>
+    <string name="toolchain_default_llvm">LLVM für Terminal und clangd</string>
+    <string name="toolchain_default_llvm_info">Wird in Termux- und Linux-Terminals zum PATH hinzugefügt: clang, clang++, ld.lld, clang-format, clang-tidy, llvm-objdump usw., sodass der clang-format-Formatierer ohne zusätzliches Paket funktioniert. Mit „clangd aus LLVM“ wird dessen clangd für C/C++ verwendet.</string>
+    <string name="toolchain_default_none">Kein %1$s installiert</string>
+    <string name="toolchain_default_auto">Automatisch · %1$s</string>
+    <string name="toolchain_default_provider_option">%1$s · %2$s</string>
+    <string name="toolchain_default_provider_missing">%1$s (derzeit nicht verfügbar; Builds wählen automatisch)</string>
+    <string name="toolchain_clangd_llvm">clangd aus LLVM</string>
+    <string name="toolchain_clangd_llvm_on">C/C++-Vervollständigung und -Diagnose verwenden clangd aus LLVM %1$s</string>
+    <string name="toolchain_clangd_llvm_off">C/C++ verwendet das clangd des NDK</string>
+    <string name="toolchain_clangd_llvm_unavailable">Installieren Sie zuerst ein LLVM-Paket mit clangd</string>
+    <string name="toolchain_clangd_llvm_info">clangd aus dem Standard-LLVM-Paket liefert Vervollständigung, Diagnose und Navigation in C/C++-Dateien. Ein NDK wird weiterhin benötigt: Es stellt die Android-Header und den in compile_commands.json genannten Compiler bereit.</string>
+    <string name="toolchain_terminal_tools">Im Terminal verwenden</string>
+    <string name="toolchain_terminal_tools_on">In Termux- und Linux-Terminals verfügbar</string>
+    <string name="toolchain_terminal_tools_off">Nicht im Terminal verfügbar</string>
+    <string name="toolchain_terminal_tools_info">Die Standard-Build-Tools, platform-tools, CMake und LLVM werden ans Ende von PATH angehängt (in der Umgebung selbst installierte Werkzeuge haben Vorrang); ANDROID_HOME / ANDROID_SDK_ROOT / ANDROID_NDK_HOME werden gesetzt, wenn sie leer sind. Linux-Distributionen sehen das SDK unter %1$s.\n\nDie System-Shell wird nicht unterstützt: Seit Android 10 dürfen Apps Programme aus ihrem Datenverzeichnis nicht direkt ausführen; diese Werkzeuge laufen über uProot / PRoot.</string>
+    <string name="toolchain_cmake4_hint">CMake 4 lehnt Projekte ab, deren cmake_minimum_required unter 3.5 liegt; AIDE+ ergänzt für sie -DCMAKE_POLICY_VERSION_MINIMUM=3.5.</string>
+    <string name="toolchain_build_tools_hint">Die passenden platform-tools %1$s werden separat heruntergeladen. Neuere installierte Versionen bleiben erhalten. Beim Entfernen der build-tools bleiben platform-tools und cmdline-tools installiert.</string>
+    <string name="toolchain_llvm_hint">Ein eigenständiges Clang/LLVM für Android (clang, lld, clangd, clang-format, clang-tidy, BOLT, Polly). Für Android-Apps wird weiterhin ein NDK benötigt, das den Sysroot bereitstellt.</string>
+    <string name="toolchain_legacy_source">Frühere Quelle</string>
+    <string name="toolchain_llvm_empty">Derzeit sind keine LLVM- oder OLLVM-Pakete verfügbar.</string>
+    <string name="toolchain_ollvm_requires">Installieren Sie vor diesem OLLVM-Plugin LLVM %1$s.</string>
+    <string name="toolchain_ollvm_remove_first">Deinstallieren Sie zuerst OLLVM %1$s.</string>
+    <string name="toolchain_plugin_installed">%1$s wurde installiert.</string>
+    <string name="toolchain_index_refresh">Indizes aktualisieren</string>
+    <string name="toolchain_index_loading">Online-Indizes werden geprüft…</string>
+    <string name="toolchain_index_online">Online-Index aktualisiert am %1$s</string>
+    <string name="toolchain_index_offline">Offline · Integrierte Liste</string>
+    <string name="toolchain_index_partial">%1$s fehlgeschlagen · Lokale Liste · %2$s</string>
+    <string name="toolchain_collapse_versions">%1$s einklappen</string>
+    <string name="toolchain_patch">Update verfügbar</string>
+    <string name="toolchain_retry">Fehlgeschlagen · Erneut versuchen</string>
+    <string name="toolchain_sizes">%1$s ↓ / %2$s installiert</string>
+    <string name="toolchain_plugin_title">OLLVM-Plug-in %1$s</string>
+    <string name="toolchain_plugin_summary">Mit LLVM %1$s: %2$s · Plug-in %3$s</string>
+    <string name="toolchain_plugin_details">Benötigt LLVM %1$s. Plug-in-Download: %2$s. Installiert: %3$s.</string>
+    <string name="toolchain_plugin_confirm">Zuerst LLVM %1$s (%2$s), dann das OLLVM-Plug-in (%3$s) installieren? Laufende Downloads werden nicht erneut gestartet.\n\nDownload insgesamt: %4$s. Installiert: %5$s.</string>
+    <string name="toolchain_plugin_ready">LLVM %1$s ist installiert. Nur das Plug-in wird heruntergeladen.</string>
+    <string name="toolchain_build_info">Repository: %1$s\nUpstream-Version: %2$s\nBuild-Datum: %3$s</string>
+    <string name="toolchain_release">Release öffnen</string>
+    <plurals name="toolchain_more_versions">
+        <item quantity="one">%1$d weitere Version</item>
+        <item quantity="other">%1$d weitere Versionen</item>
+    </plurals>
+    <string name="toolchain_ollvm_missing">Installieren Sie unter „Toolchains“ ein NDK, LLVM und das passende OLLVM-Plugin oder wählen Sie ein vorhandenes OLLVM-NDK aus.</string>
+    <string name="toolchain_ndk_revision_fallback">NDK %1$s ist nicht verfügbar. Die installierte Revision %2$s derselben Hauptversion wird verwendet.</string>
+</resources>

@@ -21,6 +21,8 @@
     <string name="kotlin_diagnostic_suspend_context_advice">Chame esta função a partir de uma corrotina ou de outra função suspend. No Compose, use um efeito adequado, como LaunchedEffect, para efeitos colaterais.</string>
     <string name="kotlin_diagnostic_unsafe_call">O receptor pode ser null</string>
     <string name="kotlin_diagnostic_unsafe_call_advice">Verifique null ou use uma chamada segura (?.). Use !! apenas se houver garantia de que o valor não é null.</string>
+    <string name="kotlin_diagnostic_language_version">É necessário suporte de linguagem do Kotlin %1$s</string>
+    <string name="kotlin_diagnostic_language_version_advice">Selecione ou baixe o Kotlin %1$s no Gerenciador de toolchains ou ative o recurso de linguagem necessário no componente instalado.</string>
     <string name="kotlin_diagnostic_other_advice">Leia o diagnóstico completo abaixo para entender o contexto. O texto original é preservado para copiar e investigar o problema.</string>
     <string name="kotlin_diagnostic_unknown">Diagnóstico do compilador Kotlin</string>
 </resources>

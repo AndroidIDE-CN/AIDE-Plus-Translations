@@ -23,6 +23,7 @@
     <string name="device_root_title">Telefon mit Root steuern?</string>
     <string name="device_root_message">Mit Root führt die KI input- und uiautomator-Befehle als Superuser aus. Jedes Telefonwerkzeug fragt weiterhin vor der Ausführung nach, aber wenn du diese Werkzeuge auf automatisch stellst, kann eine einzige Fehlentscheidung des Modells beliebige Elemente antippen, Systemeinstellungen ändern, Nachrichten senden oder Daten löschen – und Root umgeht die Schutzmechanismen, die Android normalerweise anwendet.\n\nAktiviere das nur auf einem Gerät, das dir gehört, lass die Telefonwerkzeuge auf „Jedes Mal bestätigen“ und beobachte, was die KI tut. Du kannst es hier jederzeit ausschalten.</string>
     <string name="device_approval_warning">Diese Aktion wirkt auf das ganze Telefon, nicht nur auf das Projekt: Sie kann in jeder App tippen, Text eingeben und Apps öffnen. Prüfe vor dem Erlauben den Bildschirm und das Ziel; erlaube niemals Zahlungen, Überweisungen, Sicherheitsänderungen oder Nachrichten, die du nicht verlangt hast.</string>
+    <string name="device_approve_scope_session">„In diesem Chat erlauben“ gilt in diesem Chat für alle Aktionen am Telefon (Tippen, Wischen, Eingeben, Tasten, Apps öffnen). Ein neuer Chat fragt wieder.</string>
     <string name="device_root_confirm">Root-Steuerung aktivieren</string>
     <string name="device_root_confirm_wait">Aktivieren (%1$d s)</string>
 </resources>

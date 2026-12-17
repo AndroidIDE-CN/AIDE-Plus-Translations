@@ -54,7 +54,7 @@
     <string name="ai_agent_context_tokens">Context window (tokens)</string>
     <string name="ai_agent_context_default">Leave blank for the default: %1$d</string>
     <string name="ai_agent_context_invalid">Enter a positive whole number up to 2147483647, or leave blank.</string>
-    <string name="ai_agent_token_help">Max output limits one reply. The context window includes system instructions, tool definitions, messages and reserved output. AIDE+ estimates 3 characters per token, shortens tool results and drops oldest complete turns only in the request copy. Original saved history, latest user text and call arguments are retained. If they cannot fit, no request is sent: shorten the input, disable unused tools, reduce output or choose the correct model window. This is not exact token counting or an AI-generated summary.</string>
+    <string name="ai_agent_token_help">Max output limits one reply. The context window includes system instructions, tool definitions, messages and the room kept for the reply (at most a quarter of the window; with a long history the reply limit shrinks to what is left). AIDE+ estimates about 3 Latin characters or 1 CJK character per token and corrects the estimate with the token counts the service reports. It shortens tool results and drops oldest complete turns only in the request copy. Original saved history, latest user text and call arguments are retained. If they cannot fit, no request is sent: shorten the input, disable unused tools or choose the correct model window. This is not exact token counting or an AI-generated summary.</string>
     <string name="ai_hist_export_json">Export JSON</string>
     <string name="ai_hist_export_all_json">Export all (JSON)</string>
     <string name="ai_hist_json_format">Choose JSON format</string>
@@ -77,7 +77,7 @@
     <string name="ai_context_chip">%1$d%%</string>
     <string name="ai_context_chip_description">Context in use: %1$d%%</string>
     <string name="ai_context_details">About %1$d of %2$d tokens in use (%3$d%%).\nThis chat in total: in %4$d / out %5$d tokens.</string>
-    <string name="ai_context_auto_note" formatted="false">When the context reaches 80 percent, earlier messages are summarized automatically before your next message. The full conversation stays visible here.</string>
+    <string name="ai_context_auto_note" formatted="false">When the context reaches 80 percent, earlier messages are summarized automatically before your next message, unless that would free little room. The full conversation stays visible here.</string>
     <string name="ai_compact_auto">Compact automatically</string>
     <string name="ai_compact_focus_hint">Keep in the summary (optional)</string>
     <string name="ai_compact_now">Compact now</string>

@@ -79,7 +79,7 @@
     <string name="hm_bundle_markdown">Markdown</string>
     <string name="hm_bundle_markdown_desc">Markdown 预览、压缩包内的 Markdown 条目，以及 GitHub 风格扩展：表格、脚注、提示块、图表、公式与代码高亮</string>
     <string name="hm_bundle_plist">属性列表（plist）</string>
-    <string name="hm_bundle_plist_desc">XML 与二进制 plist 的结构树</string>
+    <string name="hm_bundle_plist_desc">XML plist 的结构树</string>
     <string name="hm_bundle_binary">Android 二进制文件</string>
     <string name="hm_bundle_binary_desc">DEX 类列表、resources.arsc 资源表、二进制 XML，以及 .so（ELF）的段与导出符号</string>
     <string name="hm_bundle_security">证书与密钥库</string>
@@ -109,7 +109,7 @@
     <string name="hm_lsp_install_third_party">命令来自插件“%1$s”，安装前请先看一遍。</string>
     <string name="hm_lsp_install_run">安装</string>
     <string name="hm_lsp_install_started">已在终端里开始安装…</string>
-    <string name="hm_lsp_install_no_package_manager">语言服务器在“%1$s”里运行，它没有包管理器。请先在运行菜单里把构建容器换成 Termux 或 Linux 环境，再来安装。</string>
+    <string name="hm_lsp_install_no_package_manager">语言服务器在“%1$s”里运行，它没有包管理器。请先在“构建”面板里把构建容器换成 Termux 或 Linux 环境，再来安装。</string>
     <string name="hm_lsp_install_no_steps">这个插件没有为“%1$s”提供安装命令，请按插件的 README 自行安装。</string>
     <string name="hm_lsp_install_failed">无法打开终端：%1$s</string>
     <string name="hm_lsp_details">语言服务器详情</string>

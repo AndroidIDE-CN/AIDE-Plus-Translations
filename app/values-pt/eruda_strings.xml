@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="eruda_ui_terms">
+        <item>Consola</item>
+        <item>Elementos</item>
+        <item>Rede</item>
+        <item>Recursos</item>
+        <item>Fontes</item>
+        <item>Informações</item>
+        <item>Fragmentos</item>
+        <item>Definições</item>
+        <item>Filtrar</item>
+        <item>Todos</item>
+        <item>Aviso</item>
+        <item>Erro</item>
+        <item>Atributos</item>
+        <item>Estilos</item>
+        <item>Ouvintes de eventos</item>
+        <item>Estilo calculado</item>
+        <item>Nome</item>
+        <item>Método</item>
+        <item>Estado</item>
+        <item>Tipo</item>
+        <item>Tamanho</item>
+        <item>Tempo</item>
+        <item>Pedido</item>
+        <item>Resposta</item>
+        <item>Cabeçalhos</item>
+        <item>Cabeçalhos do pedido</item>
+        <item>Cabeçalhos da resposta</item>
+        <item>Pré-visualização</item>
+        <item>Vazio</item>
+        <item>Chave</item>
+        <item>Valor</item>
+        <item>Script</item>
+        <item>Folha de estilos</item>
+        <item>Imagem</item>
+        <item>Localização</item>
+        <item>Agente do utilizador</item>
+        <item>Dispositivo</item>
+        <item>Sistema</item>
+        <item>Acerca</item>
+        <item>Apoiar este projeto</item>
+        <item>Contornar todos os elementos</item>
+        <item>Atualizar página</item>
+        <item>Procurar texto</item>
+        <item>Editar página</item>
+        <item>Ajustar ao ecrã</item>
+        <item>Carregar plugin Vue</item>
+        <item>Carregar plugin de toques</item>
+        <item>Carregar plugin de tempos</item>
+        <item>Carregar plugin de orientação</item>
+        <item>Carregar plugin de monitorização</item>
+        <item>Carregar plugin de geolocalização</item>
+        <item>Carregar plugin de funcionalidades</item>
+        <item>Carregar plugin de código</item>
+        <item>Carregar plugin de benchmark</item>
+        <item>Realçar o texto indicado na página</item>
+        <item>Visualizar toques no ecrã</item>
+        <item>Mostrar desempenho e tempos de recursos</item>
+        <item>Testar geolocalização</item>
+        <item>Testar API de orientação</item>
+        <item>Deteção de funcionalidades do navegador</item>
+        <item>Ferramentas do Vue</item>
+        <item>Tema</item>
+        <item>Transparência</item>
+        <item>Tamanho de apresentação</item>
+        <item>Repor predefinições e recarregar</item>
+        <item>Lembrar posição do botão de entrada</item>
+        <item>Ocultar definição do Eruda</item>
+        <item>Substituir consola</item>
+        <item>Mostrar informação extra</item>
+        <item>Mostrar propriedades não enumeráveis</item>
+        <item>Aceder ao valor do getter</item>
+        <item>Avaliação preguiçosa</item>
+        <item>Capturar erros globais</item>
+        <item>Mostrar automaticamente ao ocorrer um erro</item>
+        <item>Renderização assíncrona</item>
+        <item>Número máximo de registos</item>
+        <item>Mostrar números de linha</item>
+        <item>Capturar ouvintes de eventos</item>
+        <item>Atualizar elementos automaticamente</item>
+        <item>Preferência do sistema</item>
+        <item>Claro</item>
+        <item>Escuro</item>
+        <item>Cancelar</item>
+        <item>Executar</item>
+        <item>Introduza o texto</item>
+        <item>Copiado</item>
+        <item>Atualizado</item>
+    </string-array>
+    <string name="eruda_page_access_title">Permitir que as páginas usem o Eruda</string>
+    <string name="eruda_page_access_summary">Desligado, oculta window.eruda e usa um Shadow DOM fechado para o painel. Ative apenas para páginas de confiança que precisem de chamar o Eruda e recarregue a pré-visualização. Esta opção não isola scripts não confiáveis.</string>
+</resources>

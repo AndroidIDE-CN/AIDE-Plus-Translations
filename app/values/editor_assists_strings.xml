@@ -15,7 +15,11 @@
     <string name="editor_occurrence_title">Matching symbol highlight</string>
     <string name="editor_occurrence_summary">Outline the other occurrences of the identifier at the caret. Lexical only: strings, comments and keywords are skipped, and same-named symbols from other scopes still match.</string>
     <string name="editor_auto_closing_title">Smart bracket pairs</string>
-    <string name="editor_auto_closing_summary">Pair brackets and quotes, wrap selections and delete empty pairs in Java, Kotlin, C/C++, AIDL, Gradle/Groovy, Dart, Lua, TOML, shell, CMake, smali and JSON/JSONC. Close XML/SVG tags and pair or delete empty attribute quotes. Turning this off keeps native editing.</string>
+    <string name="editor_auto_closing_summary">Pair brackets and quotes, wrap selections and delete empty pairs in Java, Kotlin, C/C++, AIDL, Gradle/Groovy, Dart, Lua, TOML, shell, CMake, smali, Python, JavaScript/TypeScript, Go, Rust, PHP, Swift, C#, Ruby, SQL, YAML, JSON/JSONC and languages added by plugins. Close XML/SVG tags and pair or delete empty attribute quotes. Turning this off keeps native editing.</string>
+    <string name="editor_smart_indent_title">Smart indentation</string>
+    <string name="editor_smart_indent_summary">In languages other than Java, Kotlin, C/C++, Gradle, XML/HTML and CSS (for example Python, JavaScript/TypeScript, Lua, Go, Rust, shell and languages added by plugins), indent the new line after Enter by the rules of the language, continue comments, add a missing end, and step back one level when you type }, end or else:. Turning this off copies the indentation of the previous line.</string>
+    <string name="completion_call_parentheses_title">Add parentheses after functions</string>
+    <string name="completion_call_parentheses_summary">When a language server completes a function or method by its name only (Lua, Python, TypeScript and others), insert name() with the caret inside the parentheses, or after them when it takes no arguments. Not added in import lines, decorators, declarations or before an existing (.</string>
     <string name="editor_inline_title">Inline diagnostics</string>
     <string name="editor_inline_summary">Show live diagnostic summaries after source text. Tap a summary for details; build errors remain in the Problems list.</string>
     <string name="editor_diagnostic_tooltip_title">Show diagnostics as a caret tooltip</string>

@@ -22,11 +22,14 @@
     <string name="plh_kind_servers">语言服务器：%1$s</string>
     <string name="plh_kind_templates">项目模板：%1$s</string>
     <string name="plh_kind_project_types">项目类型：%1$s</string>
+    <string name="plh_kind_editing">输入、缩进与格式化：%1$s</string>
     <string name="plh_kind_previews">预览：%1$s</string>
     <string name="plh_kind_markdown">Markdown 扩展：%1$s</string>
     <string name="plh_kind_build">构建任务：%1$s</string>
     <string name="plh_kind_actions">项目操作：%1$s</string>
     <string name="plh_kind_file_actions">文件菜单项：%1$s</string>
+    <string name="plh_kind_editor_actions">编辑器动作：%1$s</string>
+    <string name="plh_kind_editor_extensions">编辑器扩展：%1$s</string>
     <string name="plh_kind_goto">跳转内容：%1$s</string>
     <string name="plh_kind_settings_actions">设置页操作：%1$s</string>
     <string name="plh_kind_other">其他：%1$s</string>

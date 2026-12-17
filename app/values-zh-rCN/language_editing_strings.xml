@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="detect_indentation_title">识别文件已有的缩进</string>
+    <string name="detect_indentation_summary">回车、补全与格式化按文件里已有的缩进（制表符，或几个空格）；.editorconfig 仍然优先。</string>
+    <string name="language_indentation_title">各语言的缩进</string>
+    <string name="language_indentation_summary">Python、Lua、Go、Rust、shell、YAML 等没有单独代码风格页的语言</string>
+    <string name="language_indentation_row">%1$s · %2$s</string>
+    <string name="language_indentation_choose_title">%1$s 的缩进</string>
+    <string name="language_indentation_default">语言默认（%1$s）</string>
+    <string name="language_indentation_global">全局设置（%1$s）</string>
+    <string name="language_indentation_tabs">制表符</string>
+    <string name="file_handlers_external_format">%1$s（外部工具）</string>
+    <string name="format_external_timeout">%1$s 运行超时</string>
+    <string name="format_external_failed_title">%1$s 没能格式化这个文件</string>
+    <string name="format_external_exit_code">退出码 %1$d，没有输出。</string>
+    <string name="format_external_missing_title">安装 %1$s？</string>
+    <string name="format_external_missing_message">终端环境“%2$s”里找不到 %1$s。下面的命令会把它装到那里：</string>
+    <string name="format_external_missing_no_steps">终端环境“%2$s”里找不到 %1$s，这类环境也没有一键安装的步骤。请在终端里自行安装，再格式化。</string>
+    <string name="format_external_no_environment">%1$s 要在终端环境里运行。请先在终端里装好 Termux 或 Linux 环境，再格式化。</string>
+    <string name="editor_lsp_no_implementation">这个语言服务器不支持查找实现</string>
+    <string name="editor_lsp_no_documentation">这个语言服务器不提供文档</string>
+    <string name="editor_lsp_documentation_empty">这里没有文档</string>
+    <string name="goto_still_searching">还在搜索…</string>
+    <string name="goto_starting_servers">正在启动 %1$s…</string>
+    <plurals name="language_indentation_spaces">
+        <item quantity="other">%d 个空格</item>
+    </plurals>
+</resources>

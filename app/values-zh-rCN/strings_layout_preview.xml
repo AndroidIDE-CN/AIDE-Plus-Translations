@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="layout_preview_title">布局</string>
+    <string name="layout_preview_open_designer">打开设计器</string>
+    <string name="layout_preview_refresh">刷新预览</string>
+    <string name="layout_preview_crashed">布局预览出错已停止（不影响编辑），点刷新再试。</string>
+</resources>

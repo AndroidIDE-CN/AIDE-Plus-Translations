@@ -43,16 +43,6 @@
     <string name="pv_fact_package">包名</string>
     <string name="pv_fact_min_sdk">最低 SDK</string>
     <string name="pv_fact_target_sdk">目标 SDK</string>
-    <string name="pv_copy">复制</string>
-    <string name="pv_media_error">此设备无法播放该文件，可尝试用其他应用打开。</string>
-    <string name="pv_media_tap">点按显示播放控制</string>
-    <string name="pv_pdf_error">此 PDF 已损坏或不受支持。</string>
-    <string name="pv_pdf_protected">此 PDF 受密码保护，请用其他应用打开。</string>
-    <string name="pv_sqlite_error">无法以只读方式打开此数据库。</string>
-    <string name="pv_sqlite_empty">此数据库没有表</string>
-    <string name="pv_sqlite_tables">表</string>
-    <string name="pv_sqlite_views">视图</string>
-    <string name="pv_sqlite_first_rows">显示前 %1$d 行（共 %2$d 行）</string>
     <string name="pv_certificate">证书</string>
     <string name="pv_certificate_number">证书 %1$d</string>
     <string name="pv_certificate_error">不是可读取的 X.509 证书。</string>
@@ -73,16 +63,17 @@
     <plurals name="pv_lines">
         <item quantity="other">%1$d 行</item>
     </plurals>
-    <plurals name="pv_pages">
-        <item quantity="other">%1$d 页</item>
-    </plurals>
-    <plurals name="pv_tables">
-        <item quantity="other">%1$d 张表</item>
-    </plurals>
-    <plurals name="pv_rows">
-        <item quantity="other">%1$d 行</item>
-    </plurals>
-    <plurals name="pv_columns">
-        <item quantity="other">%1$d 列</item>
-    </plurals>
+    <string name="optional_preview_required">需要安装预览插件</string>
+    <string name="optional_preview_message">安装 %1$s 插件以预览此文件。仍可从“更多”查看文件信息或十六进制数据。</string>
+    <string name="optional_preview_install">安装 %1$s 插件</string>
+    <string name="optional_preview_subtitle">此文件格式由可选插件提供。</string>
+    <string name="optional_plugin_pdf">PDF</string>
+    <string name="optional_plugin_sqlite">SQLite</string>
+    <string name="optional_plugin_media">音视频</string>
+    <string name="optional_plugin_binary_plist">二进制 plist</string>
+    <string name="optional_plugin_install_title">安装 %1$s 插件</string>
+    <string name="optional_plugin_catalog_checking">正在检查官方插件目录…</string>
+    <string name="optional_plugin_not_listed">官方目录中还没有 %1$s 插件。</string>
+    <string name="optional_plugin_catalog_unavailable">无法读取 %1$s 的官方插件目录。请检查网络连接后重试。</string>
+    <string name="optional_plugin_retry">重试</string>
 </resources>

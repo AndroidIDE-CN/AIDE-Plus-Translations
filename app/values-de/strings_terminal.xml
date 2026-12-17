@@ -7,9 +7,10 @@
     <string name="terminal_environment_ubuntu_jammy">Ubuntu 22.04 LTS</string>
     <string name="terminal_environment_ubuntu_focal">Ubuntu 20.04 LTS</string>
     <string name="terminal_environment_linux">Linux-Distributionen</string>
-    <string name="terminal_environment_download_termux">Offizielle Termux-Pakete laden</string>
     <string name="terminal_environment_installed">Installiert: %1$s</string>
     <string name="terminal_environment_download_failed">Download fehlgeschlagen: %1$s</string>
+    <string name="terminal_environment_install_failed">Installation fehlgeschlagen: %1$s</string>
+    <string name="terminal_environment_install_failed_short">Installation fehlgeschlagen</string>
     <string name="terminal_environment_interrupted">Der vorherige Umgebungsvorgang wurde unterbrochen</string>
     <string name="terminal_environment_remove_termux">Termux-Umgebung entfernen</string>
     <string name="terminal_environment_remove_linux">Distribution entfernen</string>
@@ -125,6 +126,8 @@
     <string name="terminal_environment_pause">Pausieren</string>
     <string name="terminal_environment_resume">Fortsetzen</string>
     <string name="terminal_environment_paused">Pausiert · %1$s</string>
+    <string name="terminal_environment_downloading">Download läuft · %1$s</string>
+    <string name="terminal_environment_transfer_failed">Download fehlgeschlagen</string>
     <string name="terminal_environment_transfer_progress">%1$s / %2$s · %3$s/s</string>
     <string name="terminal_environment_unknown_size">Unbekannt</string>
     <string name="terminal_environment_installing">Wird geprüft und installiert…</string>
@@ -202,6 +205,8 @@
     <string name="terminal_cortex_enabled">Linux mit Cortex ausführen (experimentell)</string>
     <string name="terminal_cortex_details">Cortex-Kompatibilität</string>
     <string name="terminal_cortex_warning">PRoot bleibt die Standardeinstellung. Diese Option betrifft nur neue Linux-Befehle. Cortex benötigt eine angepasste Laufzeit; normale Linux-Abbilder werden nicht unterstützt. Es ist weder eine Sandbox noch ein vollständiger Linux-Kernel. Android kann die Ausführung aus dem App-Speicher verweigern, besonders ab Ziel-API 29 (AIDE+: 34). Kein Root, keine SDK-Absenkung und kein stiller Rückfall. Eine vertrauenswürdige Laufzeit herunterladen oder importieren, diese Instanz wählen und die Option testen; zum Zurückkehren zu PRoot ausschalten.</string>
+    <string name="terminal_uproot_enabled">Terminalumgebungen mit uProot ausführen</string>
+    <string name="terminal_uproot_warning">Terminalumgebungen (Linux-Distributionen und eine installierte Termux-Umgebung) laufen standardmäßig mit uProot. uProot nimmt dieselben Optionen wie PRoot an, fängt Systemaufrufe aber im Prozess ab, statt sie zu verfolgen; Paketinstallationen, Kompilieren und andere dateiintensive Arbeiten sind dadurch um ein Mehrfaches schneller, und normale Linux-Abbilder funktionieren. uProot ist neue Software: Wenn ein Programm sich falsch verhält, diese Option ausschalten, dann laufen alle Terminalumgebungen mit PRoot (langsamer, lange bewährt). Betrifft nur neu gestartete Befehle.</string>
     <string name="terminal_cortex_import">Cortex-Laufzeit importieren (.tar.gz)</string>
     <string name="terminal_cortex_import_summary">Eine vorbereitete kompatible Laufzeit als benannte Linux-Instanz importieren, ohne vorhandene Umgebungen zu überschreiben.</string>
     <string name="terminal_cortex_exists">Die Zielumgebung existiert bereits und wird nicht überschrieben. Einen anderen Instanznamen verwenden.</string>
@@ -214,6 +219,14 @@
     <string name="terminal_environment_new_instance_summary">Dieselbe Distribution mehrfach mit getrennten Dateien und Namen installieren</string>
     <string name="terminal_environment_restore">Umgebungssicherung wiederherstellen</string>
     <string name="terminal_environment_restore_summary">Als neue Linux-Instanz wiederherstellen; Termux benötigt einen freien Platz. Vorhandene Umgebungen werden nicht überschrieben.</string>
+    <string name="terminal_environment_transfer">Aus anderer Version importieren</string>
+    <string name="terminal_environment_transfer_summary">Eine Linux-Umgebung aus AIDE+, AIDE+ (Beta) oder der parallel installierten Version verschieben oder kopieren</string>
+    <string name="terminal_environment_transfer_item">%1$s · %2$s</string>
+    <string name="terminal_environment_transfer_message">Verschieben: „%1$s“ wird sofort aus %2$s hierher verschoben, %2$s hat sie danach nicht mehr.\nKopieren: %2$s behält ihre eigene, diese Version belegt denselben Platz noch einmal.\nSchließe zuerst %2$s (läuft sie noch, in den Systemeinstellungen beenden).</string>
+    <string name="terminal_environment_transfer_move">Verschieben</string>
+    <string name="terminal_environment_transfer_copy">Kopieren</string>
+    <string name="terminal_environment_transfer_running">%1$s läuft noch. Beende die App in den Systemeinstellungen und importiere dann erneut.</string>
+    <string name="terminal_environment_transfer_none">Die anderen installierten Versionen haben keine Linux-Umgebung oder sind anders signiert und nicht lesbar.</string>
     <string name="terminal_environment_rename">Umgebung umbenennen</string>
     <string name="terminal_environment_name_hint">Name, z. B. ubuntu1</string>
     <string name="terminal_environment_name_error">Einen eindeutigen Namen mit 1–64 Zeichen ohne Zeilenumbrüche eingeben.</string>

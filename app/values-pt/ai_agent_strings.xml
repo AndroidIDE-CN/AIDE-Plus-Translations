@@ -54,7 +54,7 @@
     <string name="ai_agent_context_tokens">Janela de contexto (tokens)</string>
     <string name="ai_agent_context_default">Deixe em branco para usar o valor predefinido: %1$d</string>
     <string name="ai_agent_context_invalid">Introduza um número inteiro positivo até 2147483647 ou deixe em branco.</string>
-    <string name="ai_agent_token_help">A saída máxima limita uma resposta. A janela de contexto inclui instruções do sistema, definições de ferramentas, mensagens e saída reservada. O AIDE+ estima 3 carateres por token, encurta resultados de ferramentas e remove as rondas completas mais antigas apenas na cópia do pedido. O histórico guardado, o último texto do utilizador e os argumentos são mantidos. Se não couberem, nada é enviado: encurte a entrada, desative ferramentas não utilizadas, reduza a saída ou verifique a janela do modelo. Não é contagem exata de tokens nem resumo gerado por IA.</string>
+    <string name="ai_agent_token_help">A saída máxima limita uma resposta. A janela de contexto inclui instruções do sistema, definições de ferramentas, mensagens e o espaço reservado para a resposta (no máximo um quarto da janela; com um histórico longo, o limite da resposta encolhe para o que sobra). O AIDE+ estima cerca de 3 carateres latinos ou 1 caráter CJK por token e corrige a estimativa com as contagens de tokens que o serviço indica. Encurta resultados de ferramentas e remove as rondas completas mais antigas apenas na cópia do pedido. O histórico guardado, o último texto do utilizador e os argumentos são mantidos. Se não couberem, nada é enviado: encurte a entrada, desative ferramentas não utilizadas ou verifique a janela do modelo. Não é contagem exata de tokens nem resumo gerado por IA.</string>
     <string name="ai_hist_export_json">Exportar JSON</string>
     <string name="ai_hist_export_all_json">Exportar todas (JSON)</string>
     <string name="ai_hist_json_format">Escolher o formato JSON</string>
@@ -77,7 +77,7 @@
     <string name="ai_context_chip">%1$d%%</string>
     <string name="ai_context_chip_description">Contexto em uso: %1$d%%</string>
     <string name="ai_context_details">Cerca de %1$d de %2$d tokens em uso (%3$d%%).\nTotal desta conversa: entrada %4$d / saída %5$d tokens.</string>
-    <string name="ai_context_auto_note" formatted="false">Quando o contexto chega a 80 por cento, as mensagens anteriores são resumidas automaticamente antes da sua próxima mensagem. A conversa completa continua visível aqui.</string>
+    <string name="ai_context_auto_note" formatted="false">Quando o contexto chega a 80 por cento, as mensagens anteriores são resumidas automaticamente antes da sua próxima mensagem, a menos que isso liberte pouco espaço. A conversa completa continua visível aqui.</string>
     <string name="ai_compact_auto">Compactar automaticamente</string>
     <string name="ai_compact_focus_hint">Manter no resumo (opcional)</string>
     <string name="ai_compact_now">Compactar agora</string>

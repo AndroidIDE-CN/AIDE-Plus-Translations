@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="dl_title">Downloads</string>
+    <string name="dl_channel">Downloads</string>
+    <string name="dl_notification_one">Baixando %1$s</string>
+    <plurals name="dl_notification_many">
+        <item quantity="one">Baixando %1$d arquivo</item>
+        <item quantity="other">Baixando %1$d arquivos</item>
+    </plurals>
+    <string name="dl_progress">%1$s / %2$s</string>
+    <string name="dl_group_active">Em andamento</string>
+    <string name="dl_group_ended">Concluídos</string>
+    <string name="dl_empty_title">Nenhum download</string>
+    <string name="dl_empty_message">Pacotes de plugins e outros arquivos baixados pelo AIDE+ aparecem aqui.</string>
+    <string name="dl_status_queued">Aguardando</string>
+    <string name="dl_status_speed">%1$s · %2$s/s</string>
+    <string name="dl_status_paused">Pausado · %1$s</string>
+    <string name="dl_status_done">Concluído · %1$s · %2$s</string>
+    <string name="dl_status_cancelled">Cancelado</string>
+    <string name="dl_status_failed">Falhou: %1$s</string>
+    <string name="dl_failed_network">erro de rede</string>
+    <string name="dl_failed_http">o servidor retornou um erro</string>
+    <string name="dl_failed_mismatch">o arquivo não confere com a soma de verificação</string>
+    <string name="dl_failed_storage">não foi possível gravar no armazenamento</string>
+    <string name="dl_failed_interrupted">interrompido ao fechar o AIDE+</string>
+    <string name="dl_action_pause">Pausar %1$s</string>
+    <string name="dl_action_resume">Retomar %1$s</string>
+    <string name="dl_action_cancel">Cancelar %1$s</string>
+    <string name="dl_action_retry">Tentar %1$s de novo</string>
+    <string name="dl_action_remove">Remover %1$s da lista</string>
+    <string name="dl_detail_status">Status</string>
+    <string name="dl_detail_urls">Baixado de (tentados em ordem)</string>
+    <string name="dl_detail_target">Salvo em</string>
+    <string name="dl_detail_error">Erro</string>
+    <string name="dl_copy">Copiar</string>
+    <string name="dl_copied">Copiado</string>
+    <string name="dl_menu_clear">Limpar concluídos</string>
+    <string name="dl_menu_parallel">Downloads simultâneos</string>
+</resources>

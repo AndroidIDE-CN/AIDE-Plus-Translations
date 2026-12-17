@@ -15,8 +15,16 @@
     <string name="plugin_conflict_kind_markdown">extensão Markdown %1$s</string>
     <string name="plugin_conflict_kind_markdown_asset">arquivo Markdown %1$s</string>
     <string name="plugin_conflict_kind_build_task">tarefa de build %1$s</string>
+    <string name="plugin_conflict_kind_task_type">tipo de tarefa build.gradle %1$s</string>
+    <string name="plugin_conflict_kind_task_executor">executor de tarefas build.gradle %1$s</string>
+    <string name="plugin_conflict_kind_source_directories">diretórios de código-fonte %1$s</string>
+    <string name="plugin_conflict_kind_mcp_tool">ferramenta MCP %1$s</string>
+    <string name="plugin_conflict_kind_build_variables">resolvedor de variáveis de build %1$s</string>
+    <string name="plugin_conflict_kind_console">consola interativa %1$s</string>
     <string name="plugin_conflict_kind_project_action">ação de projeto %1$s</string>
     <string name="plugin_conflict_kind_file_action">item do menu de arquivos %1$s</string>
+    <string name="plugin_conflict_kind_editor_action">ação do editor %1$s</string>
+    <string name="plugin_conflict_kind_editor_extension">extensão do editor %1$s</string>
     <string name="plugin_conflict_kind_goto">fonte de Ir para %1$s</string>
     <string name="plugin_conflict_kind_settings_action">ação de configuração %1$s</string>
     <string name="plugin_conflict_kind_language_server">servidor de linguagem %1$s</string>

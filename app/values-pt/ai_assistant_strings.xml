@@ -148,4 +148,24 @@
     <string name="ai_voice_input">Ditar</string>
     <string name="ai_voice_prompt">Diga o que você quer mudar</string>
     <string name="ai_voice_unavailable">Este dispositivo não tem reconhecimento de fala.</string>
+    <string name="ai_rotation_title">Rotação</string>
+    <string name="ai_rotation_note">Usar vários perfis guardados, um após o outro. A janela de contexto segue a do mais pequeno.</string>
+    <string name="ai_rotation_off">Desligada</string>
+    <string name="ai_rotation_round_robin">Alternar</string>
+    <string name="ai_rotation_failover">Mudar em caso de erro</string>
+    <string name="ai_rotation_off_note">Só são usadas as definições atuais do modelo.</string>
+    <string name="ai_rotation_round_robin_note">Cada nova mensagem vai para o perfil seguinte. Se um pedido falhar antes de chegar texto (limite de pedidos, quota esgotada, chave inválida, erro do servidor ou de rede), o perfil seguinte assume.</string>
+    <string name="ai_rotation_failover_note">O primeiro perfil é sempre tentado primeiro; o seguinte só assume quando um pedido falha (limite de pedidos, quota esgotada, chave inválida, erro do servidor ou de rede).</string>
+    <string name="ai_rotation_need_two">Guarde pelo menos dois perfis para alternar entre eles.</string>
+    <string name="ai_rotation_pick_two">Ative pelo menos dois perfis abaixo.</string>
+    <string name="ai_rotation_chip">Rotação (%1$d)</string>
+    <string name="ai_rotation_turned_off">Mudou para %1$s; a rotação está desligada.</string>
+    <string name="ai_agent_save_as">Guardar como perfil…</string>
+    <string name="ai_context_fixed_note">As instruções e as definições de ferramentas ocupam cerca de %1$d%% da janela, e compactar não as reduz. Desative servidores MCP ou ferramentas de que não precisa, ou aumente a janela de contexto nas definições do modelo.</string>
+    <string name="ai_context_reserved">Cada pedido reserva até %1$d tokens para a resposta.</string>
+    <string name="ai_context_window_detected">O serviço indica que a janela deste modelo é de %1$d tokens, menor do que os %2$d nas definições; esta conversa usa o valor menor. Defina-o nas definições do modelo para evitar o primeiro pedido recusado da próxima vez.</string>
+    <plurals name="ai_rotation_profiles">
+        <item quantity="one">%1$d perfil</item>
+        <item quantity="other">%1$d perfis</item>
+    </plurals>
 </resources>

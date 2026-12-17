@@ -23,6 +23,7 @@
     <string name="device_root_title">Control the phone as root?</string>
     <string name="device_root_message">With root, the AI runs input and uiautomator commands as the superuser. Every phone tool still asks you before it runs, but if you switch these tools to automatic, one wrong decision by the model can tap anything, change system settings, send messages or delete data — and root bypasses the protections Android normally applies.\n\nOnly enable this on a device you control, keep the phone tools on “confirm every time”, and watch what the AI does. You can turn it off here at any time.</string>
     <string name="device_approval_warning">This acts on the whole phone, not just the project: it can tap, type and open apps anywhere. Check the screen and the target before allowing; never allow payments, transfers, security changes or messages you did not ask for.</string>
+    <string name="device_approve_scope_session">“Allow in this chat” covers every phone action in this chat (tap, swipe, type, keys, open apps). A new chat asks again.</string>
     <string name="device_root_confirm">Enable root control</string>
     <string name="device_root_confirm_wait">Enable (%1$d s)</string>
 </resources>

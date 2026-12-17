@@ -28,6 +28,7 @@
     <string name="terminal_error_http">O servidor retornou um erro (HTTP %1$s).</string>
     <string name="terminal_error_checksum">O arquivo baixado está corrompido (soma de verificação não confere) e foi descartado. Baixe-o novamente.</string>
     <string name="terminal_error_offline_archive">Não há um pacote baixado completo para a instalação offline.</string>
+    <string name="terminal_error_file_access">Sem permissão para aceder a %1$s.</string>
     <string name="terminal_environment_disk_calculating">Armazenamento usado: calculando…</string>
     <string name="terminal_environment_disk_used">Armazenamento usado: %1$s</string>
     <string name="terminal_environment_disk_apt_cache">Cache do apt: %1$s</string>

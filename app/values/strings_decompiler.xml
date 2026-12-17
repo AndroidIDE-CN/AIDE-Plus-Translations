@@ -5,4 +5,6 @@
     <string name="decompiler_show_source_title">Show decompiled source of classes</string>
     <string name="decompiler_show_source_summary">Open .class files and library classes without sources as decompiled Java (read only). Off shows the class outline</string>
     <string name="decompiler_engine_title">Decompiler</string>
+    <string name="decompiler_vineflower_missing_message">Install the Vineflower plugin to use this engine.</string>
+    <string name="decompiler_vineflower_install">Install plugin</string>
 </resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="plugin_console_waiting">À espera de entrada</string>
+    <string name="plugin_console_missing">Esta consola já não está disponível (o plugin foi desativado ou removido).</string>
+    <string name="plugin_console_new_session">Nova sessão</string>
+</resources>

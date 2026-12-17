@@ -16,9 +16,9 @@
     <string name="build_environment_title">Contentor de compilação</string>
     <string name="build_environment_follow_terminal">Ambiente padrão do terminal</string>
     <string name="build_no_project">Nenhum projeto aberto</string>
-    <string name="pref_build_commands_summary">Comandos sh listados no menu do botão Executar</string>
+    <string name="pref_build_commands_summary">Comandos sh listados no painel de compilação</string>
     <string name="build_gradle_command_title">Compilação por comando Gradle</string>
-    <string name="build_gradle_command_summary">O botão Executar pergunta como compilar: padrão, tarefas Gradle ou comandos sh personalizados, iniciados no contentor escolhido (bootstrap do Termux, distribuição Linux ou shell do sistema)</string>
+    <string name="build_gradle_command_summary">O painel de compilação (Compilar na barra de ferramentas rápida ou toque longo em Executar) lista tarefas Gradle e comandos sh personalizados, iniciados no contentor escolhido (bootstrap do Termux, distribuição Linux ou shell do sistema)</string>
     <string name="build_variables_title">Variáveis de ambiente</string>
     <string name="build_variables_message">Exportadas antes de cada comando de compilação, uma linha KEY=VALUE por variável (por exemplo JAVA_HOME, ANDROID_HOME, GRADLE_OPTS). Os valores podem usar variáveis existentes como $PATH.</string>
     <string name="build_variables_hint">JAVA_HOME=/usr/lib/jvm/java-17\nPATH=$JAVA_HOME/bin:$PATH</string>

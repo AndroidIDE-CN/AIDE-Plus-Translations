@@ -14,6 +14,10 @@
     <string name="app_update_download_title">Update to AIDE+ %1$s</string>
     <string name="app_update_metered">You are on a metered connection and the package is about %1$s. Download it now?</string>
     <string name="app_update_size_unknown">unknown size</string>
+    <string name="app_update_source">Download source</string>
+    <string name="app_update_source_direct">Direct from GitHub</string>
+    <string name="app_update_source_mirror">GitHub proxy (%1$s)</string>
+    <string name="app_update_source_configure">Configure proxy</string>
     <string name="app_update_download">Download</string>
     <string name="app_update_downloading">Downloading…</string>
     <string name="app_update_download_progress">%1$s of %2$s</string>

@@ -27,6 +27,9 @@
     <string name="hw_template_library">Android 库</string>
     <string name="hw_template_ndk">Android 应用 · NDK</string>
     <string name="hw_git_branch">Git：%1$s</string>
+    <string name="hw_continue_project">继续</string>
+    <string name="hw_last_opened">上次打开：%1$s</string>
+    <string name="hw_type_branch">%1$s · %2$s</string>
     <string name="hw_branches">全部分支</string>
     <string name="hw_branch_search">搜索分支名称</string>
     <string name="hw_branch_scope">显示本地和远程跟踪分支；查询远程可查看尚未获取的分支。查看不会切换或更新仓库。</string>

@@ -16,9 +16,9 @@
     <string name="build_environment_title">Build-Container</string>
     <string name="build_environment_follow_terminal">Standardumgebung des Terminals</string>
     <string name="build_no_project">Kein Projekt geöffnet</string>
-    <string name="pref_build_commands_summary">sh-Befehle im Menü der Ausführen-Schaltfläche</string>
+    <string name="pref_build_commands_summary">sh-Befehle im Build-Bereich</string>
     <string name="build_gradle_command_title">Build per Gradle-Befehl</string>
-    <string name="build_gradle_command_summary">Die Ausführen-Schaltfläche fragt nach der Build-Art: Standard, Gradle-Aufgaben oder eigene sh-Befehle, gestartet im gewählten Container (Termux-Bootstrap, Linux-Distribution oder System-Shell)</string>
+    <string name="build_gradle_command_summary">Der Build-Bereich (Build in der Schnellleiste oder lange auf Ausführen drücken) listet Gradle-Aufgaben und eigene sh-Befehle auf, gestartet im gewählten Container (Termux-Bootstrap, Linux-Distribution oder System-Shell)</string>
     <string name="build_variables_title">Umgebungsvariablen</string>
     <string name="build_variables_message">Werden vor jedem Build-Befehl exportiert, eine KEY=VALUE-Zeile pro Variable (z. B. JAVA_HOME, ANDROID_HOME, GRADLE_OPTS). Werte dürfen vorhandene Variablen wie $PATH verwenden.</string>
     <string name="build_variables_hint">JAVA_HOME=/usr/lib/jvm/java-17\nPATH=$JAVA_HOME/bin:$PATH</string>
@@ -37,4 +37,13 @@
     <string name="terminal_apk_no_profiles">Keine gespeicherten Signaturkonfigurationen. Füge eine unter Projekteigenschaften › Signatur hinzu.</string>
     <string name="terminal_apk_signing">%1$s wird signiert…</string>
     <string name="terminal_apk_failed">APK konnte nicht installiert werden</string>
+    <string name="build_sheet_title">Build</string>
+    <string name="build_sheet_project">Dieses Projekt</string>
+    <string name="build_sheet_plugins">Plugins</string>
+    <string name="build_sheet_hide">Im Build-Bereich ausblenden</string>
+    <string name="build_sheet_hidden">„%1$s“ ist ausgeblendet. In den Plugin-Details unter Projektaktionen wieder einschalten.</string>
+    <plurals name="build_sheet_actions">
+        <item quantity="one">%d Aktion</item>
+        <item quantity="other">%d Aktionen</item>
+    </plurals>
 </resources>

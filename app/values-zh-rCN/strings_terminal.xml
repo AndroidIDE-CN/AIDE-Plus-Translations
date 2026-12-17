@@ -10,9 +10,10 @@
     <string name="terminal_environment_debian_trixie">Debian 13 Trixie</string>
     <string name="terminal_environment_archlinux_current">Arch Linux（当前）</string>
     <string name="terminal_environment_linux">Linux 发行版</string>
-    <string name="terminal_environment_download_termux">下载官方 Termux 软件包</string>
     <string name="terminal_environment_installed">已安装：%1$s</string>
     <string name="terminal_environment_download_failed">下载失败：%1$s</string>
+    <string name="terminal_environment_install_failed">安装失败：%1$s</string>
+    <string name="terminal_environment_install_failed_short">安装失败</string>
     <string name="terminal_environment_interrupted">上一次环境操作已中断</string>
     <string name="terminal_environment_remove_termux">删除 Termux 环境</string>
     <string name="terminal_environment_remove_linux">删除发行版</string>
@@ -124,6 +125,8 @@
     <string name="terminal_environment_pause">暂停</string>
     <string name="terminal_environment_resume">继续</string>
     <string name="terminal_environment_paused">已暂停 · %1$s</string>
+    <string name="terminal_environment_downloading">下载中 · %1$s</string>
+    <string name="terminal_environment_transfer_failed">下载失败</string>
     <string name="terminal_environment_transfer_progress">%1$s / %2$s · %3$s/秒</string>
     <string name="terminal_environment_unknown_size">未知</string>
     <string name="terminal_environment_installing">正在校验并安装…</string>
@@ -200,6 +203,8 @@
     <string name="terminal_cortex_enabled">使用 Cortex 运行 Linux（试验）</string>
     <string name="terminal_cortex_details">Cortex 兼容性说明</string>
     <string name="terminal_cortex_warning">默认仍使用 PRoot，此开关只影响新启动的 Linux 命令。Cortex 需要专门适配的运行包，不能直接使用普通 Linux 镜像；它不是安全沙箱，也不提供完整 Linux 内核。Android 可能拒绝从应用目录执行，尤其是目标 API 29 及以上（AIDE+ 为 34）。不会申请 Root、降低目标 SDK 或静默回退。请下载或导入可信运行包，选择该实例后开启试用；关闭即可恢复 PRoot。</string>
+    <string name="terminal_uproot_enabled">使用 uProot 运行终端环境</string>
+    <string name="terminal_uproot_warning">终端环境（Linux 发行版与已安装的 Termux 环境）默认使用 uProot 运行。它的参数与 PRoot 相同，但在进程内拦截系统调用而不是逐个跟踪，装包、编译等大量读写文件的操作快好几倍，可直接使用普通 Linux 镜像。uProot 是新出的软件，遇到程序运行异常时关闭此开关，所有终端环境就都改用 PRoot（较慢，经过长期验证）。只影响新启动的命令。</string>
     <string name="terminal_cortex_import">导入 Cortex 运行包（.tar.gz）</string>
     <string name="terminal_cortex_import_summary">将准备好的兼容运行包导入为可命名的 Linux 实例，不覆盖现有环境。</string>
     <string name="terminal_cortex_exists">目标环境已存在，不会覆盖。请使用其它实例名称。</string>
@@ -212,6 +217,14 @@
     <string name="terminal_environment_new_instance_summary">同一发行版可安装多次，各实例的文件和名称独立</string>
     <string name="terminal_environment_restore">恢复环境备份</string>
     <string name="terminal_environment_restore_summary">恢复为新 Linux 实例；Termux 需空闲安装位置，不覆盖现有环境。</string>
+    <string name="terminal_environment_transfer">从其他版本导入</string>
+    <string name="terminal_environment_transfer_summary">把正式版、Beta 版或共存版里的 Linux 环境迁移或复制过来</string>
+    <string name="terminal_environment_transfer_item">%1$s · %2$s</string>
+    <string name="terminal_environment_transfer_message">迁移：把“%1$s”从 %2$s 移过来，瞬间完成，%2$s 里就没有这个环境了。\n复制：%2$s 里保留一份，这里再占同样大的空间。\n先关掉 %2$s（还在运行时在系统设置里结束它）。</string>
+    <string name="terminal_environment_transfer_move">迁移</string>
+    <string name="terminal_environment_transfer_copy">复制</string>
+    <string name="terminal_environment_transfer_running">%1$s 还在运行。先在系统设置里结束它，再导入。</string>
+    <string name="terminal_environment_transfer_none">其他已安装的版本里没有 Linux 环境，或者它们的签名不同、读不到。</string>
     <string name="terminal_environment_rename">重命名环境</string>
     <string name="terminal_environment_name_hint">名称，例如 ubuntu1</string>
     <string name="terminal_environment_name_error">请输入不重复的名称，长度 1–64 个字符，不能含换行。</string>

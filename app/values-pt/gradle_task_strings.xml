@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="gradle_task_no_type">Não foi indicado um tipo de tarefa. O AIDE+ não executa o código em doFirst / doLast.</string>
+    <string name="gradle_task_unknown_type">Nenhum plugin fornece o tipo de tarefa %1$s</string>
+    <string name="gradle_task_conflict">Não executada: os requisitos dependsOn / finalizedBy não cabem todos na ordem de compilação do AIDE+ (%1$s)</string>
+    <string name="gradle_task_unresolved">Estas definições só se conhecem ao executar o script e foram ignoradas: %1$s</string>
+    <string name="gradle_task_actions_ignored">O AIDE+ não executa o código em doFirst / doLast</string>
+    <string name="gradle_task_ignored_settings">Não suportado pelo AIDE+ e ignorado: %1$s</string>
+    <string name="gradle_task_exec_missing">Indique commandLine ou executable</string>
+    <string name="gradle_task_exec_exit">O comando terminou com o código de saída %1$d</string>
+    <string name="gradle_task_outside">Caminhos fora do projeto não são tocados: %1$s</string>
+    <string name="gradle_task_copy_missing">Indique from e into</string>
+    <string name="gradle_task_missing_source">Não encontrado, ignorado: %1$s</string>
+    <string name="gradle_task_delete_missing">Nada a apagar: indique delete</string>
+    <plurals name="gradle_task_copied">
+        <item quantity="one">%1$d ficheiro copiado</item>
+        <item quantity="other">%1$d ficheiros copiados</item>
+    </plurals>
+    <plurals name="gradle_task_deleted">
+        <item quantity="one">%1$d item apagado</item>
+        <item quantity="other">%1$d itens apagados</item>
+    </plurals>
+    <string name="gradle_task_lifecycle_not_run">Executada sozinha: as tarefas de compilação de que depende (%1$s) não são executadas</string>
+    <string name="gradle_task_run_title">Executar %1$s</string>
+    <string name="build_menu_declared_tasks">Tarefas em build.gradle…</string>
+    <string name="gradle_tasks_title">Tarefas em build.gradle</string>
+    <string name="gradle_task_in_build">executa na compilação</string>
+    <string name="gradle_task_not_in_build">fora da compilação</string>
+</resources>

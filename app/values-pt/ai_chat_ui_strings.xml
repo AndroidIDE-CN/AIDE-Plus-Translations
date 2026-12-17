@@ -50,7 +50,7 @@
     <string name="ai_stop_empty">O modelo devolveu uma resposta vazia</string>
     <string name="ai_stop_filtered">O fornecedor bloqueou esta resposta</string>
     <string name="ai_stop_context">A conversa já não cabe na janela de contexto</string>
-    <string name="ai_stop_context_detail">Compacte a conversa e continue, ou mude para um modelo com mais contexto.</string>
+    <string name="ai_stop_context_detail">Compacte a conversa e continue, comece uma nova conversa ou mude para um modelo com mais contexto.</string>
     <string name="ai_stop_scope">O projeto ou a conversa mudou, por isso esta rodada parou</string>
     <string name="ai_stop_interrupted">O app foi fechado durante esta rodada</string>
     <string name="ai_stop_error_network">Não foi possível contactar o fornecedor</string>

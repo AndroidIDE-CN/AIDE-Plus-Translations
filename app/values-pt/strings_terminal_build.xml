@@ -16,9 +16,9 @@
     <string name="build_environment_title">Contentor de compilação</string>
     <string name="build_environment_follow_terminal">Ambiente predefinido do terminal</string>
     <string name="build_no_project">Nenhum projeto aberto</string>
-    <string name="pref_build_commands_summary">Comandos sh listados no menu do botão Executar</string>
+    <string name="pref_build_commands_summary">Comandos sh listados no painel de compilação</string>
     <string name="build_gradle_command_title">Compilação por comando Gradle</string>
-    <string name="build_gradle_command_summary">O botão Executar pergunta como compilar: predefinido, tarefas Gradle ou comandos sh personalizados, iniciados no contentor escolhido (bootstrap do Termux, distribuição Linux ou shell do sistema)</string>
+    <string name="build_gradle_command_summary">O painel de compilação (Compilar na barra de ferramentas rápida ou toque longo em Executar) lista tarefas Gradle e comandos sh personalizados, iniciados no contentor escolhido (bootstrap do Termux, distribuição Linux ou shell do sistema)</string>
     <string name="build_variables_title">Variáveis de ambiente</string>
     <string name="build_variables_message">Exportadas antes de cada comando de compilação, uma linha KEY=VALUE por variável (por exemplo JAVA_HOME, ANDROID_HOME, GRADLE_OPTS). Os valores podem usar variáveis existentes como $PATH.</string>
     <string name="build_variables_hint">JAVA_HOME=/usr/lib/jvm/java-17\nPATH=$JAVA_HOME/bin:$PATH</string>
@@ -37,4 +37,13 @@
     <string name="terminal_apk_no_profiles">Não há configurações de assinatura guardadas. Adicione uma em Propriedades do projeto › Assinatura.</string>
     <string name="terminal_apk_signing">A assinar %1$s…</string>
     <string name="terminal_apk_failed">Não foi possível instalar a APK</string>
+    <string name="build_sheet_title">Compilar</string>
+    <string name="build_sheet_project">Este projeto</string>
+    <string name="build_sheet_plugins">Plugins</string>
+    <string name="build_sheet_hide">Ocultar do painel de compilação</string>
+    <string name="build_sheet_hidden">“%1$s” está oculto. Volte a ativá-lo em Ações de projeto nos detalhes do plugin.</string>
+    <plurals name="build_sheet_actions">
+        <item quantity="one">%d ação</item>
+        <item quantity="other">%d ações</item>
+    </plurals>
 </resources>

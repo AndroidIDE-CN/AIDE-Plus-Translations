@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="web_project_preview_title">Webprojekt-Vorschau…</string>
+    <string name="web_project_preview_message">Starten Sie zuerst den Entwicklungsserver im Terminal. Öffnen Sie seine HTTP(S)-Adresse im Editor oder auf einer separaten Seite.</string>
+    <string name="web_project_preview_inline">Vorschau im Editor</string>
+    <string name="web_project_preview_address">Serveradresse ändern…</string>
+    <string name="web_project_preview_external">Im externen Browser öffnen</string>
+    <string name="web_project_preview_failed">%1$s kann nicht geladen werden. Prüfen Sie Server und Adresse und laden Sie die Seite neu.</string>
+    <string name="web_project_preview_unavailable">Führen Sie das Projekt aus oder öffnen Sie die Webvorschau erneut über den Build-Bereich.</string>
+</resources>

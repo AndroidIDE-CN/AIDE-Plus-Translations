@@ -46,7 +46,7 @@
     <string name="component_switching">正在切换到 %1$s %2$s…</string>
     <string name="component_switched">已改用 %1$s %2$s</string>
     <string name="component_installed_message">%1$s %2$s 已安装并启用</string>
-    <string name="component_details">版本：%1$s\n上游：%2$s\n提交：%3$s\n许可证：%4$s\n要求：%5$s，Android API %6$d 或更高</string>
+    <string name="component_details">组件版本：%1$s\n上游发布页：%2$s\n提交：%3$s\n许可证：%4$s\n要求：%5$s，Android API %6$d 或更高</string>
     <string name="component_details_download">下载地址：%1$s\nSHA-256：%2$s\n大小：%3$s，解压后 %4$s</string>
     <string name="component_details_published">发布时间：%1$s</string>
     <string name="component_details_directory">目录：%1$s</string>

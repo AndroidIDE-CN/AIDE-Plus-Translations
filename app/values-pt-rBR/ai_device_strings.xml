@@ -23,6 +23,7 @@
     <string name="device_root_title">Controlar o celular como root?</string>
     <string name="device_root_message">Com root, a IA executa comandos input e uiautomator como superusuário. Cada ferramenta de controle do celular continua a pedir aprovação antes de executar, mas se mudar estas ferramentas para automático, uma única decisão errada do modelo pode tocar em qualquer coisa, alterar configurações do sistema, enviar mensagens ou apagar dados — e o root contorna as proteções que o Android normalmente aplica.\n\nAtive isto apenas num dispositivo que controla, mantenha as ferramentas em “confirmar sempre” e acompanhe o que a IA faz. Você pode desativá-lo aqui a qualquer momento.</string>
     <string name="device_approval_warning">Isto atua sobre todo o celular e não apenas sobre o projeto: pode tocar, escrever e abrir apps em qualquer lugar. Verifique a tela e o alvo antes de permitir; nunca permita pagamentos, downloads, alterações de segurança ou mensagens que não pediu.</string>
+    <string name="device_approve_scope_session">“Permitir nesta conversa” vale para todas as ações no celular nesta conversa (tocar, deslizar, escrever, teclas, abrir apps). Uma conversa nova volta a perguntar.</string>
     <string name="device_root_confirm">Ativar controle com root</string>
     <string name="device_root_confirm_wait">Ativar (%1$d s)</string>
 </resources>

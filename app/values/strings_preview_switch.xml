@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="preview_switch_code">Code</string>
+    <string name="preview_switch_preview">Preview</string>
+    <string name="preview_switch_choose">Choose preview</string>
+    <string name="preview_switch_code_a11y">Show the code</string>
+    <string name="preview_switch_preview_a11y">Show the preview: %1$s</string>
+    <string name="preview_switch_remember">Always use it for %1$s files</string>
+    <string name="preview_switch_remember_hint">You can change this in Settings › File types and handlers.</string>
+    <string name="preview_switch_split">Split</string>
+    <string name="preview_switch_split_a11y">Show the code and the preview side by side</string>
+    <string name="preview_split_divider">Drag to resize the code and preview panes. Double-tap to split them evenly.</string>
+</resources>

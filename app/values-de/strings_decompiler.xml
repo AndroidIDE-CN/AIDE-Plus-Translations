@@ -5,4 +5,6 @@
     <string name="decompiler_show_source_title">Dekompilierten Quelltext von Klassen anzeigen</string>
     <string name="decompiler_show_source_summary">.class-Dateien und Bibliotheksklassen ohne Quellen als dekompiliertes Java öffnen (schreibgeschützt). Aus zeigt die Klassenübersicht</string>
     <string name="decompiler_engine_title">Decompiler</string>
+    <string name="decompiler_vineflower_missing_message">Installiere das Vineflower-Plugin, um diese Engine zu verwenden.</string>
+    <string name="decompiler_vineflower_install">Plugin installieren</string>
 </resources>

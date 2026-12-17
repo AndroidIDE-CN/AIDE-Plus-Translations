@@ -43,16 +43,6 @@
     <string name="pv_fact_package">Package name</string>
     <string name="pv_fact_min_sdk">Minimum SDK</string>
     <string name="pv_fact_target_sdk">Target SDK</string>
-    <string name="pv_copy">Copy</string>
-    <string name="pv_media_error">This device cannot play the file. Try opening it with another app.</string>
-    <string name="pv_media_tap">Tap to show playback controls</string>
-    <string name="pv_pdf_error">This PDF is damaged or not supported.</string>
-    <string name="pv_pdf_protected">This PDF is password protected. Open it with another app.</string>
-    <string name="pv_sqlite_error">Cannot open this database read-only.</string>
-    <string name="pv_sqlite_empty">This database has no tables</string>
-    <string name="pv_sqlite_tables">Tables</string>
-    <string name="pv_sqlite_views">Views</string>
-    <string name="pv_sqlite_first_rows">Showing the first %1$d of %2$d rows</string>
     <string name="pv_certificate">Certificate</string>
     <string name="pv_certificate_number">Certificate %1$d</string>
     <string name="pv_certificate_error">Not a readable X.509 certificate.</string>
@@ -76,20 +66,17 @@
         <item quantity="one">%1$d line</item>
         <item quantity="other">%1$d lines</item>
     </plurals>
-    <plurals name="pv_pages">
-        <item quantity="one">%1$d page</item>
-        <item quantity="other">%1$d pages</item>
-    </plurals>
-    <plurals name="pv_tables">
-        <item quantity="one">%1$d table</item>
-        <item quantity="other">%1$d tables</item>
-    </plurals>
-    <plurals name="pv_rows">
-        <item quantity="one">%1$d row</item>
-        <item quantity="other">%1$d rows</item>
-    </plurals>
-    <plurals name="pv_columns">
-        <item quantity="one">%1$d column</item>
-        <item quantity="other">%1$d columns</item>
-    </plurals>
+    <string name="optional_preview_required">Preview plugin required</string>
+    <string name="optional_preview_message">Install the %1$s plugin to preview this file. File information and hexadecimal view remain available from More.</string>
+    <string name="optional_preview_install">Install %1$s plugin</string>
+    <string name="optional_preview_subtitle">This format is provided by an optional plugin.</string>
+    <string name="optional_plugin_pdf">PDF</string>
+    <string name="optional_plugin_sqlite">SQLite</string>
+    <string name="optional_plugin_media">audio and video</string>
+    <string name="optional_plugin_binary_plist">binary plist</string>
+    <string name="optional_plugin_install_title">Install %1$s plugin</string>
+    <string name="optional_plugin_catalog_checking">Checking the official plugin catalog…</string>
+    <string name="optional_plugin_not_listed">The official plugin catalog does not list %1$s yet.</string>
+    <string name="optional_plugin_catalog_unavailable">Could not read the official plugin catalog for %1$s. Check your connection and try again.</string>
+    <string name="optional_plugin_retry">Retry</string>
 </resources>

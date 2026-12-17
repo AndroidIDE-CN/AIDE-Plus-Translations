@@ -5,4 +5,6 @@
     <string name="decompiler_show_source_title">Mostrar código descompilado de classes</string>
     <string name="decompiler_show_source_summary">Abrir ficheiros .class e classes de bibliotecas sem código-fonte como Java descompilado (só de leitura). Desativado mostra o resumo da classe</string>
     <string name="decompiler_engine_title">Descompilador</string>
+    <string name="decompiler_vineflower_missing_message">Instale o plugin Vineflower para usar este mecanismo.</string>
+    <string name="decompiler_vineflower_install">Instalar plugin</string>
 </resources>

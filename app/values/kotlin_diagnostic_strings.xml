@@ -21,6 +21,8 @@
     <string name="kotlin_diagnostic_suspend_context_advice">Call this function from a coroutine or another suspend function. In Compose, use an appropriate effect such as LaunchedEffect for side effects.</string>
     <string name="kotlin_diagnostic_unsafe_call">Receiver may be null</string>
     <string name="kotlin_diagnostic_unsafe_call_advice">Check for null or use a safe call (?.). Do not use !! unless the value is guaranteed to be non-null.</string>
+    <string name="kotlin_diagnostic_language_version">Requires Kotlin %1$s language support</string>
+    <string name="kotlin_diagnostic_language_version_advice">Select or download Kotlin %1$s in Toolchain Manager, or enable the required language feature in the installed component.</string>
     <string name="kotlin_diagnostic_other_advice">Read the complete diagnostic below for context. The original text is preserved for copying and troubleshooting.</string>
     <string name="kotlin_diagnostic_unknown">Kotlin compiler diagnostic</string>
 </resources>

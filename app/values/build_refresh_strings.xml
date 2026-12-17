@@ -2,4 +2,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="build_refresh_reload_project_title">Reload project on Refresh Build</string>
     <string name="build_refresh_reload_project_summary">Before a Refresh Build, read the build scripts, version catalogs and dependencies again instead of reusing the loaded project information</string>
+    <string name="build_tools_process_title">Compile in a separate process</string>
+    <string name="build_tools_process_summary">Run kotlinc, KSP and annotation processors in their own process: a compile that runs out of memory or a crashing processor no longer takes down the editor and code analysis. The first build after a while loads the compiler again.</string>
 </resources>

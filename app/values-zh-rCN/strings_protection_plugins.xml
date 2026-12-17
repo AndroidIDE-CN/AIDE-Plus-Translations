@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="protection_plugin_conflict">%2$s 已启用，无法启用 %1$s。APK 加壳或虚拟化插件只能启用一个。</string>
+    <string name="protection_plugin_required">请先在「插件」中安装并启用 %1$s，再构建此模块。</string>
+    <string name="protection_plugins_manage">管理保护插件</string>
+    <string name="protection_plugins_not_enabled">未启用：%1$s</string>
+</resources>

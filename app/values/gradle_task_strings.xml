@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="gradle_task_no_type">No task type is given. AIDE+ does not run the code in doFirst / doLast.</string>
+    <string name="gradle_task_unknown_type">No plugin provides the task type %1$s</string>
+    <string name="gradle_task_conflict">Not run: its dependsOn / finalizedBy requirements cannot all be met in the AIDE+ build order (%1$s)</string>
+    <string name="gradle_task_unresolved">These settings need the script to run before their values are known and were left out: %1$s</string>
+    <string name="gradle_task_actions_ignored">The code in doFirst / doLast is not run by AIDE+</string>
+    <string name="gradle_task_ignored_settings">Not supported by AIDE+ and ignored: %1$s</string>
+    <string name="gradle_task_exec_missing">Set commandLine or executable</string>
+    <string name="gradle_task_exec_exit">The command exited with code %1$d</string>
+    <string name="gradle_task_outside">Refusing to touch a path outside the project: %1$s</string>
+    <string name="gradle_task_copy_missing">Set from and into</string>
+    <string name="gradle_task_missing_source">Not found, skipped: %1$s</string>
+    <string name="gradle_task_delete_missing">Nothing to delete: set delete</string>
+    <plurals name="gradle_task_copied">
+        <item quantity="one">Copied %1$d file</item>
+        <item quantity="other">Copied %1$d files</item>
+    </plurals>
+    <plurals name="gradle_task_deleted">
+        <item quantity="one">Deleted %1$d item</item>
+        <item quantity="other">Deleted %1$d items</item>
+    </plurals>
+    <string name="gradle_task_lifecycle_not_run">Run on its own: the build tasks it depends on (%1$s) are not run</string>
+    <string name="gradle_task_run_title">Run %1$s</string>
+    <string name="build_menu_declared_tasks">Tasks in build.gradle…</string>
+    <string name="gradle_tasks_title">Tasks in build.gradle</string>
+    <string name="gradle_task_in_build">runs in builds</string>
+    <string name="gradle_task_not_in_build">not part of the build</string>
+</resources>

@@ -14,6 +14,10 @@
     <string name="app_update_download_title">Atualizar para o AIDE+ %1$s</string>
     <string name="app_update_metered">Você está em uma conexão limitada e o pacote tem cerca de %1$s. Baixar agora?</string>
     <string name="app_update_size_unknown">tamanho desconhecido</string>
+    <string name="app_update_source">Origem do download</string>
+    <string name="app_update_source_direct">Direto do GitHub</string>
+    <string name="app_update_source_mirror">Proxy do GitHub (%1$s)</string>
+    <string name="app_update_source_configure">Configurar proxy</string>
     <string name="app_update_download">Baixar</string>
     <string name="app_update_downloading">Baixando…</string>
     <string name="app_update_download_progress">%1$s de %2$s</string>

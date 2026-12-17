@@ -73,4 +73,19 @@
     <string name="project_logging_removed">已从工程中移除 liblog。</string>
     <string name="project_logging_kept">已从工程中移除 liblog。下列内容是你改过或添加的，予以保留：\n%1$s</string>
     <string name="project_logging_failed">移除 liblog 失败：%1$s</string>
+    <string name="logcat_settings_category">LogCat</string>
+    <string name="logcat_visible_lines_title">LogCat 显示的行数</string>
+    <string name="logcat_visible_lines_summary">显示最新的 %1$s 行（符合筛选的）</string>
+    <string name="logcat_search_hint_query">搜索，或 tag:、package:mine、level:、is:crash …</string>
+    <string name="logcat_search_problem">没看懂这个查询（%1$s），按原文查找</string>
+    <string name="logcat_last_crash">最近一次崩溃</string>
+    <string name="logcat_no_crash">保留的日志里没有崩溃</string>
+    <string name="logcat_copy_crash">复制</string>
+    <string name="logcat_ask_ai">问 AI</string>
+    <string name="logcat_ask_ai_prompt">我的应用崩溃了，请说明原因和修改办法：\n\n%1$s</string>
+    <string name="logcat_export">保存为文件</string>
+    <string name="logcat_share">分享</string>
+    <string name="logcat_exported">已把 %1$d 行保存到 %2$s</string>
+    <string name="logcat_export_failed">没能保存日志：%1$s</string>
+    <string name="logcat_nothing_to_export">没有符合筛选的日志</string>
 </resources>

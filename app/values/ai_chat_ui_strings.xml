@@ -50,7 +50,7 @@
     <string name="ai_stop_empty">The model returned an empty reply</string>
     <string name="ai_stop_filtered">The provider blocked this reply</string>
     <string name="ai_stop_context">The conversation no longer fits the context window</string>
-    <string name="ai_stop_context_detail">Compact the conversation and continue, or switch to a model with a larger context.</string>
+    <string name="ai_stop_context_detail">Compact the conversation and continue, start a new chat, or switch to a model with a larger context.</string>
     <string name="ai_stop_scope">The project or chat changed, so this turn stopped</string>
     <string name="ai_stop_interrupted">The app was closed during this turn</string>
     <string name="ai_stop_error_network">Could not reach the provider</string>

@@ -27,6 +27,9 @@
     <string name="hw_template_library">Android-Bibliothek</string>
     <string name="hw_template_ndk">Android-App · NDK</string>
     <string name="hw_git_branch">Git: %1$s</string>
+    <string name="hw_continue_project">Fortsetzen</string>
+    <string name="hw_last_opened">Zuletzt geöffnet: %1$s</string>
+    <string name="hw_type_branch">%1$s · %2$s</string>
     <string name="hw_branches">Alle Branches</string>
     <string name="hw_branch_search">Branch-Namen suchen</string>
     <string name="hw_branch_scope">Lokale und Remote-Tracking-Branches. Remote abfragen, um noch nicht abgerufene Branches zu sehen. Die Ansicht ändert das Repository nicht.</string>

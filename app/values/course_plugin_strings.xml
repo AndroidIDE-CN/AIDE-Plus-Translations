@@ -42,4 +42,5 @@
     <string name="course_pack_removed">The plugin that provides “%1$s” was turned off or removed. The lesson project stays open as a normal project, and your progress is kept.</string>
     <string name="course_exit">Exit course</string>
     <string name="course_exited">Left the course. Your progress is kept.</string>
+    <string name="course_open_complete">Open complete course</string>
 </resources>

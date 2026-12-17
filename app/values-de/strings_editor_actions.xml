@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="editor_action_running">%1$s läuft…</string>
+    <string name="editor_action_failed">%1$s fehlgeschlagen</string>
+    <string name="editor_action_text_changed">Der Text hat sich geändert, während %1$s lief; das Ergebnis wurde nicht übernommen.</string>
+    <string name="main_menu_plugin_actions">Plugins</string>
+</resources>

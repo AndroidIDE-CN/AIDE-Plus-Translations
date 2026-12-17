@@ -110,6 +110,8 @@
     <string name="l10n_preferences_setting_zeroaicy_title_1fff27db">APK installation</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_8d5f6512">Allow Java console projects to extend AIDE classes (add AIDE as a compile-only dependency yourself)</string>
     <string name="l10n_preferences_setting_zeroaicy_title_20979d11">Java console host mode</string>
+    <string name="l10n_preferences_setting_zeroaicy_summary_c93d1a08">When enabled, Java console projects run in the output page process and can access its Activity (for example, for libGDX previews). Stopping, System.exit, or a native crash closes the output page. Run again from the editor.</string>
+    <string name="l10n_preferences_setting_zeroaicy_title_4b8f2e71">Java console same-process mode</string>
     <string name="l10n_preferences_setting_zeroaicy_title_81a94d85">Build</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_9e1d8c04">Injects ADRT logging into debug builds (Java and Kotlin) so app logs reach LogCat. Breakpoint builds (debug-aide) always include it; release never does. Applies to the next build, no restart needed.</string>
     <string name="l10n_preferences_setting_zeroaicy_title_acf05d5b">Enable adrt log injection</string>

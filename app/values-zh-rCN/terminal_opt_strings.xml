@@ -27,6 +27,7 @@
     <string name="terminal_error_http">服务器返回错误（HTTP %1$s）。</string>
     <string name="terminal_error_checksum">下载的文件已损坏（校验和不符），已丢弃，请重新下载。</string>
     <string name="terminal_error_offline_archive">没有可用于离线安装的完整安装包。</string>
+    <string name="terminal_error_file_access">没有权限访问 %1$s。</string>
     <string name="terminal_environment_disk_calculating">占用空间：正在计算…</string>
     <string name="terminal_environment_disk_used">占用空间：%1$s</string>
     <string name="terminal_environment_disk_apt_cache">apt 缓存：%1$s</string>

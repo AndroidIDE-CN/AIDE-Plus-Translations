@@ -16,9 +16,9 @@
     <string name="build_environment_title">构建容器</string>
     <string name="build_environment_follow_terminal">终端默认环境</string>
     <string name="build_no_project">没有打开的项目</string>
-    <string name="pref_build_commands_summary">运行按钮菜单中列出的 sh 命令</string>
+    <string name="pref_build_commands_summary">构建面板中列出的 sh 命令</string>
     <string name="build_gradle_command_title">Gradle 命令构建</string>
-    <string name="build_gradle_command_summary">运行按钮询问构建方式：默认、Gradle 任务或自定义 sh 命令，在所选容器（Termux bootstrap、Linux 发行版或系统 Shell）中启动</string>
+    <string name="build_gradle_command_summary">构建面板（快捷工具栏的“构建”或长按运行按钮）里列出 Gradle 任务与自定义 sh 命令，在所选容器（Termux bootstrap、Linux 发行版或系统 Shell）中启动</string>
     <string name="build_variables_title">环境变量</string>
     <string name="build_variables_message">每次执行构建命令前导出，每行一个 KEY=VALUE（如 JAVA_HOME、ANDROID_HOME、GRADLE_OPTS），值中可以引用 $PATH 等已有变量。</string>
     <string name="build_variables_hint">JAVA_HOME=/usr/lib/jvm/java-17\nPATH=$JAVA_HOME/bin:$PATH</string>
@@ -37,4 +37,13 @@
     <string name="terminal_apk_no_profiles">没有已保存的签名配置，可在项目属性的“签名”中添加。</string>
     <string name="terminal_apk_signing">正在签名 %1$s…</string>
     <string name="terminal_apk_failed">无法安装 APK</string>
+    <string name="build_sheet_title">构建</string>
+    <string name="build_sheet_project">本工程</string>
+    <string name="build_sheet_plugins">插件</string>
+    <string name="build_sheet_hide">从构建面板隐藏</string>
+    <string name="build_sheet_hidden">已隐藏“%1$s”，可在插件详情的“工程动作”里重新打开。</string>
+    <plurals name="build_sheet_actions">
+        <item quantity="one">%d 个动作</item>
+        <item quantity="other">%d 个动作</item>
+    </plurals>
 </resources>

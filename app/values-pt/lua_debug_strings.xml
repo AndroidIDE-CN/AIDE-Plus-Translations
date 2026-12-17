@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="lua_debug_title">Depurador Lua</string>
+    <string name="lua_debug_action">Depurar (LuaJ)</string>
+    <string name="lua_debug_failed">Falhou: %1$s</string>
+    <string name="lua_debug_output">Saída</string>
+    <string name="lua_debug_input_hint">Entrada (enviada para io.read)</string>
+    <string name="lua_debug_send">Enviar</string>
+    <string name="lua_debug_luaj_note">Roda no LuaJ (Lua 5.2): sem módulos C, e parte da sintaxe do Lua 5.3/5.4 não é suportada. São usados os pontos de interrupção da margem do editor.</string>
+    <string name="lua_debug_running_hint">Rodando… Defina pontos de interrupção na margem de arquivos .lua; use Pausar para parar na próxima linha.</string>
+    <string name="lua_debug_ended">Concluído</string>
+    <string name="lua_debug_stopped">Parado</string>
+    <string name="lua_debug_paused">Pausado em %1$s:%2$d (%3$s)</string>
+    <string name="lua_debug_frame">%1$s · %2$s:%3$d</string>
+    <string name="lua_debug_variable">%1$s · %2$s</string>
+    <string name="lua_debug_copied">Copiado</string>
+    <string name="lua_debug_restart">Executar de novo</string>
+    <string name="lua_debug_open_editor">Abrir no editor</string>
+    <string name="lua_debug_expression_hint">Expressão Lua, ex.: t.name ou #list</string>
+</resources>

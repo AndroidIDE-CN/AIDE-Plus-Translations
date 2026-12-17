@@ -3,6 +3,8 @@
     <string name="preference_title_keystore_password">Passwort für benutzerdefinierten Signaturschlüssel festlegen</string>
     <string name="preference_title_cpp_language_server">C/C++-Sprachserver</string>
     <string name="preference_summary_cpp_language_server">Wählen Sie den Sprachserver für C/C++: clangd (Standard, verwendet das installierte NDK) oder clice (separat zu installieren, Hintergrundindex und clang-tidy). Solange clice nicht installiert ist, wird clangd verwendet.</string>
+    <string name="preference_title_cpp_project_compile_commands">compile_commands.json ins Projekt schreiben</string>
+    <string name="preference_summary_cpp_project_compile_commands">Wenn der integrierte C/C++-Sprachserver ein Modul einrichtet, wird die Kompilierungsdatenbank auch ins Projekt geschrieben (Modulordner bzw. Wurzel eines ndk-build-Projekts) – für clangd im Terminal, Sprachserver aus Plugins und den KI-Assistenten. Sie enthält absolute Pfade dieses Geräts; tragen Sie sie in .gitignore ein.</string>
     <string name="course_android_app_basics_7_designer_task">Tippe auf %1$s, öffne die Attribute über die Leiste am rechten Rand und setze !_android:text_! auf %2$s.</string>
     <string name="course_android_app_basics_8_designer_task">Tippe auf %1$s, öffne die Attribute über die Leiste am rechten Rand und setze !_android:textSize_! auf %2$s.</string>
     <string name="course_android_app_basics_9_designer_task">Tippe auf %1$s, öffne die Attribute über die Leiste am rechten Rand und setze !_android:textSize_! auf %2$s.</string>
@@ -370,7 +372,7 @@
     <string name="toolchain_title">Werkzeugketten</string>
     <string name="toolchain_version_count">%1$s · %2$d verfügbare Optionen</string>
     <string name="toolchain_summary">Android-SDK-Plattformen, NDK, CMake und Kotlin-Compiler an einem Ort</string>
-    <string name="toolchain_intro">Installiere nur benötigte Versionen. CMake-Projekte verwenden die im Projekt konfigurierten Versionen; ndk-build verwendet das unten ausgewählte NDK. CMake 3.31 benötigt ein NDK neuer als r24.</string>
+    <string name="toolchain_intro">Installiere nur benötigte Versionen: NDK, CMake, SDK-Build-Tools und LLVM, die auf Android laufen. Eine im Projekt gesetzte Version hat Vorrang; sonst verwenden CMake-Builds die unter „Standards &amp; Verwendung“ gewählten Standards, und ndk-build verwendet das dafür ausgewählte NDK. CMake 3.31 benötigt ein NDK neuer als r24.</string>
     <string name="toolchain_select_ndk">NDK-Version wählen</string>
     <string name="toolchain_select_cmake">CMake-Version wählen</string>
     <string name="toolchain_download">Herunterladen und installieren</string>
@@ -417,7 +419,7 @@
     <string name="toolchain_arm64_only">Diese Pakete benötigen ein ARM64-Android-Gerät.</string>
     <string name="toolchain_requires_api">Benötigt Android API %1$d oder höher</string>
     <string name="toolchain_sources">Quellen und Lizenzen</string>
-    <string name="toolchain_sources_info">Download-Katalog: ausschließlich aus MrIkso/AndroidIDE-NDK und ZeroAicy/AIDE-Ndk-Install zusammengestellt, einschließlich Drittanbieter-Assets, auf die ihre Installationsskripte ausdrücklich verweisen. Bezeichnungen nennen das tatsächliche Hosting-Repository; jeder Eintrag enthält sein Quellskript oder Release. Bereits installierte Versionen außerhalb des Katalogs bleiben nutzbar, einschließlich OLLVM; derzeit wird kein OLLVM-Download angeboten.\n\nhttps://github.com/MrIkso/AndroidIDE-NDK\nhttps://github.com/ZeroAicy/AIDE-Ndk-Install\n\nInstaller-Anpassungen: ZeroAicy/AIDE-Ndk-Install (AGPL-3.0), ursprünglich von MrIkso. Original-Paketlizenzen und Upstream-Hinweise in assets/toolchains bleiben erhalten. Downloads verwenden SHA-256-Prüfung und getrennte Versionsverzeichnisse, ohne installierte Werkzeuge zu überschreiben.</string>
+    <string name="toolchain_sources_info">AndroidIDE-CN veröffentlicht die Pakete mit den Versionsnummern der Originalprojekte. Der Katalog wird im Hintergrund aktualisiert. Bei Verbindungsproblemen gelten die integrierten Einträge. Installierte Pakete aus früheren Quellen und die Standardauswahl bleiben erhalten.\n\nhttps://github.com/AndroidIDE-CN/AIDE-Plus-NDK\nhttps://github.com/AndroidIDE-CN/AIDE-Plus-CMake\nhttps://github.com/AndroidIDE-CN/AIDE-Plus-SDK\nhttps://github.com/AndroidIDE-CN/AIDE-Plus-LLVM\n\nInstaller-Anpassungen: ZeroAicy/AIDE-Ndk-Install (AGPL-3.0), ursprünglich von MrIkso. Original-Paketlizenzen und Upstream-Hinweise in assets/toolchains bleiben erhalten. Downloads verwenden SHA-256-Prüfung und getrennte Versionsverzeichnisse, ohne installierte Werkzeuge zu überschreiben.</string>
     <string name="toolchain_kotlin_missing">Nicht installiert. Lade kotlinc in der Werkzeugkettenverwaltung herunter oder installiere es aus einer Datei; bis dahin können .kt-Dateien nicht kompiliert werden.</string>
     <string name="l10n_activity_icon_library_text_e2e93aca">Füllung</string>
     <string name="l10n_activity_icon_library_text_435c5259">Kategorie</string>
@@ -529,6 +531,8 @@
     <string name="l10n_preferences_setting_zeroaicy_title_1fff27db">APK-Installation</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_8d5f6512">Die Java-Konsole kann nach Aktivierung AIDE-Klassen erweitern (AIDE-Abhängigkeit selbst nur für die Kompilierung hinzufügen)</string>
     <string name="l10n_preferences_setting_zeroaicy_title_20979d11">Hostmodus der Java-Konsole</string>
+    <string name="l10n_preferences_setting_zeroaicy_summary_c93d1a08">Ist diese Option aktiviert, laufen Java-Konsolenprojekte im selben Prozess wie die Ausgabeseite und können auf deren Activity zugreifen, etwa für eine Vorschau mit libGDX. Wenn Sie das Programm stoppen, es System.exit aufruft oder der native Code abstürzt, schließt sich die Ausgabeseite. Starten Sie das Programm erneut über den Editor.</string>
+    <string name="l10n_preferences_setting_zeroaicy_title_4b8f2e71">Java-Konsole im Prozess der Ausgabeseite</string>
     <string name="l10n_preferences_setting_zeroaicy_title_81a94d85">Erstellung</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_9e1d8c04">Fügt Debug-Builds (Java und Kotlin) ADRT-Protokollierung hinzu, damit App-Protokolle in LogCat erscheinen. Haltepunkt-Builds (debug-aide) enthalten sie immer, Release nie. Gilt ab dem nächsten Build, ohne Neustart.</string>
     <string name="l10n_preferences_setting_zeroaicy_title_acf05d5b">ADRT-Protokollinjektion aktivieren</string>
@@ -1709,7 +1713,7 @@
     <string name="toolchain_active_overview">NDK (ndk-build): %1$s\nCMake: Auswahl je Projekt</string>
     <string name="toolchain_sdk_manager">SDK-Manager</string>
     <string name="toolchain_shared_title">NDK / CMake der Haupt-App verwenden</string>
-    <string name="toolchain_shared_on">An: verwendet NDK und CMake von %1$s. Installieren oder Entfernen hier ändert die Kopie dieser App</string>
+    <string name="toolchain_shared_on">An: kombiniert NDK und CMake dieser App mit %1$s. Installation und Entfernen betreffen weiterhin die Haupt-App</string>
     <string name="toolchain_shared_off">Aus: diese App verwendet ihr eigenes NDK und CMake</string>
     <string name="toolchain_shared_not_installed">%1$s ist nicht installiert; diese App verwendet ihr eigenes NDK und CMake</string>
     <string name="toolchain_shared_different_user">%1$s ist anders signiert und kann nicht geteilt werden; diese App verwendet ihr eigenes NDK und CMake</string>

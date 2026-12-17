@@ -198,4 +198,18 @@
         <item quantity="one">%1$d Eintrag</item>
         <item quantity="other">%1$d Einträge</item>
     </plurals>
+    <string name="ai_ui_export_html">Als HTML exportieren</string>
+    <string name="ai_ui_export_image">Als Bild exportieren</string>
+    <string name="ai_ui_export_with_thinking">Denkprozess einbeziehen</string>
+    <string name="ai_ui_export_with_tools">Werkzeugaufrufe einbeziehen</string>
+    <string name="ai_ui_export_save">Im Projekt speichern (.aide/chats/)</string>
+    <string name="ai_ui_export_share">Teilen</string>
+    <string name="ai_ui_export_you">Du</string>
+    <string name="ai_ui_export_assistant">KI</string>
+    <string name="ai_ui_export_tool">Werkzeug</string>
+    <string name="ai_ui_export_error">Fehler</string>
+    <string name="ai_ui_export_failed">fehlgeschlagen</string>
+    <string name="ai_ui_export_model">Modell</string>
+    <string name="ai_ui_export_project">Projekt</string>
+    <string name="ai_ui_export_image_too_long">Der Chat ist für Bilder zu lang (mehr als %1$d). Exportiere ihn stattdessen als HTML.</string>
 </resources>

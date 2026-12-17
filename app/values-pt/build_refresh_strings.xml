@@ -2,4 +2,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="build_refresh_reload_project_title">Recarregar o projeto ao atualizar a compilação</string>
     <string name="build_refresh_reload_project_summary">Antes de “Atualizar compilação”, ler de novo os scripts de compilação, os catálogos de versões e as dependências em vez de reutilizar as informações do projeto já carregadas</string>
+    <string name="build_tools_process_title">Compilar em um processo separado</string>
+    <string name="build_tools_process_summary">O kotlinc, o KSP e os processadores de anotações rodam em um processo próprio: uma compilação sem memória ou um processador que trava não derruba mais o editor e a análise de código. Após alguns minutos parado, o compilador é carregado de novo.</string>
 </resources>

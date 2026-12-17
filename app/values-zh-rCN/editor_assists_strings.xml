@@ -15,7 +15,11 @@
     <string name="editor_occurrence_title">相同符号高亮</string>
     <string name="editor_occurrence_summary">描出光标所在标识符在当前屏幕里的其它出现位置。只按词法判断，会跳过字符串、注释和关键字，不区分作用域，同名符号会一起描出。</string>
     <string name="editor_auto_closing_title">智能括号配对</string>
-    <string name="editor_auto_closing_summary">在 Java、Kotlin、C/C++、AIDL、Gradle/Groovy、Dart、Lua、TOML、shell、CMake、smali 及 JSON/JSONC 中配对括号与引号、包裹选区、删除空对。XML/SVG 自动闭合标签并配对或删除空的属性引号。关闭后沿用原生输入。</string>
+    <string name="editor_auto_closing_summary">在 Java、Kotlin、C/C++、AIDL、Gradle/Groovy、Dart、Lua、TOML、shell、CMake、smali、Python、JavaScript/TypeScript、Go、Rust、PHP、Swift、C#、Ruby、SQL、YAML、JSON/JSONC 及插件带来的语言中配对括号与引号、包裹选区、删除空对。XML/SVG 自动闭合标签并配对或删除空的属性引号。关闭后沿用原生输入。</string>
+    <string name="editor_smart_indent_title">智能缩进</string>
+    <string name="editor_smart_indent_summary">Java、Kotlin、C/C++、Gradle、XML/HTML 与 CSS 以外的语言（如 Python、JavaScript/TypeScript、Lua、Go、Rust、shell 与插件带来的语言）：回车后按语言规则缩进新行、续写注释、补上缺少的 end，输入 }、end、else: 时自动退一级。关闭后照抄上一行的缩进。</string>
+    <string name="completion_call_parentheses_title">补全函数时加括号</string>
+    <string name="completion_call_parentheses_summary">语言服务器只给出函数、方法的名字时（Lua、Python、TypeScript 等），插入 名字() 并把光标放在括号里，没有参数时放在括号后面。导入语句、装饰器、声明处或后面已有 ( 时不加。</string>
     <string name="editor_inline_title">行内错误提示</string>
     <string name="editor_inline_summary">在代码后显示实时诊断摘要，点按查看详情；构建错误仍保留在错误列表中。</string>
     <string name="editor_diagnostic_tooltip_title">错误显示为光标处提示</string>

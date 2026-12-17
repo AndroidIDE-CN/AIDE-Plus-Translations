@@ -198,4 +198,18 @@
         <item quantity="one">%1$d item</item>
         <item quantity="other">%1$d itens</item>
     </plurals>
+    <string name="ai_ui_export_html">Exportar como HTML</string>
+    <string name="ai_ui_export_image">Exportar como imagem</string>
+    <string name="ai_ui_export_with_thinking">Incluir raciocínio</string>
+    <string name="ai_ui_export_with_tools">Incluir chamadas de ferramentas</string>
+    <string name="ai_ui_export_save">Salvar no projeto (.aide/chats/)</string>
+    <string name="ai_ui_export_share">Compartilhar</string>
+    <string name="ai_ui_export_you">Você</string>
+    <string name="ai_ui_export_assistant">IA</string>
+    <string name="ai_ui_export_tool">Ferramenta</string>
+    <string name="ai_ui_export_error">Erro</string>
+    <string name="ai_ui_export_failed">falhou</string>
+    <string name="ai_ui_export_model">Modelo</string>
+    <string name="ai_ui_export_project">Projeto</string>
+    <string name="ai_ui_export_image_too_long">A conversa é longa demais para imagens (mais de %1$d). Exporte como HTML.</string>
 </resources>

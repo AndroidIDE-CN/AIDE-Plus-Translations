@@ -74,7 +74,7 @@
     <string name="hm_bundle_markdown">Markdown</string>
     <string name="hm_bundle_markdown_desc">Pré-visualização de Markdown, entradas Markdown em arquivos e extensões ao estilo GitHub: tabelas, notas de rodapé, alertas, diagramas, fórmulas e realce de código</string>
     <string name="hm_bundle_plist">Listas de propriedades (plist)</string>
-    <string name="hm_bundle_plist_desc">Vista em árvore de arquivos plist XML e binários</string>
+    <string name="hm_bundle_plist_desc">Vista em árvore de arquivos plist XML</string>
     <string name="hm_bundle_binary">Binários Android</string>
     <string name="hm_bundle_binary_desc">Classes DEX, resources.arsc, XML binário e seções e símbolos de .so (ELF)</string>
     <string name="hm_bundle_security">Certificados e keystores</string>

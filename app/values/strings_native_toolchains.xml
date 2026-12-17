@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="toolchain_kind_build_tools">SDK Build-Tools</string>
+    <string name="toolchain_kind_llvm">LLVM</string>
+    <string name="toolchain_build_tools_installed_message">Installed %1$s and checked the matching platform-tools.</string>
+    <string name="toolchain_llvm_installed_message">%1$s installed. Use it for clangd and in the terminal under “Defaults &amp; usage”.</string>
+    <string name="toolchain_sdk_companion_installed">Installed %1$s %2$s</string>
+    <string name="toolchain_sdk_companion_kept">Kept the existing %1$s: %2$s</string>
+    <string name="toolchain_default_badge">Default</string>
+    <string name="toolchain_set_default">Set as default</string>
+    <string name="toolchain_default_changed">Default %1$s: %2$s</string>
+    <string name="toolchain_default_auto_option">Automatic (newest)</string>
+    <string name="toolchain_defaults_title">Defaults &amp; usage</string>
+    <string name="toolchain_default_ndk">NDK for CMake builds and clangd</string>
+    <string name="toolchain_default_ndk_info">CMake builds use this NDK when the project does not set ndkVersion, and clangd takes its headers from it. Automatic keeps the previous rule: the newest non-OLLVM NDK.\n\nThe NDK used by ndk-build is chosen in the NDK list with “Use for ndk-build”.\n\nYou can also choose an NDK found in a Shell provider environment: when the project does not set ndkVersion, the CMake build then runs in that environment with its CMake. clangd runs in that environment too, using the clangd of that NDK.</string>
+    <string name="toolchain_default_cmake">CMake for CMake builds</string>
+    <string name="toolchain_default_cmake_info">Used when the project does not set externalNativeBuild { cmake { version } }. A version set in the project also matches another source of the same version (for example 3.22.1-homu).\n\nWith CMake 4 or newer, -DCMAKE_POLICY_VERSION_MINIMUM=3.5 is added unless the project passes it, so projects with cmake_minimum_required below 3.5 still configure.\n\nA CMake found in a Shell provider environment can be chosen too: the CMake build then runs in that environment and uses its NDK.</string>
+    <string name="toolchain_default_build_tools">Build-Tools for the terminal</string>
+    <string name="toolchain_default_build_tools_info">Added to PATH in Termux and Linux terminals: aapt2, aapt, aidl, zipalign, dexdump, apksigner, d8. The platform-tools (adb, fastboot) are added as well, and ANDROID_HOME points at this SDK unless you set it yourself.</string>
+    <string name="toolchain_default_llvm">LLVM for the terminal and clangd</string>
+    <string name="toolchain_default_llvm_info">Added to PATH in Termux and Linux terminals: clang, clang++, ld.lld, clang-format, clang-tidy, llvm-objdump and the rest, so the clang-format formatter works without installing a package. Turn on “clangd from LLVM” to use its clangd for C/C++ editing.</string>
+    <string name="toolchain_default_none">No %1$s installed</string>
+    <string name="toolchain_default_auto">Automatic · %1$s</string>
+    <string name="toolchain_default_provider_option">%1$s · %2$s</string>
+    <string name="toolchain_default_provider_missing">%1$s (unavailable now; builds choose automatically)</string>
+    <string name="toolchain_clangd_llvm">clangd from LLVM</string>
+    <string name="toolchain_clangd_llvm_on">C/C++ completion and diagnostics use the clangd of LLVM %1$s</string>
+    <string name="toolchain_clangd_llvm_off">C/C++ uses the clangd bundled with the NDK</string>
+    <string name="toolchain_clangd_llvm_unavailable">Install an LLVM package that includes clangd first</string>
+    <string name="toolchain_clangd_llvm_info">clangd from the default LLVM package serves completion, diagnostics and navigation in C/C++ files. An NDK is still needed: it provides the Android headers and the compiler that compile_commands.json names.</string>
+    <string name="toolchain_terminal_tools">Use in the terminal</string>
+    <string name="toolchain_terminal_tools_on">Available in Termux and Linux terminals</string>
+    <string name="toolchain_terminal_tools_off">Not added to the terminal</string>
+    <string name="toolchain_terminal_tools_info">The default Build-Tools, platform-tools, CMake and LLVM are appended to PATH (tools installed in the environment itself still come first), and ANDROID_HOME / ANDROID_SDK_ROOT / ANDROID_NDK_HOME are set when empty. Linux distributions see the SDK at %1$s.\n\nThe system shell is not supported: since Android 10 apps cannot run programs from their data directory directly, these tools run through uProot / PRoot.</string>
+    <string name="toolchain_cmake4_hint">CMake 4 rejects projects whose cmake_minimum_required is below 3.5; AIDE+ adds -DCMAKE_POLICY_VERSION_MINIMUM=3.5 for them.</string>
+    <string name="toolchain_build_tools_hint">Includes a separate download of platform-tools %1$s. Newer installed versions are kept. Uninstalling build-tools leaves platform-tools and cmdline-tools in place.</string>
+    <string name="toolchain_llvm_hint">A standalone Clang/LLVM for Android (clang, lld, clangd, clang-format, clang-tidy, BOLT, Polly). To build Android apps you still need an NDK, which provides the sysroot.</string>
+    <string name="toolchain_legacy_source">Legacy source</string>
+    <string name="toolchain_llvm_empty">No LLVM or OLLVM packages are available yet.</string>
+    <string name="toolchain_ollvm_requires">Install LLVM %1$s before installing this OLLVM plugin.</string>
+    <string name="toolchain_ollvm_remove_first">Uninstall OLLVM %1$s first.</string>
+    <string name="toolchain_plugin_installed">Installed %1$s.</string>
+    <string name="toolchain_index_refresh">Refresh indexes</string>
+    <string name="toolchain_index_loading">Checking online indexes…</string>
+    <string name="toolchain_index_online">Online index updated %1$s</string>
+    <string name="toolchain_index_offline">Offline · Built-in list</string>
+    <string name="toolchain_index_partial">%1$s failed · Built-in fallback · %2$s</string>
+    <string name="toolchain_collapse_versions">Collapse %1$s</string>
+    <string name="toolchain_patch">Update available</string>
+    <string name="toolchain_retry">Failed · Retry</string>
+    <string name="toolchain_sizes">%1$s ↓ / %2$s installed</string>
+    <string name="toolchain_plugin_title">OLLVM plugin %1$s</string>
+    <string name="toolchain_plugin_summary">With LLVM %1$s: %2$s · Plugin %3$s</string>
+    <string name="toolchain_plugin_details">Requires LLVM %1$s. Plugin download: %2$s. Installed: %3$s.</string>
+    <string name="toolchain_plugin_confirm">Install LLVM %1$s (%2$s) first, then its OLLVM plugin (%3$s)? An existing download stays in the queue.\n\nTotal download: %4$s. Installed size: %5$s.</string>
+    <string name="toolchain_plugin_ready">LLVM %1$s is installed. Only the plugin will be downloaded.</string>
+    <string name="toolchain_build_info">Repository: %1$s\nUpstream version: %2$s\nBuild date: %3$s</string>
+    <string name="toolchain_release">View release</string>
+    <plurals name="toolchain_more_versions">
+        <item quantity="one">%1$d more version</item>
+        <item quantity="other">%1$d more versions</item>
+    </plurals>
+    <string name="toolchain_ollvm_missing">Install an NDK, LLVM and the matching OLLVM plugin on the Toolchains page, or select an existing OLLVM NDK.</string>
+    <string name="toolchain_ndk_revision_fallback">NDK %1$s is unavailable. Using installed revision %2$s of the same major version.</string>
+</resources>

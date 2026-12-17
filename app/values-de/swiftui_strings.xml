@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="swiftui_preview_title">SwiftUI-Vorschau</string>
+    <string name="swiftui_checking">Swift-Umgebung wird geprüft …</string>
+    <string name="swiftui_building_runtime">SwiftUI-Laufzeit wird erstellt (nur beim ersten Mal, kann einige Minuten dauern) …</string>
+    <string name="swiftui_building_runtime_step">SwiftUI-Laufzeit wird erstellt: %1$s …</string>
+    <string name="swiftui_runtime_failed">Die SwiftUI-Laufzeit konnte nicht erstellt werden</string>
+    <string name="swiftui_compiling">Wird kompiliert …</string>
+    <string name="swiftui_starting">Wird gestartet …</string>
+    <string name="swiftui_compile_aborted">Kompilierung abgebrochen (Exit-Code %1$d)</string>
+    <string name="swiftui_no_app">In diesem Projekt wurde keine @main-App gefunden</string>
+    <string name="swiftui_compile_failed">Kompilierung fehlgeschlagen</string>
+    <string name="swiftui_no_swift_title">Swift ist nicht installiert</string>
+    <string name="swiftui_no_swift_message">Die SwiftUI-Vorschau kompiliert deinen Code mit Swift in der Terminalumgebung %1$s. Installiere dort die Swift-Toolchain (Download etwa 1,1 GB).</string>
+    <string name="swiftui_no_swift_no_linux">Die SwiftUI-Vorschau braucht eine Linux-Terminalumgebung (Ubuntu 22.04 oder neuer bzw. Debian 12 oder neuer) mit installiertem Swift.</string>
+    <string name="swiftui_install_swift">Swift installieren</string>
+    <string name="swiftui_stopped">Die App wurde beendet (Exit-Code %1$d)</string>
+    <string name="swiftui_not_started">Die Vorschau wurde nicht gestartet (Exit-Code %1$d)</string>
+    <string name="swiftui_retry">Erneut versuchen</string>
+    <string name="swiftui_show_log">Ausgabe</string>
+    <string name="swiftui_log_title">Compiler- und App-Ausgabe</string>
+    <string name="swiftui_log_empty">Noch keine Ausgabe</string>
+    <string name="swiftui_refresh">Neu kompilieren</string>
+    <string name="swiftui_choose_preview">Vorschau wählen</string>
+    <string name="swiftui_preview_unnamed">Vorschau</string>
+    <string name="swiftui_preview_item">%1$s (Zeile %2$d)</string>
+    <string name="swiftui_light">Helles Erscheinungsbild</string>
+    <string name="swiftui_dark">Dunkles Erscheinungsbild</string>
+    <string name="swiftui_run_app">Im Vollbild ausführen</string>
+    <string name="swiftui_runs_app">Ausführen öffnet die SwiftUI-App im Vollbild (Kompatibilitätsimplementierung von AIDE+, nicht Apples SwiftUI).</string>
+    <plurals name="swiftui_compile_errors">
+        <item quantity="one">%1$d Kompilierfehler</item>
+        <item quantity="other">%1$d Kompilierfehler</item>
+    </plurals>
+</resources>

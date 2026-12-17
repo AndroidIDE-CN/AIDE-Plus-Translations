@@ -29,6 +29,9 @@
     <string name="ps_lsp_restart_note">Beim Speichern oder Wiederherstellen der Standardwerte wird dieser Sprachserver neu gestartet.</string>
     <string name="ps_lsp_command">Programm</string>
     <string name="ps_lsp_command_default">Leer verwendet das deklarierte: %1$s</string>
+    <string name="ps_lsp_replace_args">Alle Standardargumente ersetzen</string>
+    <string name="ps_lsp_custom_args">Alle Startargumente</string>
+    <string name="ps_lsp_custom_args_help">Ersetzt die Standardargumente (%1$s). Für einen Start ohne Argumente leer lassen. Argumente mit Leerzeichen in Anführungszeichen setzen.</string>
     <string name="ps_lsp_args">Zusätzliche Argumente</string>
     <string name="ps_lsp_args_help">Werden nach den deklarierten Argumenten (%1$s) angehängt; Argumente mit Leerzeichen in Anführungszeichen setzen</string>
     <string name="ps_lsp_env">Umgebungsvariablen</string>
@@ -45,7 +48,7 @@
     <string name="ps_invalid_text_too_long">Der Text ist länger als %1$d Zeichen oder enthält ein Nullzeichen</string>
     <string name="ps_invalid_environment">Unbekannte Terminalumgebung: %1$s</string>
     <string name="ps_invalid_command_lines">Das Programm muss in einer Zeile stehen</string>
-    <string name="ps_lsp_reset_confirm">Hier festgelegtes Programm, zusätzliche Argumente, Umgebungsvariablen und Terminalumgebung löschen und %1$s neu starten?</string>
+    <string name="ps_lsp_reset_confirm">Programm, Argumentmodus, Startargumente, Umgebungsvariablen und Terminalumgebung zurücksetzen und %1$s neu starten?</string>
     <string name="editorconfig_follow_title">.editorconfig beachten</string>
     <string name="editorconfig_follow_summary">Einrückungsart, Tabulatorbreite und Formatierungsoptionen aus .editorconfig-Dateien oberhalb der Datei haben Vorrang vor diesen Einstellungen</string>
 </resources>

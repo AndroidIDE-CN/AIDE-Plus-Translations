@@ -42,4 +42,5 @@
     <string name="course_pack_removed">提供“%1$s”的插件已停用或卸载。课时项目作为普通项目留在编辑器里，进度会保留。</string>
     <string name="course_exit">退出课程</string>
     <string name="course_exited">已退出课程，学习进度已保留。</string>
+    <string name="course_open_complete">打开完整课程</string>
 </resources>

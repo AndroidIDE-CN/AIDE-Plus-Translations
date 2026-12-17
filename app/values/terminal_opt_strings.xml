@@ -28,6 +28,7 @@
     <string name="terminal_error_http">The server returned an error (HTTP %1$s).</string>
     <string name="terminal_error_checksum">The downloaded file is damaged (checksum mismatch) and was discarded. Download it again.</string>
     <string name="terminal_error_offline_archive">No complete downloaded package is available for offline installation.</string>
+    <string name="terminal_error_file_access">No permission to access %1$s.</string>
     <string name="terminal_environment_disk_calculating">Storage used: calculating…</string>
     <string name="terminal_environment_disk_used">Storage used: %1$s</string>
     <string name="terminal_environment_disk_apt_cache">apt cache: %1$s</string>

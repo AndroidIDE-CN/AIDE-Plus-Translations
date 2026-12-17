@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="lua_debug_title">Lua 调试</string>
+    <string name="lua_debug_action">调试运行（LuaJ）</string>
+    <string name="lua_debug_failed">出错：%1$s</string>
+    <string name="lua_debug_output">输出</string>
+    <string name="lua_debug_input_hint">输入（交给 io.read）</string>
+    <string name="lua_debug_send">发送</string>
+    <string name="lua_debug_luaj_note">在 LuaJ（Lua 5.2）里运行：没有 C 模块，部分 Lua 5.3 / 5.4 的写法不支持。用的是编辑器行号栏里设的断点。</string>
+    <string name="lua_debug_running_hint">运行中…在 .lua 文件的行号栏设断点；点“暂停”在下一行停下。</string>
+    <string name="lua_debug_ended">已结束</string>
+    <string name="lua_debug_stopped">已停止</string>
+    <string name="lua_debug_paused">停在 %1$s:%2$d（%3$s）</string>
+    <string name="lua_debug_frame">%1$s · %2$s:%3$d</string>
+    <string name="lua_debug_variable">%1$s · %2$s</string>
+    <string name="lua_debug_copied">已复制</string>
+    <string name="lua_debug_restart">重新运行</string>
+    <string name="lua_debug_open_editor">在编辑器中打开</string>
+    <string name="lua_debug_expression_hint">Lua 表达式，如 t.name、#list</string>
+</resources>

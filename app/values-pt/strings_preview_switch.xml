@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="preview_switch_code">Código</string>
+    <string name="preview_switch_preview">Pré-visualização</string>
+    <string name="preview_switch_choose">Escolher pré-visualização</string>
+    <string name="preview_switch_code_a11y">Mostrar o código</string>
+    <string name="preview_switch_preview_a11y">Mostrar a pré-visualização: %1$s</string>
+    <string name="preview_switch_remember">Usar sempre para arquivos %1$s</string>
+    <string name="preview_switch_remember_hint">Pode alterar em Configurações › Tipos de arquivo e manipuladores.</string>
+    <string name="preview_switch_split">Dividido</string>
+    <string name="preview_switch_split_a11y">Mostrar o código e a pré-visualização lado a lado</string>
+    <string name="preview_split_divider">Arraste para ajustar a largura do código e da pré-visualização. Toque duas vezes para as dividir por igual.</string>
+</resources>

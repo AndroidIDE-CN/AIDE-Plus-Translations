@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="protection_plugin_conflict">Não é possível ativar %1$s enquanto %2$s estiver ativo. Só pode estar ativo um empacotador de APK ou uma máquina virtual.</string>
+    <string name="protection_plugin_required">Instale e ative %1$s em «Plugins» antes de compilar este módulo.</string>
+    <string name="protection_plugins_manage">Gerir plugins de proteção</string>
+    <string name="protection_plugins_not_enabled">Não ativados: %1$s</string>
+</resources>

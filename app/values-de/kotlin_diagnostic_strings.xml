@@ -21,6 +21,8 @@
     <string name="kotlin_diagnostic_suspend_context_advice">Rufen Sie die Funktion aus einer Coroutine oder einer anderen suspend-Funktion auf. Verwenden Sie in Compose für Seiteneffekte einen passenden Effekt wie LaunchedEffect.</string>
     <string name="kotlin_diagnostic_unsafe_call">Empfänger kann null sein</string>
     <string name="kotlin_diagnostic_unsafe_call_advice">Prüfen Sie auf null oder verwenden Sie einen sicheren Aufruf (?.). Verwenden Sie !! nur, wenn der Wert garantiert nicht null ist.</string>
+    <string name="kotlin_diagnostic_language_version">Kotlin-%1$s-Sprachunterstützung erforderlich</string>
+    <string name="kotlin_diagnostic_language_version_advice">Wählen Sie Kotlin %1$s im Toolchain-Manager aus oder laden Sie es herunter, oder aktivieren Sie das erforderliche Sprachmerkmal in der installierten Komponente.</string>
     <string name="kotlin_diagnostic_other_advice">Lesen Sie die vollständige Diagnose im Kontext. Der Originaltext bleibt zum Kopieren und zur Fehlersuche erhalten.</string>
     <string name="kotlin_diagnostic_unknown">Kotlin-Compilerdiagnose</string>
 </resources>

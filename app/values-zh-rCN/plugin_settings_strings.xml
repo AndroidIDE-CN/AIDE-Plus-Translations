@@ -29,6 +29,9 @@
     <string name="ps_lsp_restart_note">保存或恢复默认值后会重启这个语言服务器。</string>
     <string name="ps_lsp_command">可执行文件</string>
     <string name="ps_lsp_command_default">留空时用清单里的：%1$s</string>
+    <string name="ps_lsp_replace_args">完全自定义参数</string>
+    <string name="ps_lsp_custom_args">全部启动参数</string>
+    <string name="ps_lsp_custom_args_help">替换默认参数（%1$s）。留空则不传参数，含空格的参数用引号括起来。</string>
     <string name="ps_lsp_args">追加参数</string>
     <string name="ps_lsp_args_help">接在清单的参数（%1$s）后面；含空格的参数用引号括起来</string>
     <string name="ps_lsp_env">环境变量</string>
@@ -45,7 +48,7 @@
     <string name="ps_invalid_text_too_long">内容超过 %1$d 个字符或含空字符</string>
     <string name="ps_invalid_environment">没有这个终端环境：%1$s</string>
     <string name="ps_invalid_command_lines">可执行文件只能写一行</string>
-    <string name="ps_lsp_reset_confirm">清除这里设置的可执行文件、追加参数、环境变量与终端环境，并重启 %1$s？</string>
+    <string name="ps_lsp_reset_confirm">将可执行文件、参数模式、启动参数、环境变量与终端环境恢复为默认值，并重启 %1$s？</string>
     <string name="editorconfig_follow_title">遵循 .editorconfig</string>
     <string name="editorconfig_follow_summary">文件所在目录往上的 .editorconfig 覆盖这里的缩进方式、制表符宽度与格式化选项</string>
 </resources>

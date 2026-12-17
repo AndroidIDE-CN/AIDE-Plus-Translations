@@ -8,6 +8,7 @@
     <string name="script_project_open_go">Go-Projekt öffnen</string>
     <string name="script_project_open_rust">Rust-Projekt öffnen</string>
     <string name="script_project_open_lua">Lua-Projekt öffnen</string>
+    <string name="script_project_open_swift">Swift-Projekt öffnen</string>
     <string name="script_project_kind_node">Node.js-Projekt</string>
     <string name="script_project_kind_dart">Dart-Projekt</string>
     <string name="script_project_kind_flutter">Flutter-Projekt</string>
@@ -16,12 +17,14 @@
     <string name="script_project_kind_go">Go-Projekt</string>
     <string name="script_project_kind_rust">Rust-Projekt</string>
     <string name="script_project_kind_lua">Lua-Projekt</string>
+    <string name="script_project_kind_swift">Swift-Projekt</string>
     <string name="script_project_kind_lua_plugin">AIDE+-Plugin (Lua)</string>
     <string name="script_project_runs_plugin">„Ausführen“ verpackt das Plugin und fragt, ob es importiert werden soll.</string>
     <string name="script_project_runs">Ausführen startet: %1$s</string>
-    <string name="script_project_tools_hint">Ausführen, Abhängigkeiten installieren und die anderen Projektaktionen laufen in einer Terminalumgebung; wechseln Sie sie im Ausführen-Menü unter „Container“. Installieren Sie node, dart, flutter, php, python3, go, cargo oder lua zuerst in dieser Umgebung (zum Beispiel in einer Termux- oder Linux-Umgebung).</string>
+    <string name="script_project_tools_hint">Ausführen, Abhängigkeiten installieren und die anderen Projektaktionen laufen in einer Terminalumgebung; wechseln Sie sie im Build-Bereich (Build in der Schnellleiste) unter „Container“. Installieren Sie node, dart, flutter, php, python3, go, cargo oder lua zuerst in dieser Umgebung (zum Beispiel in einer Termux- oder Linux-Umgebung).</string>
     <string name="script_project_started">Im Terminal gestartet: %1$s</string>
-    <string name="script_project_tool_missing">%1$s wurde in %2$s nicht gefunden. Installieren Sie es zuerst dort oder wählen Sie im Ausführen-Menü unter „Container“ eine andere Umgebung.</string>
+    <string name="script_project_install_started">Wird im Hintergrund installiert: %1$s</string>
+    <string name="script_project_tool_missing">%1$s wurde in %2$s nicht gefunden. Installieren Sie es zuerst dort oder wählen Sie im Build-Bereich unter „Container“ eine andere Umgebung.</string>
     <string name="script_project_npm_title">npm-Skript ausführen</string>
     <string name="script_project_npm_choose">Wählen Sie ein Skript aus package.json</string>
     <string name="script_project_browser_title">Im Browser öffnen</string>
@@ -84,5 +87,17 @@
     <string name="runtime_prompt_install">Installieren…</string>
     <string name="runtime_prompt_later">Später</string>
     <string name="runtime_prompt_run_anyway">Trotzdem ausführen</string>
+    <string name="preflight_toolchain_title">Zuerst Build-Tools installieren</string>
+    <string name="preflight_toolchain_message">Dafür wird Folgendes aus der Toolchain-Verwaltung benötigt:</string>
+    <string name="preflight_toolchain_open">Toolchain-Verwaltung öffnen</string>
     <string name="runtime_prompt_never">Für dieses Projekt nicht mehr fragen</string>
+    <string name="script_project_flutter_android_create">Dieses Projekt hat noch keine Android-Plattform; sie wird mit flutter create --platforms=android angelegt…</string>
+    <string name="script_project_flutter_no_sdk">Kein Android-SDK gefunden. Setzen Sie ANDROID_HOME oder führen Sie für diese Umgebung unter Einstellungen › Terminal und nativer Code › Terminalumgebungen „Gradle-Build-Umgebung einrichten“ aus.</string>
+    <string name="script_project_flutter_no_jdk">Kein JDK gefunden (Flutter braucht für ein APK JDK 17 oder neuer). Führen Sie für diese Umgebung unter Einstellungen › Terminal und nativer Code › Terminalumgebungen „Gradle-Build-Umgebung einrichten“ aus.</string>
+    <string name="script_project_flutter_aapt2">Gradle verwendet jetzt das ARM-aapt2 von AIDE+ (android.aapt2FromMavenOverride in ~/.gradle/gradle.properties); das aus Maven läuft nur auf x86_64.</string>
+    <string name="script_project_flutter_toolchains_linked">Die unter Werkzeugketten installierten NDK- und CMake-Versionen wurden nach %1$s verlinkt.</string>
+    <string name="script_project_flutter_ndk_missing">Flutter braucht die ARM-Version von NDK %1$s: Installieren Sie sie unter Einstellungen › Terminal und nativer Code › Werkzeugketten und versuchen Sie es erneut. Das NDK, das Gradle selbst herunterlädt, ist für x86_64 und läuft nicht auf dem Telefon.</string>
+    <string name="script_project_flutter_ndk_not_arm">%1$s ist ein x86_64-NDK (von Gradle heruntergeladen) und läuft nicht auf dem Telefon. Löschen Sie diesen Ordner, installieren Sie NDK %2$s unter Einstellungen › Terminal und nativer Code › Werkzeugketten und versuchen Sie es erneut.</string>
+    <string name="script_project_auto_preview_title">Webvorschau nach dem Ausführen öffnen</string>
+    <string name="script_project_auto_preview_summary">Wenn Ausführen einen Entwicklungsserver startet (Flutter Web, PHP, Vite und andere), seine Seite in der Editorvorschau öffnen, sobald der Server antwortet. Verwendet wird die Adresse aus der Webvorschau oder die, die der Server ausgibt.</string>
 </resources>

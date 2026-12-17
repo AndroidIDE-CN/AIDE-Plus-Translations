@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="protection_plugin_conflict">Cannot enable %1$s while %2$s is enabled. Only one APK shell or VM can be enabled.</string>
+    <string name="protection_plugin_required">Install and enable %1$s in Plugins before building this module.</string>
+    <string name="protection_plugins_manage">Manage protection plugins</string>
+    <string name="protection_plugins_not_enabled">Not enabled: %1$s</string>
+</resources>

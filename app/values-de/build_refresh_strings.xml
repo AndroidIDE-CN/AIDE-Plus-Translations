@@ -2,4 +2,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="build_refresh_reload_project_title">Projekt bei „Build auffrischen“ neu laden</string>
     <string name="build_refresh_reload_project_summary">Vor „Build auffrischen“ Build-Skripte, Versionskataloge und Abhängigkeiten neu einlesen, statt die geladenen Projektinformationen weiterzuverwenden</string>
+    <string name="build_tools_process_title">In separatem Prozess kompilieren</string>
+    <string name="build_tools_process_summary">kotlinc, KSP und Annotationsprozessoren laufen in einem eigenen Prozess: Ein Build ohne Speicher oder ein abstürzender Prozessor reißt Editor und Codeanalyse nicht mehr mit. Nach einigen Minuten Pause wird der Compiler neu geladen.</string>
 </resources>

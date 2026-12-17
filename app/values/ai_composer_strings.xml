@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ai_composer_expand">Open full-screen editor</string>
+    <string name="ai_composer_draft_title">Edit draft</string>
+    <string name="ai_composer_done">Done</string>
+</resources>

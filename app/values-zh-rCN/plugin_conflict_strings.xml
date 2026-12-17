@@ -15,8 +15,16 @@
     <string name="plugin_conflict_kind_markdown">Markdown 扩展 %1$s</string>
     <string name="plugin_conflict_kind_markdown_asset">Markdown 文件 %1$s</string>
     <string name="plugin_conflict_kind_build_task">构建任务 %1$s</string>
+    <string name="plugin_conflict_kind_task_type">build.gradle 任务类型 %1$s</string>
+    <string name="plugin_conflict_kind_task_executor">build.gradle 任务执行器 %1$s</string>
+    <string name="plugin_conflict_kind_source_directories">源码目录 %1$s</string>
+    <string name="plugin_conflict_kind_mcp_tool">MCP 工具 %1$s</string>
+    <string name="plugin_conflict_kind_build_variables">变量求解器 %1$s</string>
+    <string name="plugin_conflict_kind_console">交互控制台 %1$s</string>
     <string name="plugin_conflict_kind_project_action">工程动作 %1$s</string>
     <string name="plugin_conflict_kind_file_action">文件菜单项 %1$s</string>
+    <string name="plugin_conflict_kind_editor_action">编辑器动作 %1$s</string>
+    <string name="plugin_conflict_kind_editor_extension">编辑器扩展 %1$s</string>
     <string name="plugin_conflict_kind_goto">跳转来源 %1$s</string>
     <string name="plugin_conflict_kind_settings_action">设置页操作 %1$s</string>
     <string name="plugin_conflict_kind_language_server">语言服务器 %1$s</string>

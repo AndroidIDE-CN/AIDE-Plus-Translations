@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="toolchain_kind_build_tools">SDK 构建工具（Build-Tools）</string>
+    <string name="toolchain_kind_llvm">LLVM</string>
+    <string name="toolchain_build_tools_installed_message">已安装 %1$s 并检查配套的 platform-tools。</string>
+    <string name="toolchain_llvm_installed_message">%1$s 已安装。可在“默认版本与用途”里让 clangd 与终端使用它。</string>
+    <string name="toolchain_sdk_companion_installed">已安装 %1$s %2$s</string>
+    <string name="toolchain_sdk_companion_kept">保留原来的 %1$s：%2$s</string>
+    <string name="toolchain_default_badge">默认使用</string>
+    <string name="toolchain_set_default">设为默认</string>
+    <string name="toolchain_default_changed">默认 %1$s：%2$s</string>
+    <string name="toolchain_default_auto_option">自动（最新版本）</string>
+    <string name="toolchain_defaults_title">默认版本与用途</string>
+    <string name="toolchain_default_ndk">CMake 构建与 clangd 用的 NDK</string>
+    <string name="toolchain_default_ndk_info">项目没写 ndkVersion 时，CMake 构建用这个 NDK；clangd 也从它取头文件。“自动”沿用以前的规则：最新的非 OLLVM NDK。\n\nndk-build 用的 NDK 在 NDK 列表里用“设为 ndk-build 使用版本”切换。\n\n也可以选 Shell 提供者环境里探测到的 NDK：项目没写 ndkVersion 时 CMake 构建就在那个环境里进行，CMake 也用那个环境的。clangd 也到那个环境里运行，用那个 NDK 的 clangd。</string>
+    <string name="toolchain_default_cmake">CMake 构建用的 CMake</string>
+    <string name="toolchain_default_cmake_info">项目没写 externalNativeBuild { cmake { version } } 时用这个版本。项目写了版本时，同一版本的其他来源（如 3.22.1-homu）也算匹配。\n\nCMake 4 及以上会自动加上 -DCMAKE_POLICY_VERSION_MINIMUM=3.5（项目自己传了就不加），cmake_minimum_required 低于 3.5 的旧项目仍能配置。\n\n也可以选 Shell 提供者环境里探测到的 CMake：CMake 构建就在那个环境里进行，NDK 也用那个环境的。</string>
+    <string name="toolchain_default_build_tools">终端用的 Build-Tools</string>
+    <string name="toolchain_default_build_tools_info">在 Termux 与 Linux 终端里加入 PATH：aapt2、aapt、aidl、zipalign、dexdump、apksigner、d8。配套的 platform-tools（adb、fastboot）也一并加入；没设 ANDROID_HOME 时指向这个 SDK。</string>
+    <string name="toolchain_default_llvm">终端与 clangd 用的 LLVM</string>
+    <string name="toolchain_default_llvm_info">在 Termux 与 Linux 终端里加入 PATH：clang、clang++、ld.lld、clang-format、clang-tidy、llvm-objdump 等，clang-format 格式化不用再装软件包。打开“clangd 使用 LLVM”后，C/C++ 编辑也用它的 clangd。</string>
+    <string name="toolchain_default_none">还没有安装 %1$s</string>
+    <string name="toolchain_default_auto">自动 · %1$s</string>
+    <string name="toolchain_default_provider_option">%1$s · %2$s</string>
+    <string name="toolchain_default_provider_missing">%1$s（现在不可用，构建时按自动选）</string>
+    <string name="toolchain_clangd_llvm">clangd 使用 LLVM</string>
+    <string name="toolchain_clangd_llvm_on">C/C++ 补全与诊断使用 LLVM %1$s 的 clangd</string>
+    <string name="toolchain_clangd_llvm_off">C/C++ 使用 NDK 自带的 clangd</string>
+    <string name="toolchain_clangd_llvm_unavailable">先安装带 clangd 的 LLVM</string>
+    <string name="toolchain_clangd_llvm_info">由默认 LLVM 包里的 clangd 提供 C/C++ 文件的补全、诊断与跳转。仍需要安装 NDK：Android 头文件与 compile_commands.json 里的编译器都来自 NDK。</string>
+    <string name="toolchain_terminal_tools">在终端中使用</string>
+    <string name="toolchain_terminal_tools_on">Termux 与 Linux 终端里可直接运行</string>
+    <string name="toolchain_terminal_tools_off">终端里不加入这些工具</string>
+    <string name="toolchain_terminal_tools_info">默认的 Build-Tools、platform-tools、CMake 与 LLVM 接在 PATH 末尾（环境里自己装的同名工具优先），ANDROID_HOME / ANDROID_SDK_ROOT / ANDROID_NDK_HOME 没设时自动设置。Linux 发行版里 SDK 位于 %1$s。\n\n系统 Shell 不支持：Android 10 起应用不能直接运行数据目录里的程序，这些工具要经 uProot / PRoot 运行。</string>
+    <string name="toolchain_cmake4_hint">CMake 4 不再接受 cmake_minimum_required 低于 3.5 的项目，AIDE+ 会为它们加上 -DCMAKE_POLICY_VERSION_MINIMUM=3.5。</string>
+    <string name="toolchain_build_tools_hint">将单独下载配套的 platform-tools %1$s，已安装的更高版本会保留。卸载 build-tools 时保留 platform-tools 和 cmdline-tools。</string>
+    <string name="toolchain_llvm_hint">可在 Android 上运行的独立 Clang/LLVM（clang、lld、clangd、clang-format、clang-tidy、BOLT、Polly）。编译 Android 应用仍需要 NDK 提供 sysroot。</string>
+    <string name="toolchain_legacy_source">旧来源</string>
+    <string name="toolchain_llvm_empty">暂无可用的 LLVM 或 OLLVM 包。</string>
+    <string name="toolchain_ollvm_requires">安装该 OLLVM 插件前，请先安装 LLVM %1$s。</string>
+    <string name="toolchain_ollvm_remove_first">请先卸载 OLLVM %1$s。</string>
+    <string name="toolchain_plugin_installed">已安装 %1$s。</string>
+    <string name="toolchain_index_refresh">刷新索引</string>
+    <string name="toolchain_index_loading">正在读取在线索引…</string>
+    <string name="toolchain_index_online">在线索引更新于 %1$s</string>
+    <string name="toolchain_index_offline">离线 · 使用内置列表</string>
+    <string name="toolchain_index_partial">%1$s 读取失败，使用内置列表 · %2$s</string>
+    <string name="toolchain_collapse_versions">收起 %1$s 系列</string>
+    <string name="toolchain_patch">可更新</string>
+    <string name="toolchain_retry">失败 · 重试</string>
+    <string name="toolchain_sizes">下载 %1$s / 安装后 %2$s</string>
+    <string name="toolchain_plugin_title">OLLVM 混淆插件 %1$s</string>
+    <string name="toolchain_plugin_summary">含 LLVM %1$s 共 %2$s · 插件 %3$s</string>
+    <string name="toolchain_plugin_details">依赖 LLVM %1$s。插件下载 %2$s，安装后占用 %3$s。</string>
+    <string name="toolchain_plugin_confirm">先安装 LLVM %1$s（%2$s），再安装对应的 OLLVM 混淆插件（%3$s）？已在队列中的 LLVM 不会重复下载。\n\n合计下载 %4$s，安装后占用 %5$s。</string>
+    <string name="toolchain_plugin_ready">LLVM %1$s 已安装，只需下载插件。</string>
+    <string name="toolchain_build_info">来源仓库：%1$s\n上游版本：%2$s\n构建日期：%3$s</string>
+    <string name="toolchain_release">查看发布页</string>
+    <plurals name="toolchain_more_versions">
+        <item quantity="one">更多 %1$d 个版本</item>
+        <item quantity="other">更多 %1$d 个版本</item>
+    </plurals>
+    <string name="toolchain_ollvm_missing">请去工具链页安装 NDK、LLVM 与对应版本的 OLLVM 插件，或选择已安装的 OLLVM NDK。</string>
+    <string name="toolchain_ndk_revision_fallback">NDK %1$s 不可用，改用已安装的同一大版本修订 %2$s。</string>
+</resources>

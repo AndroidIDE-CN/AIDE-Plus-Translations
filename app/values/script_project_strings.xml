@@ -8,6 +8,7 @@
     <string name="script_project_open_go">Open Go Project</string>
     <string name="script_project_open_rust">Open Rust Project</string>
     <string name="script_project_open_lua">Open Lua Project</string>
+    <string name="script_project_open_swift">Open Swift Project</string>
     <string name="script_project_kind_node">Node.js project</string>
     <string name="script_project_kind_dart">Dart project</string>
     <string name="script_project_kind_flutter">Flutter project</string>
@@ -16,12 +17,14 @@
     <string name="script_project_kind_go">Go project</string>
     <string name="script_project_kind_rust">Rust project</string>
     <string name="script_project_kind_lua">Lua project</string>
+    <string name="script_project_kind_swift">Swift project</string>
     <string name="script_project_kind_lua_plugin">AIDE+ plugin (Lua)</string>
     <string name="script_project_runs_plugin">Run packages the plugin and asks whether to import it.</string>
     <string name="script_project_runs">Run runs: %1$s</string>
-    <string name="script_project_tools_hint">Run, Install dependencies and the other project actions run in a terminal environment; switch it with Container in the Run menu. Install node, dart, flutter, php, python3, go, cargo or lua in that environment first (for example in a Termux or Linux environment).</string>
+    <string name="script_project_tools_hint">Run, Install dependencies and the other project actions run in a terminal environment; switch it with Container in the build panel (Build on the quick toolbar). Install node, dart, flutter, php, python3, go, cargo or lua in that environment first (for example in a Termux or Linux environment).</string>
     <string name="script_project_started">Started in the terminal: %1$s</string>
-    <string name="script_project_tool_missing">%1$s was not found in %2$s. Install it there first, or pick another environment under Container in the Run menu.</string>
+    <string name="script_project_install_started">Installing in the background: %1$s</string>
+    <string name="script_project_tool_missing">%1$s was not found in %2$s. Install it there first, or pick another environment under Container in the build panel.</string>
     <string name="script_project_npm_title">Run an npm script</string>
     <string name="script_project_npm_choose">Choose a script from package.json</string>
     <string name="script_project_browser_title">Open in browser</string>
@@ -84,5 +87,17 @@
     <string name="runtime_prompt_install">Install…</string>
     <string name="runtime_prompt_later">Later</string>
     <string name="runtime_prompt_run_anyway">Run anyway</string>
+    <string name="preflight_toolchain_title">Install build tools first</string>
+    <string name="preflight_toolchain_message">This needs the following from the Toolchain manager:</string>
+    <string name="preflight_toolchain_open">Open Toolchain manager</string>
     <string name="runtime_prompt_never">Don\'t ask again for this project</string>
+    <string name="script_project_flutter_android_create">This project has no Android platform yet; creating it with flutter create --platforms=android…</string>
+    <string name="script_project_flutter_no_sdk">No Android SDK found. Set ANDROID_HOME, or run “Set up Gradle build environment” for this environment under Settings › Terminal and native code › Terminal environments.</string>
+    <string name="script_project_flutter_no_jdk">No JDK found (Flutter needs JDK 17 or newer to build an APK). Run “Set up Gradle build environment” for this environment under Settings › Terminal and native code › Terminal environments.</string>
+    <string name="script_project_flutter_aapt2">Gradle now uses the ARM aapt2 that comes with AIDE+ (android.aapt2FromMavenOverride in ~/.gradle/gradle.properties); the one from Maven only runs on x86_64.</string>
+    <string name="script_project_flutter_toolchains_linked">Linked the NDK and CMake versions installed in Toolchains into %1$s.</string>
+    <string name="script_project_flutter_ndk_missing">Flutter needs the ARM build of NDK %1$s: install it under Settings › Terminal and native code › Toolchains and try again. The NDK that Gradle downloads by itself is x86_64 and cannot run on the phone.</string>
+    <string name="script_project_flutter_ndk_not_arm">%1$s is an x86_64 NDK (downloaded by Gradle) and cannot run on the phone. Delete that folder, install NDK %2$s under Settings › Terminal and native code › Toolchains, and try again.</string>
+    <string name="script_project_auto_preview_title">Open the web preview after running</string>
+    <string name="script_project_auto_preview_summary">When Run starts a development server (Flutter web, PHP, Vite and others), open its page in the editor preview as soon as the server answers. The address is the one from Web preview, or the one the server prints.</string>
 </resources>

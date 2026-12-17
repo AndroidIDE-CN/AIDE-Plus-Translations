@@ -33,6 +33,7 @@
     <string name="lsp_status_phase_given_up">Parado após várias falhas</string>
     <string name="lsp_status_cpp_missing">Nenhum NDK com clangd está instalado. Instale um no gerenciador de ferramentas para ter diagnósticos e sugestões de C/C++.</string>
     <string name="lsp_status_component_missing">O %1$s está selecionado para C/C++, mas não está instalado. Até lá, é usado o clangd.</string>
+    <string name="lsp_status_flutter_sdk_missing">O Flutter ainda não transferiu o seu próprio SDK do Dart, por isso o servidor de linguagem do Dart não arranca. Execute uma vez flutter --version no terminal e depois reinicie o servidor de linguagem.</string>
     <string name="lsp_status_completion_preparing">%1$s está inicializando… Os resultados aparecem quando estiver pronto</string>
     <string name="lsp_status_completion_indexing">%1$s ainda está indexando… Os resultados podem estar incompletos</string>
     <string name="lsp_status_completion_indexing_percent">%1$s ainda está indexando (%2$d%%)… Os resultados podem estar incompletos</string>

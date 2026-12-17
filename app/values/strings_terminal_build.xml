@@ -16,9 +16,9 @@
     <string name="build_environment_title">Build container</string>
     <string name="build_environment_follow_terminal">Terminal default environment</string>
     <string name="build_no_project">No project is open</string>
-    <string name="pref_build_commands_summary">sh commands listed in the run button menu</string>
+    <string name="pref_build_commands_summary">sh commands listed in the build panel</string>
     <string name="build_gradle_command_title">Gradle command build</string>
-    <string name="build_gradle_command_summary">The run button asks how to build: default, Gradle tasks or custom sh commands, started in the chosen container (Termux bootstrap, Linux distribution or system shell)</string>
+    <string name="build_gradle_command_summary">The build panel (Build on the quick toolbar, or long-press the run button) lists Gradle tasks and custom sh commands, started in the chosen container (Termux bootstrap, Linux distribution or system shell)</string>
     <string name="build_variables_title">Environment variables</string>
     <string name="build_variables_message">Exported before every build command, one KEY=VALUE per line (for example JAVA_HOME, ANDROID_HOME, GRADLE_OPTS). Values may use existing variables such as $PATH.</string>
     <string name="build_variables_hint">JAVA_HOME=/usr/lib/jvm/java-17\nPATH=$JAVA_HOME/bin:$PATH</string>
@@ -37,4 +37,13 @@
     <string name="terminal_apk_no_profiles">No saved signing configurations. Add one in Project properties › Signing.</string>
     <string name="terminal_apk_signing">Signing %1$s…</string>
     <string name="terminal_apk_failed">Could not install the APK</string>
+    <string name="build_sheet_title">Build</string>
+    <string name="build_sheet_project">This project</string>
+    <string name="build_sheet_plugins">Plugins</string>
+    <string name="build_sheet_hide">Hide from the build panel</string>
+    <string name="build_sheet_hidden">“%1$s” is hidden. Turn it back on under Project actions in the plugin’s details.</string>
+    <plurals name="build_sheet_actions">
+        <item quantity="one">%d action</item>
+        <item quantity="other">%d actions</item>
+    </plurals>
 </resources>

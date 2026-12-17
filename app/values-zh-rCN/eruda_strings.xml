@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="eruda_ui_terms">
+        <item>控制台</item>
+        <item>元素</item>
+        <item>网络</item>
+        <item>资源</item>
+        <item>源码</item>
+        <item>信息</item>
+        <item>代码片段</item>
+        <item>设置</item>
+        <item>过滤</item>
+        <item>全部</item>
+        <item>警告</item>
+        <item>错误</item>
+        <item>属性</item>
+        <item>样式</item>
+        <item>事件监听器</item>
+        <item>计算样式</item>
+        <item>名称</item>
+        <item>方法</item>
+        <item>状态</item>
+        <item>类型</item>
+        <item>大小</item>
+        <item>时间</item>
+        <item>请求</item>
+        <item>响应</item>
+        <item>标头</item>
+        <item>请求头</item>
+        <item>响应头</item>
+        <item>预览</item>
+        <item>空</item>
+        <item>键</item>
+        <item>值</item>
+        <item>脚本</item>
+        <item>样式表</item>
+        <item>图片</item>
+        <item>地址</item>
+        <item>用户代理</item>
+        <item>设备</item>
+        <item>系统</item>
+        <item>关于</item>
+        <item>赞助本项目</item>
+        <item>给所有元素加边框</item>
+        <item>刷新页面</item>
+        <item>搜索文字</item>
+        <item>编辑页面</item>
+        <item>适应屏幕</item>
+        <item>加载 Vue 插件</item>
+        <item>加载触摸插件</item>
+        <item>加载计时插件</item>
+        <item>加载方向插件</item>
+        <item>加载监控插件</item>
+        <item>加载定位插件</item>
+        <item>加载特性检测插件</item>
+        <item>加载代码插件</item>
+        <item>加载性能测试插件</item>
+        <item>在页面上高亮指定文字</item>
+        <item>显示屏幕触摸</item>
+        <item>显示性能与资源计时</item>
+        <item>测试定位</item>
+        <item>测试方向 API</item>
+        <item>浏览器特性检测</item>
+        <item>Vue 开发者工具</item>
+        <item>主题</item>
+        <item>透明度</item>
+        <item>显示大小</item>
+        <item>恢复默认并重新载入</item>
+        <item>记住入口按钮位置</item>
+        <item>隐藏 Eruda 设置</item>
+        <item>接管控制台</item>
+        <item>显示额外信息</item>
+        <item>显示不可枚举属性</item>
+        <item>读取 getter 的值</item>
+        <item>延迟求值</item>
+        <item>捕获全局错误</item>
+        <item>出错时自动显示</item>
+        <item>异步渲染</item>
+        <item>最多日志条数</item>
+        <item>显示行号</item>
+        <item>捕获事件监听器</item>
+        <item>自动刷新元素</item>
+        <item>跟随系统</item>
+        <item>浅色</item>
+        <item>深色</item>
+        <item>取消</item>
+        <item>执行</item>
+        <item>输入文字</item>
+        <item>已复制</item>
+        <item>已刷新</item>
+    </string-array>
+    <string name="eruda_page_access_title">允许网页脚本使用 Eruda</string>
+    <string name="eruda_page_access_summary">关闭时隐藏 window.eruda，面板使用封闭的 Shadow DOM。仅在可信页面需要调用 Eruda 时打开，重新载入预览后生效。此选项不会隔离不受信任的脚本。</string>
+</resources>

@@ -43,16 +43,6 @@
     <string name="pv_fact_package">Paketname</string>
     <string name="pv_fact_min_sdk">Minimales SDK</string>
     <string name="pv_fact_target_sdk">Ziel-SDK</string>
-    <string name="pv_copy">Kopieren</string>
-    <string name="pv_media_error">Dieses Gerät kann die Datei nicht abspielen. Mit einer anderen App öffnen.</string>
-    <string name="pv_media_tap">Tippen, um die Wiedergabesteuerung anzuzeigen</string>
-    <string name="pv_pdf_error">Diese PDF ist beschädigt oder wird nicht unterstützt.</string>
-    <string name="pv_pdf_protected">Diese PDF ist passwortgeschützt. Mit einer anderen App öffnen.</string>
-    <string name="pv_sqlite_error">Diese Datenbank kann nicht schreibgeschützt geöffnet werden.</string>
-    <string name="pv_sqlite_empty">Diese Datenbank enthält keine Tabellen</string>
-    <string name="pv_sqlite_tables">Tabellen</string>
-    <string name="pv_sqlite_views">Ansichten</string>
-    <string name="pv_sqlite_first_rows">Die ersten %1$d von %2$d Zeilen</string>
     <string name="pv_certificate">Zertifikat</string>
     <string name="pv_certificate_number">Zertifikat %1$d</string>
     <string name="pv_certificate_error">Kein lesbares X.509-Zertifikat.</string>
@@ -76,20 +66,17 @@
         <item quantity="one">%1$d Zeile</item>
         <item quantity="other">%1$d Zeilen</item>
     </plurals>
-    <plurals name="pv_pages">
-        <item quantity="one">%1$d Seite</item>
-        <item quantity="other">%1$d Seiten</item>
-    </plurals>
-    <plurals name="pv_tables">
-        <item quantity="one">%1$d Tabelle</item>
-        <item quantity="other">%1$d Tabellen</item>
-    </plurals>
-    <plurals name="pv_rows">
-        <item quantity="one">%1$d Zeile</item>
-        <item quantity="other">%1$d Zeilen</item>
-    </plurals>
-    <plurals name="pv_columns">
-        <item quantity="one">%1$d Spalte</item>
-        <item quantity="other">%1$d Spalten</item>
-    </plurals>
+    <string name="optional_preview_required">Vorschau-Plugin erforderlich</string>
+    <string name="optional_preview_message">Installiere das %1$s-Plugin, um diese Datei anzuzeigen. Dateiinfo und Hexadezimalansicht bleiben unter „Mehr“ verfügbar.</string>
+    <string name="optional_preview_install">%1$s-Plugin installieren</string>
+    <string name="optional_preview_subtitle">Dieses Format wird von einem optionalen Plugin bereitgestellt.</string>
+    <string name="optional_plugin_pdf">PDF</string>
+    <string name="optional_plugin_sqlite">SQLite</string>
+    <string name="optional_plugin_media">Audio und Video</string>
+    <string name="optional_plugin_binary_plist">binäre plist</string>
+    <string name="optional_plugin_install_title">%1$s-Plugin installieren</string>
+    <string name="optional_plugin_catalog_checking">Offizielles Plugin-Verzeichnis wird geprüft…</string>
+    <string name="optional_plugin_not_listed">Das %1$s-Plugin ist noch nicht im offiziellen Verzeichnis gelistet.</string>
+    <string name="optional_plugin_catalog_unavailable">Das offizielle Plugin-Verzeichnis für %1$s konnte nicht gelesen werden. Prüfe die Verbindung und versuche es erneut.</string>
+    <string name="optional_plugin_retry">Erneut versuchen</string>
 </resources>

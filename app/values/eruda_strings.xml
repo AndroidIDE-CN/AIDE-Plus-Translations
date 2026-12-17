@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="eruda_ui_terms">
+        <item>Console</item>
+        <item>Elements</item>
+        <item>Network</item>
+        <item>Resources</item>
+        <item>Sources</item>
+        <item>Info</item>
+        <item>Snippets</item>
+        <item>Settings</item>
+        <item>Filter</item>
+        <item>All</item>
+        <item>Warning</item>
+        <item>Error</item>
+        <item>Attributes</item>
+        <item>Styles</item>
+        <item>Event Listeners</item>
+        <item>Computed Style</item>
+        <item>Name</item>
+        <item>Method</item>
+        <item>Status</item>
+        <item>Type</item>
+        <item>Size</item>
+        <item>Time</item>
+        <item>Request</item>
+        <item>Response</item>
+        <item>Headers</item>
+        <item>Request Headers</item>
+        <item>Response Headers</item>
+        <item>Preview</item>
+        <item>Empty</item>
+        <item>Key</item>
+        <item>Value</item>
+        <item>Script</item>
+        <item>Stylesheet</item>
+        <item>Image</item>
+        <item>Location</item>
+        <item>User Agent</item>
+        <item>Device</item>
+        <item>System</item>
+        <item>About</item>
+        <item>Sponsor this Project</item>
+        <item>Border All</item>
+        <item>Refresh Page</item>
+        <item>Search Text</item>
+        <item>Edit Page</item>
+        <item>Fit Screen</item>
+        <item>Load Vue Plugin</item>
+        <item>Load Touches Plugin</item>
+        <item>Load Timing Plugin</item>
+        <item>Load Orientation Plugin</item>
+        <item>Load Monitor Plugin</item>
+        <item>Load Geolocation Plugin</item>
+        <item>Load Features Plugin</item>
+        <item>Load Code Plugin</item>
+        <item>Load Benchmark Plugin</item>
+        <item>Highlight given text on page</item>
+        <item>Visualize screen touches</item>
+        <item>Show performance and resource timing</item>
+        <item>Test geolocation</item>
+        <item>Test orientation api</item>
+        <item>Browser feature detections</item>
+        <item>Vue devtools</item>
+        <item>Theme</item>
+        <item>Transparency</item>
+        <item>Display Size</item>
+        <item>Restore defaults and reload</item>
+        <item>Remember Entry Button Position</item>
+        <item>Hide Eruda Setting</item>
+        <item>Override Console</item>
+        <item>Display Extra Information</item>
+        <item>Display Unenumerable Properties</item>
+        <item>Access Getter Value</item>
+        <item>Lazy Evaluation</item>
+        <item>Catch Global Errors</item>
+        <item>Auto Display If Error Occurs</item>
+        <item>Asynchronous Rendering</item>
+        <item>Max Log Number</item>
+        <item>Show Line Numbers</item>
+        <item>Catch Event Listeners</item>
+        <item>Auto Refresh Elements</item>
+        <item>System preference</item>
+        <item>Light</item>
+        <item>Dark</item>
+        <item>Cancel</item>
+        <item>Execute</item>
+        <item>Enter the text</item>
+        <item>Copied</item>
+        <item>Refreshed</item>
+    </string-array>
+    <string name="eruda_page_access_title">Let web pages use Eruda</string>
+    <string name="eruda_page_access_summary">Off hides window.eruda and uses a closed Shadow DOM for the panel. Enable only for trusted pages that need to call Eruda, then reload the preview. This is not a security sandbox.</string>
+</resources>

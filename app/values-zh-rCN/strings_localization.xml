@@ -110,6 +110,8 @@
     <string name="l10n_preferences_setting_zeroaicy_title_1fff27db">Apk安装</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_8d5f6512">启用后，Java控制台支持继承AIDE的类(请自己添加仅编译AIDE的依赖)</string>
     <string name="l10n_preferences_setting_zeroaicy_title_20979d11">Java控制台宿主模式</string>
+    <string name="l10n_preferences_setting_zeroaicy_summary_c93d1a08">启用后，Java控制台项目在输出页所在进程运行，可获取 Activity（如用于 libGDX 预览）。停止、System.exit 或原生崩溃都会关闭输出页；如需再次运行，请从编辑器启动。</string>
+    <string name="l10n_preferences_setting_zeroaicy_title_4b8f2e71">Java控制台同进程模式</string>
     <string name="l10n_preferences_setting_zeroaicy_title_81a94d85">构建</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_9e1d8c04">为 debug 构建（Java 与 Kotlin）注入 ADRT 日志，使应用日志进入 LogCat；断点调试（debug-aide）始终注入，release 不注入。修改后下次构建生效，无需重启。</string>
     <string name="l10n_preferences_setting_zeroaicy_title_acf05d5b">启用adrt日志注入</string>

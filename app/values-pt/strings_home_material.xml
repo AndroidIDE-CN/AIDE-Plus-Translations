@@ -79,7 +79,7 @@
     <string name="hm_bundle_markdown">Markdown</string>
     <string name="hm_bundle_markdown_desc">Pré-visualização de Markdown, entradas Markdown em arquivos e extensões ao estilo GitHub: tabelas, notas de rodapé, alertas, diagramas, fórmulas e realce de código</string>
     <string name="hm_bundle_plist">Listas de propriedades (plist)</string>
-    <string name="hm_bundle_plist_desc">Vista em árvore de ficheiros plist XML e binários</string>
+    <string name="hm_bundle_plist_desc">Vista em árvore de ficheiros plist XML</string>
     <string name="hm_bundle_binary">Binários Android</string>
     <string name="hm_bundle_binary_desc">Classes DEX, resources.arsc, XML binário e secções e símbolos de .so (ELF)</string>
     <string name="hm_bundle_security">Certificados e keystores</string>
@@ -109,7 +109,7 @@
     <string name="hm_lsp_install_third_party">Os comandos vêm do plugin “%1$s”. Leia-os antes de instalar.</string>
     <string name="hm_lsp_install_run">Instalar</string>
     <string name="hm_lsp_install_started">Instalação iniciada no terminal…</string>
-    <string name="hm_lsp_install_no_package_manager">O servidor de linguagem é executado em “%1$s”, que não tem gerenciador de pacotes. Escolha um ambiente Termux ou Linux como contentor de compilação no menu Executar e instale novamente.</string>
+    <string name="hm_lsp_install_no_package_manager">O servidor de linguagem é executado em “%1$s”, que não tem gerenciador de pacotes. Escolha um ambiente Termux ou Linux como contentor de compilação no painel de compilação e instale novamente.</string>
     <string name="hm_lsp_install_no_steps">Este plugin não tem comandos de instalação para “%1$s”. Instale o servidor manualmente como descrito no README do plugin.</string>
     <string name="hm_lsp_install_failed">Não foi possível abrir o terminal: %1$s</string>
     <string name="hm_lsp_details">Detalhes do servidor de linguagem</string>

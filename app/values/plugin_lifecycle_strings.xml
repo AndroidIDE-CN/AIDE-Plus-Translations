@@ -22,11 +22,14 @@
     <string name="plh_kind_servers">Language servers: %1$s</string>
     <string name="plh_kind_templates">Project templates: %1$s</string>
     <string name="plh_kind_project_types">Project types: %1$s</string>
+    <string name="plh_kind_editing">Editing and formatting: %1$s</string>
     <string name="plh_kind_previews">Previews: %1$s</string>
     <string name="plh_kind_markdown">Markdown extensions: %1$s</string>
     <string name="plh_kind_build">Build tasks: %1$s</string>
     <string name="plh_kind_actions">Project actions: %1$s</string>
     <string name="plh_kind_file_actions">File menu items: %1$s</string>
+    <string name="plh_kind_editor_actions">Editor actions: %1$s</string>
+    <string name="plh_kind_editor_extensions">Editor extensions: %1$s</string>
     <string name="plh_kind_goto">Go to entries: %1$s</string>
     <string name="plh_kind_settings_actions">Settings actions: %1$s</string>
     <string name="plh_kind_other">Other: %1$s</string>

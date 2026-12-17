@@ -54,7 +54,7 @@
     <string name="ai_agent_context_tokens">上下文窗口（token）</string>
     <string name="ai_agent_context_default">留空使用默认值：%1$d</string>
     <string name="ai_agent_context_invalid">请输入不超过 2147483647 的正整数，或留空。</string>
-    <string name="ai_agent_token_help">最大输出限制单次回复。上下文窗口包含系统说明、工具定义、消息和输出预留。AIDE+ 按约 3 字符/token 估算，仅在请求副本中缩短工具结果、移除最早的完整轮次；保留原始已保存历史、最新用户原文和调用参数。仍无法容纳时不发送请求：请缩短输入、停用无用工具、减少输出或核对模型窗口。这不是精确计数，也不是 AI 生成的摘要。</string>
+    <string name="ai_agent_token_help">最大输出限制单次回复。上下文窗口包含系统说明、工具定义、消息和给回复留的空间（最多占窗口的四分之一；历史很长时回复上限缩到剩下的空间）。AIDE+ 按约 3 个拉丁字符或 1 个汉字算 1 个 token 估算，并按服务商报告的用量校正；仅在请求副本中缩短工具结果、移除最早的完整轮次；保留原始已保存历史、最新用户原文和调用参数。仍无法容纳时不发送请求：请缩短输入、停用无用工具或核对模型窗口。这不是精确计数，也不是 AI 生成的摘要。</string>
     <string name="ai_hist_export_json">导出 JSON</string>
     <string name="ai_hist_export_all_json">导出全部（JSON）</string>
     <string name="ai_hist_json_format">选择 JSON 格式</string>
@@ -77,7 +77,7 @@
     <string name="ai_context_chip">%1$d%%</string>
     <string name="ai_context_chip_description">上下文已用 %1$d%%</string>
     <string name="ai_context_details">当前约 %1$d / %2$d token（%3$d%%）。\n本对话累计：输入 %4$d / 输出 %5$d token。</string>
-    <string name="ai_context_auto_note" formatted="false">上下文用到八成时，会在发送下一条消息前自动把之前的对话压缩成摘要。完整对话仍会显示在这里。</string>
+    <string name="ai_context_auto_note" formatted="false">上下文用到八成时，会在发送下一条消息前自动把之前的对话压缩成摘要（腾不出多少空间时不压缩）。完整对话仍会显示在这里。</string>
     <string name="ai_compact_auto">自动压缩</string>
     <string name="ai_compact_focus_hint">摘要中重点保留（可选）</string>
     <string name="ai_compact_now">立即压缩</string>

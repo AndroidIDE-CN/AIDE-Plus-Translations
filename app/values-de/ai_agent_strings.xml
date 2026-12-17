@@ -54,7 +54,7 @@
     <string name="ai_agent_context_tokens">Kontextfenster (Tokens)</string>
     <string name="ai_agent_context_default">Leer lassen für den Standardwert: %1$d</string>
     <string name="ai_agent_context_invalid">Eine positive ganze Zahl bis 2147483647 eingeben oder leer lassen.</string>
-    <string name="ai_agent_token_help">Maximale Ausgabe begrenzt eine Antwort. Das Kontextfenster umfasst Systemanweisungen, Werkzeugdefinitionen, Nachrichten und reservierte Ausgabe. AIDE+ schätzt 3 Zeichen pro Token, kürzt Werkzeugergebnisse und entfernt älteste vollständige Runden nur in der Anfragekopie. Gespeicherter Verlauf, neuester Nutzertext und Aufrufargumente bleiben erhalten. Reicht der Platz nicht, wird nichts gesendet: Eingabe kürzen, ungenutzte Werkzeuge deaktivieren, Ausgabe reduzieren oder das Modellfenster prüfen. Keine exakte Tokenzählung oder KI-Zusammenfassung.</string>
+    <string name="ai_agent_token_help">Maximale Ausgabe begrenzt eine Antwort. Das Kontextfenster umfasst Systemanweisungen, Werkzeugdefinitionen, Nachrichten und den für die Antwort freigehaltenen Platz (höchstens ein Viertel des Fensters; bei langem Verlauf schrumpft das Antwortlimit auf den Rest). AIDE+ schätzt etwa 3 lateinische Zeichen oder 1 CJK-Zeichen pro Token und korrigiert die Schätzung mit den vom Dienst gemeldeten Tokenzahlen. Werkzeugergebnisse werden gekürzt und älteste vollständige Runden nur in der Anfragekopie entfernt. Gespeicherter Verlauf, neuester Nutzertext und Aufrufargumente bleiben erhalten. Reicht der Platz nicht, wird nichts gesendet: Eingabe kürzen, ungenutzte Werkzeuge deaktivieren oder das Modellfenster prüfen. Keine exakte Tokenzählung oder KI-Zusammenfassung.</string>
     <string name="ai_hist_export_json">JSON exportieren</string>
     <string name="ai_hist_export_all_json">Alle exportieren (JSON)</string>
     <string name="ai_hist_json_format">JSON-Format wählen</string>
@@ -77,7 +77,7 @@
     <string name="ai_context_chip">%1$d%%</string>
     <string name="ai_context_chip_description">Kontext belegt: %1$d%%</string>
     <string name="ai_context_details">Etwa %1$d von %2$d Tokens belegt (%3$d%%).\nDieser Chat insgesamt: Eingabe %4$d / Ausgabe %5$d Tokens.</string>
-    <string name="ai_context_auto_note" formatted="false">Wenn der Kontext 80 Prozent erreicht, werden ältere Nachrichten vor deiner nächsten Nachricht automatisch zusammengefasst. Der vollständige Verlauf bleibt hier sichtbar.</string>
+    <string name="ai_context_auto_note" formatted="false">Wenn der Kontext 80 Prozent erreicht, werden ältere Nachrichten vor deiner nächsten Nachricht automatisch zusammengefasst, außer das würde kaum Platz schaffen. Der vollständige Verlauf bleibt hier sichtbar.</string>
     <string name="ai_compact_auto">Automatisch komprimieren</string>
     <string name="ai_compact_focus_hint">In der Zusammenfassung behalten (optional)</string>
     <string name="ai_compact_now">Jetzt komprimieren</string>

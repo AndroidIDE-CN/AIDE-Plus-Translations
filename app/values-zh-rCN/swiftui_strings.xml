@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="swiftui_preview_title">SwiftUI 预览</string>
+    <string name="swiftui_checking">正在检查 Swift 环境…</string>
+    <string name="swiftui_building_runtime">正在编译 SwiftUI 运行库（只有第一次，可能要几分钟）…</string>
+    <string name="swiftui_building_runtime_step">正在编译 SwiftUI 运行库：%1$s…</string>
+    <string name="swiftui_runtime_failed">SwiftUI 运行库编译失败</string>
+    <string name="swiftui_compiling">正在编译…</string>
+    <string name="swiftui_starting">正在启动…</string>
+    <string name="swiftui_compile_aborted">编译中断（退出码 %1$d）</string>
+    <string name="swiftui_no_app">这个工程里没有找到 @main 的 App</string>
+    <string name="swiftui_compile_failed">编译失败</string>
+    <string name="swiftui_no_swift_title">没有安装 Swift</string>
+    <string name="swiftui_no_swift_message">SwiftUI 预览在终端环境 %1$s 里用 Swift 编译代码。请先在那里安装 Swift 工具链（下载约 1.1 GB）。</string>
+    <string name="swiftui_no_swift_no_linux">SwiftUI 预览需要装有 Swift 的终端 Linux 环境（Ubuntu 22.04 及以上，或 Debian 12 及以上）。</string>
+    <string name="swiftui_install_swift">安装 Swift</string>
+    <string name="swiftui_stopped">程序已结束（退出码 %1$d）</string>
+    <string name="swiftui_not_started">预览没有启动（退出码 %1$d）</string>
+    <string name="swiftui_retry">重试</string>
+    <string name="swiftui_show_log">输出</string>
+    <string name="swiftui_log_title">编译与运行输出</string>
+    <string name="swiftui_log_empty">还没有输出</string>
+    <string name="swiftui_refresh">重新编译</string>
+    <string name="swiftui_choose_preview">选择预览</string>
+    <string name="swiftui_preview_unnamed">预览</string>
+    <string name="swiftui_preview_item">%1$s（第 %2$d 行）</string>
+    <string name="swiftui_light">浅色外观</string>
+    <string name="swiftui_dark">深色外观</string>
+    <string name="swiftui_run_app">全屏运行</string>
+    <string name="swiftui_runs_app">运行时全屏打开 SwiftUI App（AIDE+ 的兼容实现，不是苹果的 SwiftUI）。</string>
+    <plurals name="swiftui_compile_errors">
+        <item quantity="other">%1$d 处编译错误</item>
+    </plurals>
+</resources>

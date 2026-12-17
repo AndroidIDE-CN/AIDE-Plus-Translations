@@ -15,7 +15,11 @@
     <string name="editor_occurrence_title">Destaque de símbolos iguais</string>
     <string name="editor_occurrence_summary">Contorne as outras ocorrências do identificador sob o cursor. Apenas léxico: strings, comentários e palavras reservadas são ignorados, e símbolos de mesmo nome em outros escopos também correspondem.</string>
     <string name="editor_auto_closing_title">Pares inteligentes de delimitadores</string>
-    <string name="editor_auto_closing_summary">Emparelhe delimitadores e aspas, envolva a seleção e apague pares vazios em Java, Kotlin, C/C++, AIDL, Gradle/Groovy, Dart, Lua, TOML, shell, CMake, smali e JSON/JSONC. Feche tags XML/SVG e emparelhe ou apague aspas de atributo vazias. Desativado, mantém a edição nativa.</string>
+    <string name="editor_auto_closing_summary">Emparelhe delimitadores e aspas, envolva a seleção e apague pares vazios em Java, Kotlin, C/C++, AIDL, Gradle/Groovy, Dart, Lua, TOML, shell, CMake, smali, Python, JavaScript/TypeScript, Go, Rust, PHP, Swift, C#, Ruby, SQL, YAML, JSON/JSONC e linguagens trazidas por plugins. Feche tags XML/SVG e emparelhe ou apague aspas de atributo vazias. Desativado, mantém a edição nativa.</string>
+    <string name="editor_smart_indent_title">Indentação inteligente</string>
+    <string name="editor_smart_indent_summary">Em linguagens além de Java, Kotlin, C/C++, Gradle, XML/HTML e CSS (por exemplo Python, JavaScript/TypeScript, Lua, Go, Rust, shell e linguagens trazidas por plugins), indente a nova linha depois do Enter pelas regras da linguagem, continue comentários, adicione o end que estiver faltando e recue um nível ao digitar }, end ou else:. Desativado, copia a indentação da linha anterior.</string>
+    <string name="completion_call_parentheses_title">Adicionar parênteses depois de funções</string>
+    <string name="completion_call_parentheses_summary">Quando um servidor de linguagem completa uma função ou um método só com o nome (Lua, Python, TypeScript e outros), insere nome() com o cursor dentro dos parênteses, ou depois deles quando não há parâmetros. Não é feito em linhas de importação, decoradores, declarações nem antes de um ( já existente.</string>
     <string name="editor_inline_title">Diagnósticos na linha</string>
     <string name="editor_inline_summary">Mostrar resumos de diagnósticos em tempo real após o código. Toque para ver detalhes; erros de compilação permanecem na lista de problemas.</string>
     <string name="editor_diagnostic_tooltip_title">Diagnósticos como dica no cursor</string>

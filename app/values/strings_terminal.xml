@@ -11,9 +11,10 @@
     <string name="terminal_environment_debian_trixie">Debian 13 Trixie</string>
     <string name="terminal_environment_archlinux_current">Arch Linux (current)</string>
     <string name="terminal_environment_linux">Linux distributions</string>
-    <string name="terminal_environment_download_termux">Download official Termux packages</string>
     <string name="terminal_environment_installed">Installed: %1$s</string>
     <string name="terminal_environment_download_failed">Download failed: %1$s</string>
+    <string name="terminal_environment_install_failed">Installation failed: %1$s</string>
+    <string name="terminal_environment_install_failed_short">Installation failed</string>
     <string name="terminal_environment_interrupted">The previous environment operation was interrupted</string>
     <string name="terminal_environment_remove_termux">Remove Termux environment</string>
     <string name="terminal_environment_remove_linux">Remove distribution</string>
@@ -125,6 +126,8 @@
     <string name="terminal_environment_pause">Pause</string>
     <string name="terminal_environment_resume">Resume</string>
     <string name="terminal_environment_paused">Paused · %1$s</string>
+    <string name="terminal_environment_downloading">Downloading · %1$s</string>
+    <string name="terminal_environment_transfer_failed">Download failed</string>
     <string name="terminal_environment_transfer_progress">%1$s / %2$s · %3$s/s</string>
     <string name="terminal_environment_unknown_size">Unknown</string>
     <string name="terminal_environment_installing">Verifying and installing…</string>
@@ -202,6 +205,8 @@
     <string name="terminal_cortex_enabled">Use Cortex for Linux (experimental)</string>
     <string name="terminal_cortex_details">Cortex compatibility details</string>
     <string name="terminal_cortex_warning">PRoot remains the default. This switch affects new Linux commands only. Cortex needs its own compatible runtime; ordinary Linux images are not supported. It is not a sandbox or a complete Linux kernel. Android may deny execution from app storage, especially with target API 29 or later (AIDE+ targets 34). No root, SDK downgrade or silent fallback is used. Download or import a trusted runtime, select that instance, then enable this option to try; turn it off to return to PRoot.</string>
+    <string name="terminal_uproot_enabled">Use uProot for terminal environments</string>
+    <string name="terminal_uproot_warning">Terminal environments (Linux distributions and an installed Termux environment) run with uProot by default. It takes the same options as PRoot but intercepts system calls inside the process instead of tracing them, so installing packages, compiling and other file-heavy work is several times faster, and ordinary Linux images work. uProot is new software: if a program misbehaves, turn this off and every terminal environment runs with PRoot instead (slower, long proven). Only newly started commands are affected.</string>
     <string name="terminal_cortex_import">Import Cortex runtime (.tar.gz)</string>
     <string name="terminal_cortex_import_summary">Import a prepared compatible runtime as a named Linux instance; existing environments are not overwritten.</string>
     <string name="terminal_cortex_exists">The target environment already exists and will not be overwritten. Use a different instance name.</string>
@@ -214,6 +219,14 @@
     <string name="terminal_environment_new_instance_summary">Install the same distribution more than once with separate files and names</string>
     <string name="terminal_environment_restore">Restore environment backup</string>
     <string name="terminal_environment_restore_summary">Restore as a new Linux instance; Termux requires an empty slot. Existing environments are never overwritten.</string>
+    <string name="terminal_environment_transfer">Import from another version</string>
+    <string name="terminal_environment_transfer_summary">Move or copy a Linux environment from AIDE+, AIDE+ (Beta) or the side-by-side version</string>
+    <string name="terminal_environment_transfer_item">%1$s · %2$s</string>
+    <string name="terminal_environment_transfer_message">Move: “%1$s” is moved here from %2$s at once, and %2$s no longer has it.\nCopy: %2$s keeps its own, and this version takes the same space again.\nClose %2$s first (stop it in the system settings if it is still running).</string>
+    <string name="terminal_environment_transfer_move">Move</string>
+    <string name="terminal_environment_transfer_copy">Copy</string>
+    <string name="terminal_environment_transfer_running">%1$s is still running. Stop it in the system settings, then import again.</string>
+    <string name="terminal_environment_transfer_none">The other installed versions have no Linux environment, or they are signed differently and cannot be read.</string>
     <string name="terminal_environment_rename">Rename environment</string>
     <string name="terminal_environment_name_hint">Name, e.g. ubuntu1</string>
     <string name="terminal_environment_name_error">Use a unique name with 1–64 characters and no line breaks.</string>

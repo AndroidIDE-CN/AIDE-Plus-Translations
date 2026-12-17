@@ -28,6 +28,7 @@
     <string name="terminal_error_http">Der Server hat einen Fehler gemeldet (HTTP %1$s).</string>
     <string name="terminal_error_checksum">Die heruntergeladene Datei ist beschädigt (Prüfsumme stimmt nicht) und wurde verworfen. Lade sie erneut herunter.</string>
     <string name="terminal_error_offline_archive">Für die Offline-Installation ist kein vollständig heruntergeladenes Paket vorhanden.</string>
+    <string name="terminal_error_file_access">Keine Berechtigung für den Zugriff auf %1$s.</string>
     <string name="terminal_environment_disk_calculating">Belegter Speicher: wird berechnet…</string>
     <string name="terminal_environment_disk_used">Belegter Speicher: %1$s</string>
     <string name="terminal_environment_disk_apt_cache">apt-Cache: %1$s</string>

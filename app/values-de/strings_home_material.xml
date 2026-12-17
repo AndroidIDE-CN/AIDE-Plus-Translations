@@ -79,7 +79,7 @@
     <string name="hm_bundle_markdown">Markdown</string>
     <string name="hm_bundle_markdown_desc">Markdown-Vorschau, Markdown-Einträge in Archiven und GitHub-Erweiterungen: Tabellen, Fußnoten, Hinweise, Diagramme, Formeln und Code-Hervorhebung</string>
     <string name="hm_bundle_plist">Property Lists (plist)</string>
-    <string name="hm_bundle_plist_desc">Baumansicht von XML- und Binär-plist-Dateien</string>
+    <string name="hm_bundle_plist_desc">Baumansicht von XML-plist-Dateien</string>
     <string name="hm_bundle_binary">Android-Binärdateien</string>
     <string name="hm_bundle_binary_desc">DEX-Klassen, resources.arsc, binäres XML sowie Abschnitte und Symbole von .so (ELF)</string>
     <string name="hm_bundle_security">Zertifikate und Keystores</string>
@@ -109,7 +109,7 @@
     <string name="hm_lsp_install_third_party">Die Befehle stammen vom Plugin „%1$s“. Lies sie vor der Installation durch.</string>
     <string name="hm_lsp_install_run">Installieren</string>
     <string name="hm_lsp_install_started">Installation im Terminal gestartet…</string>
-    <string name="hm_lsp_install_no_package_manager">Der Sprachserver läuft in „%1$s“, das keinen Paketmanager hat. Wähle im Ausführen-Menü eine Termux- oder Linux-Umgebung als Build-Container und installiere dann erneut.</string>
+    <string name="hm_lsp_install_no_package_manager">Der Sprachserver läuft in „%1$s“, das keinen Paketmanager hat. Wähle im Build-Bereich eine Termux- oder Linux-Umgebung als Build-Container und installiere dann erneut.</string>
     <string name="hm_lsp_install_no_steps">Dieses Plugin hat keine Installationsbefehle für „%1$s“. Installiere den Server selbst, wie in der README des Plugins beschrieben.</string>
     <string name="hm_lsp_install_failed">Terminal konnte nicht geöffnet werden: %1$s</string>
     <string name="hm_lsp_details">Details zum Sprachserver</string>

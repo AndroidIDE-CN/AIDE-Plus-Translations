@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="detect_indentation_title">Einrückung aus der Datei erkennen</string>
+    <string name="detect_indentation_summary">Für Eingabetaste, Vervollständigung und Formatierung die Einrückung verwenden, die die Datei schon hat (Tabulatoren oder wie viele Leerzeichen). .editorconfig hat weiterhin Vorrang.</string>
+    <string name="language_indentation_title">Einrückung je Sprache</string>
+    <string name="language_indentation_summary">Python, Lua, Go, Rust, Shell, YAML und andere Sprachen ohne eigene Code-Stil-Seite</string>
+    <string name="language_indentation_row">%1$s · %2$s</string>
+    <string name="language_indentation_choose_title">Einrückung für %1$s</string>
+    <string name="language_indentation_default">Sprachstandard (%1$s)</string>
+    <string name="language_indentation_global">Globale Einstellung (%1$s)</string>
+    <string name="language_indentation_tabs">Tabulatoren</string>
+    <string name="file_handlers_external_format">%1$s (externes Werkzeug)</string>
+    <string name="format_external_timeout">%1$s wurde nicht rechtzeitig fertig</string>
+    <string name="format_external_failed_title">%1$s konnte diese Datei nicht formatieren</string>
+    <string name="format_external_exit_code">Beendet mit Code %1$d, ohne etwas auszugeben.</string>
+    <string name="format_external_missing_title">%1$s installieren?</string>
+    <string name="format_external_missing_message">%1$s wurde in der Terminal-Umgebung „%2$s“ nicht gefunden. Diese Befehle installieren es dort:</string>
+    <string name="format_external_missing_no_steps">%1$s wurde in der Terminal-Umgebung „%2$s“ nicht gefunden, und für diese Art von Umgebung gibt es keine Installationsschritte. Installiere es selbst im Terminal und formatiere dann erneut.</string>
+    <string name="format_external_no_environment">%1$s läuft in einer Terminal-Umgebung. Richte zuerst im Terminal eine Termux- oder Linux-Umgebung ein und formatiere dann erneut.</string>
+    <string name="editor_lsp_no_implementation">Dieser Sprachserver kann keine Implementierungen suchen</string>
+    <string name="editor_lsp_no_documentation">Dieser Sprachserver liefert keine Dokumentation</string>
+    <string name="editor_lsp_documentation_empty">Hier gibt es keine Dokumentation</string>
+    <string name="goto_still_searching">Suche läuft noch…</string>
+    <string name="goto_starting_servers">%1$s wird gestartet…</string>
+    <plurals name="language_indentation_spaces">
+        <item quantity="one">%d Leerzeichen</item>
+        <item quantity="other">%d Leerzeichen</item>
+    </plurals>
+</resources>

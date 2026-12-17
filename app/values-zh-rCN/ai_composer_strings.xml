@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ai_composer_expand">打开全屏编辑</string>
+    <string name="ai_composer_draft_title">编辑草稿</string>
+    <string name="ai_composer_done">完成</string>
+</resources>
