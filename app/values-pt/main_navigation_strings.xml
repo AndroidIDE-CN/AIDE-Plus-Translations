@@ -4,4 +4,8 @@
     <string name="main_open_files_title">Ficheiros abertos</string>
     <string name="main_close_files_action">Fechar ficheiros…</string>
     <string name="main_close_files_title">Fechar ficheiros</string>
+    <string name="open_file_conflict_title">Arquivo alterado fora do editor</string>
+    <string name="open_file_conflict_message">Estes arquivos foram alterados fora do editor, e você também tem alterações não salvas neles:\n\n%1$s\n\nSe mantiver as suas alterações, o próximo salvamento substitui a versão no disco. Se carregar a versão do disco, desfazer recupera as suas alterações.</string>
+    <string name="open_file_conflict_reload">Carregar do disco</string>
+    <string name="open_file_conflict_keep">Manter as minhas</string>
 </resources>

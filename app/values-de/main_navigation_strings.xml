@@ -4,4 +4,8 @@
     <string name="main_open_files_title">Geöffnete Dateien</string>
     <string name="main_close_files_action">Dateien schließen…</string>
     <string name="main_close_files_title">Dateien schließen</string>
+    <string name="open_file_conflict_title">Datei wurde außerhalb geändert</string>
+    <string name="open_file_conflict_message">Diese Dateien wurden außerhalb des Editors geändert, und du hast darin auch ungespeicherte Änderungen:\n\n%1$s\n\nWenn du deine Änderungen behältst, überschreibt das nächste Speichern den Stand auf dem Datenträger. Wenn du diesen Stand lädst, holt „Rückgängig“ deine Änderungen zurück.</string>
+    <string name="open_file_conflict_reload">Vom Datenträger laden</string>
+    <string name="open_file_conflict_keep">Meine behalten</string>
 </resources>

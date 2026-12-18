@@ -4,4 +4,8 @@
     <string name="main_open_files_title">Open files</string>
     <string name="main_close_files_action">Close files…</string>
     <string name="main_close_files_title">Close files</string>
+    <string name="open_file_conflict_title">File changed on disk</string>
+    <string name="open_file_conflict_message">These files were changed outside the editor, and you also have unsaved changes to them:\n\n%1$s\n\nIf you keep your changes, the next save overwrites the version on disk. If you load the version on disk, undo brings your changes back.</string>
+    <string name="open_file_conflict_reload">Load from disk</string>
+    <string name="open_file_conflict_keep">Keep my changes</string>
 </resources>
