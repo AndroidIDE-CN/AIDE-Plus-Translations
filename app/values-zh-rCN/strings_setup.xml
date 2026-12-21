@@ -9,7 +9,7 @@
     <string name="setup_previous">上一步</string>
     <string name="setup_next">下一步</string>
     <string name="setup_start">开始使用</string>
-    <string name="setup_intro">基于 AIDE 的开源移动开发环境。</string>
+    <string name="setup_intro">基于 AIDE 的移动开发环境。</string>
     <string name="setup_terms_title">用户协议与隐私说明</string>
     <string name="setup_terms_agree">我已阅读并同意</string>
     <string name="setup_terms_accepted">已同意（版本 %1$d）</string>
@@ -63,4 +63,6 @@
     <string name="setup_action_unavailable">没有可处理此操作的应用或系统页面。</string>
     <string name="setup_linux_installed">已安装 Linux 环境 · 管理运行环境</string>
     <string name="setup_linux_missing">未安装 Linux 环境 · 可选</string>
+    <string name="usage_stats_title">使用统计</string>
+    <string name="usage_stats_summary">默认关闭。只发送随机编号、应用版本与机型，用来统计安装量和在线人数</string>
 </resources>

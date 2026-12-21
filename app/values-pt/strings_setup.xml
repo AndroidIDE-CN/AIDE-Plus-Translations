@@ -9,7 +9,7 @@
     <string name="setup_previous">Anterior</string>
     <string name="setup_next">Seguinte</string>
     <string name="setup_start">Começar a usar</string>
-    <string name="setup_intro">Um ambiente de desenvolvimento móvel de código aberto baseado no AIDE.</string>
+    <string name="setup_intro">Um ambiente de desenvolvimento móvel baseado no AIDE.</string>
     <string name="setup_terms_title">Termos de utilização e privacidade</string>
     <string name="setup_terms_agree">Li e aceito os termos</string>
     <string name="setup_terms_accepted">Aceite (versão %1$d)</string>
@@ -63,4 +63,6 @@
     <string name="setup_action_unavailable">Nenhuma aplicação ou página do sistema disponível pode executar esta ação.</string>
     <string name="setup_linux_installed">Ambiente Linux instalado · gerir ambientes</string>
     <string name="setup_linux_missing">Sem ambiente Linux instalado · opcional</string>
+    <string name="usage_stats_title">Estatísticas de utilização</string>
+    <string name="usage_stats_summary">Desativadas por predefinição. Só enviam um ID aleatório, a versão e o modelo do dispositivo</string>
 </resources>

@@ -9,7 +9,7 @@
     <string name="setup_previous">Zurück</string>
     <string name="setup_next">Weiter</string>
     <string name="setup_start">AIDE+ starten</string>
-    <string name="setup_intro">Eine quelloffene mobile Entwicklungsumgebung auf Basis von AIDE.</string>
+    <string name="setup_intro">Eine mobile Entwicklungsumgebung auf Basis von AIDE.</string>
     <string name="setup_terms_title">Nutzungsbedingungen und Datenschutz</string>
     <string name="setup_terms_agree">Ich habe die Bedingungen gelesen und stimme zu</string>
     <string name="setup_terms_accepted">Zugestimmt (Version %1$d)</string>
@@ -63,4 +63,6 @@
     <string name="setup_action_unavailable">Keine verfügbare App oder Systemseite kann diese Aktion ausführen.</string>
     <string name="setup_linux_installed">Linux-Umgebung installiert · Umgebungen verwalten</string>
     <string name="setup_linux_missing">Keine Linux-Umgebung installiert · optional</string>
+    <string name="usage_stats_title">Nutzungsstatistik</string>
+    <string name="usage_stats_summary">Standardmäßig aus. Sendet nur eine zufällige ID, App-Version und Gerätemodell</string>
 </resources>

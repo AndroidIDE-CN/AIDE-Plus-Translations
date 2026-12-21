@@ -102,4 +102,6 @@
     <string name="crash_logs_page">字节 %1$d–%2$d / %3$d</string>
     <string name="crash_logs_loading">正在加载日志…</string>
     <string name="crash_logs_missing">日志文件已不存在。</string>
+    <string name="crash_unofficial_notice">非官方安装包：签名和 SHA-256 都与官方发布的不一致，此崩溃可能不是由官方 AIDE+ 引起的。</string>
+    <string name="crash_unofficial_download">请换用官方版本再试：https://aide.eu.org/</string>
 </resources>

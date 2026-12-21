@@ -102,4 +102,6 @@
     <string name="crash_logs_page">Bytes %1$d–%2$d of %3$d</string>
     <string name="crash_logs_loading">Loading log…</string>
     <string name="crash_logs_missing">The log file is no longer available.</string>
+    <string name="crash_unofficial_notice">Unofficial package: neither its signature nor its SHA-256 matches an official release. This crash may not come from the official AIDE+.</string>
+    <string name="crash_unofficial_download">Try again with the official version: https://aide.eu.org/</string>
 </resources>

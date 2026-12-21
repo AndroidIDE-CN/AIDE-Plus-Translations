@@ -102,4 +102,6 @@
     <string name="crash_logs_page">Bytes %1$d–%2$d de %3$d</string>
     <string name="crash_logs_loading">Carregando registro…</string>
     <string name="crash_logs_missing">O registro não está mais disponível.</string>
+    <string name="crash_unofficial_notice">Pacote não oficial: nem a assinatura nem o SHA-256 correspondem a uma versão oficial. Esta falha pode não ter origem no AIDE+ oficial.</string>
+    <string name="crash_unofficial_download">Tente novamente com a versão oficial: https://aide.eu.org/</string>
 </resources>

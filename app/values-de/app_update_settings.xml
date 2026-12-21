@@ -102,4 +102,6 @@
     <string name="crash_logs_page">Byte %1$d–%2$d von %3$d</string>
     <string name="crash_logs_loading">Protokoll wird geladen…</string>
     <string name="crash_logs_missing">Die Protokolldatei ist nicht mehr verfügbar.</string>
+    <string name="crash_unofficial_notice">Inoffizielles Paket: Weder die Signatur noch der SHA-256-Wert entspricht einer offiziellen Version. Dieser Absturz stammt möglicherweise nicht vom offiziellen AIDE+.</string>
+    <string name="crash_unofficial_download">Bitte mit der offiziellen Version erneut versuchen: https://aide.eu.org/</string>
 </resources>
