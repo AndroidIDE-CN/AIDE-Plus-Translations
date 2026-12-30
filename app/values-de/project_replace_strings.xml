@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="rp_title">Im Projekt ersetzen</string>
+    <string name="rp_find">Suchen</string>
+    <string name="rp_with">Ersetzen durch</string>
+    <string name="rp_files">Dateifilter</string>
+    <string name="rp_files_help">Zum Beispiel: *.java, app/src/**, !*Test.java</string>
+    <string name="rp_match_case">Groß-/Kleinschreibung</string>
+    <string name="rp_whole_word">Ganze Wörter</string>
+    <string name="rp_regex">Regex</string>
+    <string name="rp_preview">Vorschau</string>
+    <string name="rp_replace">Ersetzen</string>
+    <string name="rp_undo">Rückgängig</string>
+    <string name="rp_idle_title">Zuerst die Vorschau</string>
+    <string name="rp_idle_message">Vor Ihrer Bestätigung wird nichts geschrieben. Nicht gespeicherte Dateien werden bei der Vorschau gespeichert.</string>
+    <string name="rp_none_title">Keine Treffer</string>
+    <string name="rp_none_message">Prüfen Sie die Optionen und den Dateifilter. Build-Ausgaben und Binärdateien werden nicht durchsucht.</string>
+    <string name="rp_searching">Suche läuft…</string>
+    <string name="rp_writing">Wird ersetzt…</string>
+    <string name="rp_summary">%1$s in %2$s</string>
+    <string name="rp_truncated">Zu viele Treffer. Nur die ersten sind aufgeführt; grenzen Sie die Suche ein, um die übrigen zu sehen.</string>
+    <string name="rp_too_large">Wegen der Größe nicht durchsucht: %1$s</string>
+    <string name="rp_undecodable">Diese Dateien enthalten Treffer, bleiben aber unverändert, weil ihre Textkodierung unbekannt ist: %1$s</string>
+    <string name="rp_confirm_title">Ausgewählte Treffer ersetzen?</string>
+    <string name="rp_confirm_message">Geändert werden %1$s. Der aktuelle Inhalt wird vorher im lokalen Verlauf gesichert.</string>
+    <string name="rp_confirm_message_no_history">Geändert werden %1$s. Der lokale Verlauf ist in den Einstellungen ausgeschaltet; der aktuelle Inhalt wird dort nicht gesichert.</string>
+    <string name="rp_done_title">Ersetzt: %1$s</string>
+    <string name="rp_done_message">Der vorherige Inhalt ist im lokalen Verlauf gesichert.</string>
+    <string name="rp_undone_title">Wiederhergestellt: %1$s</string>
+    <string name="rp_skipped_changed">Unverändert, weil die Datei inzwischen geändert wurde: %1$s</string>
+    <string name="rp_skipped_failed">%1$s konnte nicht geschrieben werden: %2$s</string>
+    <string name="rp_select_file">Alle Treffer in %1$s auswählen</string>
+    <string name="rp_select_line">In Zeile %1$d ersetzen</string>
+    <string name="rp_line_deleted">(Zeile entfernt)</string>
+    <plurals name="rp_matches">
+        <item quantity="one">%1$d Treffer</item>
+        <item quantity="other">%1$d Treffer</item>
+    </plurals>
+    <plurals name="rp_file_count">
+        <item quantity="one">%1$d Datei</item>
+        <item quantity="other">%1$d Dateien</item>
+    </plurals>
+</resources>

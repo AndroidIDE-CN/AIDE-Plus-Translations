@@ -9,6 +9,7 @@
     <string name="app_update_none">Du verwendest bereits die neueste Version.</string>
     <string name="app_update_no_notes">Für diese Version wurden keine Versionshinweise veröffentlicht.</string>
     <string name="app_update_ignore_hint">Diese Auswahl blendet nur diese Version aus. Neuere Versionen werden weiterhin geprüft.</string>
+    <string name="app_update_check_failed">Suche nach Updates fehlgeschlagen. Prüfe die Netzwerkverbindung und versuche es erneut.</string>
     <string name="app_update_open_failed">Keine App zum Öffnen des Update-Links verfügbar.</string>
     <string name="app_update_versions_size">%1$s → %2$s · %3$s</string>
     <string name="app_update_download_title">Auf AIDE+ %1$s aktualisieren</string>

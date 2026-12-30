@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pf_type">Typ</string>
+    <string name="pf_state">Status</string>
+    <string name="pf_needs">Verwendete Werkzeuge</string>
+    <string name="pf_kind_java">Java-/Kotlin-Code</string>
+    <string name="pf_kind_lua">Lua-Skript</string>
+    <string name="pf_kind_declarative">Nur Deklarationen, kein Code</string>
+    <string name="pf_kind_file_icons">Dateisymbole: %1$s</string>
+    <string name="pf_state_disabled">Deaktiviert</string>
+    <string name="pf_state_not_loaded">Aktiviert, aber nicht geladen</string>
+    <string name="pf_state_loaded">Geladen</string>
+    <string name="pf_state_isolated">Läuft im separaten Plugin-Prozess</string>
+    <string name="pf_state_in_app">Läuft im App-Prozess</string>
+    <string name="pf_origin_different">Weicht vom Repository-Paket derselben Version (%1$s) ab</string>
+    <string name="pf_origin_other_version">Das Repository enthält jetzt Version %1$s; dieses Paket kann nicht geprüft werden</string>
+    <string name="pf_origin_unlisted">Nicht im Plugin-Repository enthalten</string>
+    <string name="pf_origin_unknown">Noch nicht mit dem Plugin-Repository abgeglichen</string>
+    <string name="pf_downgrade">%1$s → %2$s (ältere Version)</string>
+    <string name="pf_reinstall">%1$s (Neuinstallation)</string>
+    <string name="pf_server_files">Unterstützte Dateien: %1$s</string>
+    <string name="pf_course_packs">Kurspakete: %1$d</string>
+    <string name="pf_provides_in_code">Per Code registrierte Funktionen werden aufgeführt, sobald das Plugin installiert ist und läuft.</string>
+    <string name="pf_notes_of">Neu in %1$s</string>
+</resources>

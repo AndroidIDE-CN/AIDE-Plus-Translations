@@ -53,6 +53,7 @@
     <string name="et_lh_reason_delete">Before deletion</string>
     <string name="et_lh_reason_restore">Restored</string>
     <string name="et_lh_reason_agent">AI assistant</string>
+    <string name="et_lh_reason_unsaved">Unsaved changes</string>
     <string name="et_lh_today">Today</string>
     <string name="et_lh_yesterday">Yesterday</string>
     <string name="et_lh_empty_title">No versions yet</string>
@@ -67,6 +68,7 @@
     <string name="et_lh_restored">Version restored</string>
     <string name="et_lh_restore_failed">Could not restore: %1$s</string>
     <string name="et_lh_read_failed">This version is damaged or has been cleaned up.</string>
+    <string name="et_lh_not_backed_up">The file was not changed: its current content could not be saved to local history first. Free up some storage and try again.</string>
     <string name="et_lh_identical">Same as the current file</string>
     <string name="et_lh_diff_header">Version from %1$s → current file</string>
     <string name="et_lh_diff_header_deleted">Version from %1$s (the file has been deleted)</string>

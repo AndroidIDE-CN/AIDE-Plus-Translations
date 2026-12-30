@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="code_actions_command">快速修复与重构…</string>
+    <string name="code_actions_title">快速修复与重构</string>
+    <string name="code_actions_none">这里没有可用的修复或重构</string>
+    <string name="code_actions_no_imports">没有要整理的导入，或这个语言服务器不支持</string>
+    <string name="code_actions_no_edit">语言服务器没有给出修改</string>
+    <string name="code_actions_unsupported">它要新建、改名或删除文件，这里还做不了</string>
+    <string name="code_actions_show_fixes">查看修复</string>
+    <string name="code_actions_no_fixes">这个问题没有可用的快速修复</string>
+    <string name="surround_command">用代码包围…</string>
+</resources>

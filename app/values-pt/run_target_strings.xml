@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="run_target_not_in_project">Este ficheiro não faz parte do código-fonte do projeto aberto, por isso não pode ser executado</string>
+    <string name="run_target_waiting">A terminar de carregar o projeto. A compilação começa a seguir</string>
     <string name="run_target_not_ready">O projeto ainda está a carregar. Tente novamente daqui a pouco</string>
     <string name="run_target_downloading">As dependências estão a ser transferidas. Execute novamente quando a transferência terminar</string>
     <string name="run_target_switch_title">Mudar de módulo?</string>

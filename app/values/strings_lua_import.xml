@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="li_menu">Import .alp project</string>
+    <string name="li_open_with">Import Lua project</string>
+    <string name="li_title">Import Lua project</string>
+    <string name="li_import">Import</string>
+    <string name="li_reading">Reading the Lua project…</string>
+    <string name="li_archive">Lua project archive</string>
+    <string name="li_folder_title">This folder has only Lua scripts</string>
+    <string name="li_folder_message">“%1$s” is an AndLua project without an Android app around it, so it cannot be built. Import copies it into a new app project; the original folder is not changed.</string>
+    <string name="li_open_only">Open only</string>
+    <string name="li_app">App: %1$s · Version %2$s</string>
+    <string name="li_permissions">Permissions the app will ask for: %1$s</string>
+    <string name="li_material">The scripts use Material components or themes that the AndroLua+ runtime does not include. The project can be built, but these parts need changes before they work.</string>
+    <string name="li_untrusted">Importing does not run the scripts. Check them before you run a project from someone else.</string>
+    <string name="li_not_lua">No main.lua was found, so this is not an AndLua project.</string>
+    <string name="li_too_large">The project is too large to import. The limits are %1$d files and %2$d MB unpacked.</string>
+    <string name="li_failed">Could not import the Lua project: %1$s</string>
+    <string name="li_plugin_title">Lua plugin required</string>
+    <string name="li_plugin_message">The app template and the runtime come from the Lua plugin. Install it, or enable it on the Plugins page, then import again.</string>
+    <string name="li_plugin_open">Get plugin</string>
+    <plurals name="li_files">
+        <item quantity="one">%1$d file to import</item>
+        <item quantity="other">%1$d files to import</item>
+    </plurals>
+    <plurals name="li_runtime_files">
+        <item quantity="one">%1$d script is also part of the runtime; the runtime’s version is used</item>
+        <item quantity="other">%1$d scripts are also part of the runtime; the runtime’s versions are used</item>
+    </plurals>
+</resources>

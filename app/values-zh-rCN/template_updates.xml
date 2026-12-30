@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="np_template_compose">Jetpack Compose 应用</string>
+    <string name="np_template_kotlin_console">Kotlin 控制台 · Gradle</string>
+    <string name="np_desc_kotlin_console">运行 Main.kt，在控制台输入文字并查看输出。</string>
 </resources>

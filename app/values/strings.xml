@@ -12,6 +12,7 @@
     <string name="command_files_goto_res">Goto Res Folder</string>
     <string name="command_files_goto_dir">Goto Dir</string>
     <string name="command_files_goto_java">Goto Java Folder</string>
+    <string name="command_files_goto_module">Goto Module Root Folder</string>
     <string name="command_files_icon_manager">Resource Manager</string>
     <string name="command_run_aapt">run aapt</string>
     <string name="create_project_loading">Creating Project ...</string>
@@ -30,7 +31,7 @@
     <string name="output_hint">Execution results will appear here</string>
     <string name="qqgroup" >QQ group %s</string>
     <string name="terminal_environment_title">Terminal environments</string>
-    <string name="terminal_environment_summary">Manage Termux packages, Linux distributions and system shells</string>
+    <string name="terminal_environment_summary">Manage Linux distributions and system shells</string>
     <string name="command_find_implementations">Find implementations</string>
     <string name="preference_title_cpp_language_server">C/C++ language server</string>
     <string name="preference_summary_cpp_language_server">Choose the language server for C/C++ code: clangd (default, uses the installed NDK) or clice (installed separately, background index and clang-tidy). clangd is used while clice is not installed.</string>

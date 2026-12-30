@@ -19,8 +19,8 @@
     <string name="settings_page_warnings_summary">编辑器与问题浏览器里显示哪些警告</string>
     <string name="settings_page_decompile">反编译</string>
     <string name="settings_page_decompile_summary">反编译引擎与 class 解析选项</string>
-    <string name="settings_page_format">格式化与缩进</string>
-    <string name="settings_page_format_summary">各语言缩进宽度、Java 导入与 Eclipse 格式化器</string>
+    <string name="settings_page_format">格式化与代码风格</string>
+    <string name="settings_page_format_summary">缩进宽度、格式化器，以及 Java、Kotlin、JavaScript 的代码风格</string>
     <string name="settings_page_style_java">Java 代码风格</string>
     <string name="settings_page_style_java_summary">内置格式化器的缩进、换行与空格选项</string>
     <string name="settings_page_style_kotlin">Kotlin 代码风格</string>
@@ -52,7 +52,7 @@
     </plurals>
     <string name="settings_about_legal">法律信息</string>
     <string name="settings_about_legal_summary">许可证与使用条款</string>
-    <string name="settings_configure_code_style_summary">Java、Kotlin 与 JavaScript 格式化器的详细选项</string>
+    <string name="settings_group_code_style">代码风格</string>
     <string name="settings_share_logs_summary">把崩溃与运行日志打包成 zip，通过其他应用发送</string>
     <string name="settings_project_license_summary">用 GitHub 的协议模板在当前项目中生成 LICENSE 文件</string>
     <string name="settings_section_ui">界面</string>

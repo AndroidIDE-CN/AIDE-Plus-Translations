@@ -124,4 +124,20 @@
     <plurals name="git_log_count">
         <item quantity="other">%1$d 个提交</item>
     </plurals>
+    <string name="git_clone_stage_preparing">正在等服务器准备数据</string>
+    <string name="git_clone_stage_downloading">正在下载</string>
+    <string name="git_clone_stage_unpacking">正在解压</string>
+    <string name="git_clone_stage_references">正在更新分支</string>
+    <string name="git_clone_stage_checkout">正在写入文件</string>
+    <string name="git_clone_stage_finishing">正在添加项目</string>
+    <string name="git_clone_step">%1$s（%2$d/%3$d）</string>
+    <string name="git_clone_speed">%1$s/秒</string>
+    <string name="git_clone_elapsed">已用 %1$s</string>
+    <string name="git_clone_stall_network">已经 %1$d 秒没有收到数据，可能是网络慢，或者你的网络连不上 %2$s。连续 %3$d 秒没有数据会自动停止。</string>
+    <string name="git_clone_stall_storage">已经 %1$d 秒没有新进展，文件较大时需要多等一会儿。</string>
+    <string name="git_clone_error_unreachable">连不上 %1$s。请检查网络；如果你的网络访问不了这个服务器，请先开启代理或 VPN 再重试。\n\n原因：%2$s</string>
+    <string name="git_clone_error_interrupted">与 %1$s 的连接断开，或太久没有收到数据。请检查网络后重试。\n\n原因：%2$s</string>
+    <string name="git_clone_error_not_found">找不到仓库，请检查地址。私有仓库还需要有权限的账号。</string>
+    <string name="git_clone_error_space">存储空间不足，请清理空间后重新克隆。</string>
+    <string name="git_clone_retry">重试</string>
 </resources>

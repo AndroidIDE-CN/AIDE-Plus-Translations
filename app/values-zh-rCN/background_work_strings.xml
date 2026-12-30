@@ -20,4 +20,10 @@
     <string name="background_agent_waiting_title">AI 助手需要你确认</string>
     <string name="background_agent_done_title">AI 助手已完成</string>
     <string name="background_agent_failed_title">AI 助手出错停下了</string>
+    <string name="background_install_title">安装和试用应用期间保持 AIDE+ 不被关闭</string>
+    <string name="background_stop_install">不再保持</string>
+    <string name="background_clone_title">正在克隆 %1$s</string>
+    <string name="background_clone_done">克隆完成：%1$s</string>
+    <string name="background_clone_failed">克隆失败：%1$s</string>
+    <string name="background_stop_clone">停止克隆</string>
 </resources>

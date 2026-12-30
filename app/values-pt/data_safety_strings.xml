@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clipboard_text_too_large">Este texto é grande demais para a área de transferência.</string>
+    <string name="share_text_too_large">Este texto é longo demais para compartilhar. Exporte-o para um arquivo.</string>
+    <string name="storage_settings_missing">Este aparelho não tem a página de permissão de acesso a arquivos. Permita o acesso nas configurações do sistema.</string>
+    <string name="drafts_restored">As alterações não salvas da última vez foram restauradas. Desfaça para voltar ao arquivo salvo.</string>
+    <string name="drafts_kept_in_history">%1$s foi alterado desde suas últimas edições não salvas. Elas foram guardadas no histórico local do arquivo.</string>
+    <string name="exit_save_failed">Alguns arquivos não puderam ser salvos. O AIDE+ continua aberto para você não perder as alterações.</string>
+</resources>

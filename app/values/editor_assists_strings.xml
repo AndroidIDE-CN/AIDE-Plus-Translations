@@ -57,4 +57,5 @@
     <string name="semantic_highlight_changed_rows_summary">When new semantic highlighting arrives, redraw only the lines whose colors changed, and nothing if they are unchanged. Turn off to redraw the whole file every time, as before.</string>
     <string name="textmate_js_html_title">Use TextMate for JavaScript and HTML</string>
     <string name="textmate_js_html_summary">Color .js and .html files of normal projects with TextMate: modern JavaScript, plus scripts and styles embedded in HTML. Script projects already use it for .js. When TextMate is off, fails or times out, the built-in highlighter colors the file as before. Reopen the file after changing this option.</string>
+    <string name="format_xml_invalid">XML error near line %1$d. The file was not changed.</string>
 </resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="code_actions_command">Quick fixes and refactorings…</string>
+    <string name="code_actions_title">Quick fixes and refactorings</string>
+    <string name="code_actions_none">Nothing to fix or refactor here</string>
+    <string name="code_actions_no_imports">No imports to organize, or this language server cannot do it</string>
+    <string name="code_actions_no_edit">The language server returned no changes</string>
+    <string name="code_actions_unsupported">This one creates, renames or deletes files, which is not supported here</string>
+    <string name="code_actions_show_fixes">Show fixes</string>
+    <string name="code_actions_no_fixes">No quick fix available for this problem</string>
+    <string name="surround_command">Surround with…</string>
+</resources>

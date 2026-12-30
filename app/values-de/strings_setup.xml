@@ -46,9 +46,6 @@
     <string name="setup_manage">Verwalten</string>
     <string name="setup_preferences_intro">Änderungen verwenden die bestehenden App-Einstellungen. Sprache und Design werden sofort übernommen; dieser Schritt bleibt erhalten.</string>
     <string name="setup_language">Oberflächensprache</string>
-    <string name="setup_light_theme">Helles Design</string>
-    <string name="setup_light_theme_summary">Helles oder dunkles Erscheinungsbild wählen</string>
-    <string name="setup_theme_manual">Die manuelle Designauswahl deaktiviert „Systemdesign folgen“. Fortfahren?</string>
     <string name="setup_skip_home">Direkt im Editor starten</string>
     <string name="setup_skip_home_summary">Beim App-Start die Startseite überspringen</string>
     <string name="setup_auto_updates">Automatisch nach Updates suchen</string>
@@ -64,5 +61,5 @@
     <string name="setup_linux_installed">Linux-Umgebung installiert · Umgebungen verwalten</string>
     <string name="setup_linux_missing">Keine Linux-Umgebung installiert · optional</string>
     <string name="usage_stats_title">Nutzungsstatistik</string>
-    <string name="usage_stats_summary">Standardmäßig aus. Sendet nur eine zufällige ID, App-Version und Gerätemodell</string>
+    <string name="usage_stats_summary">Standardmäßig an. Sendet nur eine zufällige ID, App-Version und Gerätemodell</string>
 </resources>

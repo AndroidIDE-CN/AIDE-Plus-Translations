@@ -112,7 +112,6 @@
     <string name="action_bar_default_mode">Predefinido (%1$s)</string>
     <string name="crash_restart">Reiniciar</string>
     <string name="crash_share">Partilhar</string>
-    <string name="crash_share_image">Partilhar imagem</string>
     <string name="crash_logs_saved">Registos de falhas guardados em %1$s</string>
     <string name="errors_filter_errors">Erros</string>
     <string name="errors_filter_warnings">Avisos</string>
@@ -194,7 +193,7 @@
         <item quantity="other">%1$d erros de compilação</item>
     </plurals>
     <string name="build_errors_listed">%1$s (primeiros %2$d apresentados)</string>
-    <string name="build_aapt1_removal_notice">Esta compilação usa o aapt1, que será removido na próxima versão. Ligue “Ativar aapt2” nas definições de compilação.</string>
+    <string name="build_aapt1_removal_notice">Esta compilação usa o aapt1, que está obsoleto e será removido mais tarde. Ligue “Ativar aapt2” nas definições de compilação.</string>
     <string name="build_aapt2_phase">AAPT2: compilar e ligar recursos</string>
     <string name="project_library_added">Biblioteca adicionada</string>
     <string-array name="maven_query_modes">
@@ -216,7 +215,7 @@
     <string name="app_downgrade_failed">Falha na instalação: não é permitido instalar uma versão anterior. Desinstale a versão atual antes de instalar.</string>
     <string name="app_not_installed">A aplicação não foi instalada.</string>
     <string name="app_launch_intent_missing">A aplicação foi instalada, mas não foi encontrado um intent de lançamento no manifesto.</string>
-    <string name="native_toolchain_install_hint">%1$s\n\nInstale as ferramentas em Definições → Compilar e executar → Gestor de NDK / CMake e volte a compilar.</string>
+    <string name="native_toolchain_install_hint">%1$s\n\nInstale as ferramentas em Definições › Terminal e código nativo › Ferramentas de compilação e volte a compilar.</string>
     <string name="signing_build_error">Erro de compilação</string>
     <string name="signing_invalid_credentials">Credenciais do keystore inválidas!</string>
     <string name="signing_select_alias">Selecionar alias do keystore</string>

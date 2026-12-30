@@ -53,4 +53,5 @@
     <string name="vc_file_hint">Lista arquivos TOML locais da pasta gradle e importações literais from(files(...)) em settings. Catálogos dinâmicos ou publicados não são avaliados. Editar um arquivo não registra um catálogo nem adiciona acessores personalizados ao inspetor de dependências. Mantenha o arquivo pressionado para ver o caminho completo.</string>
     <plurals name="vc_entry_count"><item quantity="one">%1$d entrada</item><item quantity="other">%1$d entradas</item></plurals>
     <plurals name="vc_members"><item quantity="one">%1$d biblioteca</item><item quantity="other">%1$d bibliotecas</item></plurals>
+    <string name="vc_edit_note">O valor TOML original preserva as restrições de versão avançadas. Uma versão direta vazia permite usar a versão de uma BOM. As alterações ficam em um rascunho até salvar o arquivo. Renomear um nome alternativo também atualiza version.ref e bundles; os scripts Gradle que o usam são listados para confirmação ao salvar.</string>
 </resources>

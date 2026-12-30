@@ -105,16 +105,16 @@
     <string name="course_javascript_l05_e04_code1_fail">Use the !_!=_! operator.</string>
     <string name="course_javascript_l05_e04_output_fail">Well, that\'s wrong.</string>
     <string name="course_javascript_l05_e04_run_success">Correct!</string>
-    <string name="course_javascript_l05_e05_task">Compare whether !_10_! is less than or equal to !_20_!. Use the !_&lt; =_! operator.</string>
-    <string name="course_javascript_l05_e05_code1_fail">Use the !_&lt; =_! operator.</string>
+    <string name="course_javascript_l05_e05_task">Compare whether !_10_! is less than or equal to !_20_!. Use the !_&lt;=_! operator.</string>
+    <string name="course_javascript_l05_e05_code1_fail">Use the !_&lt;=_! operator.</string>
     <string name="course_javascript_l05_e05_output_fail">Well, that\'s wrong.</string>
     <string name="course_javascript_l05_e05_run_success">Correct!</string>
-    <string name="course_javascript_l05_e06_task">Compare whether !_10_! is greater than or equal to !_20_!. Use the !_&gt; =_! operator.</string>
-    <string name="course_javascript_l05_e06_code1_fail">Use the !_&gt; =_! operator.</string>
+    <string name="course_javascript_l05_e06_task">Compare whether !_10_! is greater than or equal to !_20_!. Use the !_&gt;=_! operator.</string>
+    <string name="course_javascript_l05_e06_code1_fail">Use the !_&gt;=_! operator.</string>
     <string name="course_javascript_l05_e06_output_fail">Well, that\'s wrong.</string>
     <string name="course_javascript_l05_e06_run_success">Correct! You know the equality and relational operators now. Let\'s mix it up.</string>
     <string name="course_javascript_l05_e07_task">Compare whether !_123_! plus !_456_! is less than !_987_! minus !_654_!.</string>
-    <string name="course_javascript_l05_e07_code1_fail">Use a combination of !_+_!, !_-_! and !_&lt; _! operators.</string>
+    <string name="course_javascript_l05_e07_code1_fail">Use a combination of !_+_!, !_-_! and !_&lt;_! operators.</string>
     <string name="course_javascript_l05_e07_output_fail">No, that\'s wrong.</string>
     <string name="course_javascript_l05_e07_run_success">Awesome! You\'ve learned how to combine numeric and relational operators in JavaScript.</string>
     <string name="course_javascript_l05_e08_task">Congratulations! You\'ve finished the relational operators lesson. Now try some more comparisons on your own. Then continue.</string>
@@ -126,7 +126,7 @@
     <string name="course_javascript_l06_e01_run_success">As you can see variables can hold values which can be accessed later.</string>
     <string name="course_javascript_l06_e02_task">Change the initial value of the variable !_i_! so that the program prints !_20_!.</string>
     <string name="course_javascript_l06_e02_output_fail">No, that\'s not !_20_!.</string>
-    <string name="course_javascript_l06_e02_output_hint">Hint: Change the variable declaration to !_int i = 20_!.</string>
+    <string name="course_javascript_l06_e02_output_hint">Hint: Change the variable declaration to !_var i = 20_!.</string>
     <string name="course_javascript_l06_e02_code1_fail">Print variable !_i_! with a !_log_! statement.</string>
     <string name="course_javascript_l06_e02_run_success">Perfect!</string>
     <string name="course_javascript_l06_e03_task">Check out this program. We\'ve added variables !_j_! and !_k_!. The value of !_k_! is computed from the sum of !_i_! and !_j_!.</string>

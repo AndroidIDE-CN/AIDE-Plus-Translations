@@ -57,4 +57,5 @@
     <string name="semantic_highlight_changed_rows_summary">收到新的语义高亮时，只重画颜色变了的行，没有变化就不重画。关闭后与以前相同，每次整篇重画。</string>
     <string name="textmate_js_html_title">用 TextMate 高亮 JavaScript 与 HTML</string>
     <string name="textmate_js_html_summary">普通工程的 .js 与 .html 也按 TextMate 语法着色：现代 JavaScript，以及 HTML 里嵌入的脚本与样式。脚本工程照旧。TextMate 关闭、分词失败或超时时，仍由原高亮着色。更改后重新打开文件生效。</string>
+    <string name="format_xml_invalid">第 %1$d 行附近的 XML 有错误，没有改动文件。</string>
 </resources>

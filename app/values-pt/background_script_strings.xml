@@ -23,4 +23,19 @@
     <string name="bg_script_ran">%1$s concluído</string>
     <string name="bg_script_run_failed">%1$s falhou</string>
     <string name="bg_script_started_hidden">%1$s em segundo plano. Será avisado quando terminar.</string>
+    <string name="bg_script_reason_space">O dispositivo ou o ambiente de terminal está sem espaço. Libere espaço e tente novamente.</string>
+    <string name="bg_script_reason_network">O download falhou na fonte original e também em um espelho. O problema está na sua conexão de rede: verifique o Wi-Fi, os dados móveis, a VPN ou o proxy e tente novamente.</string>
+    <string name="bg_script_reason_busy">Outra instalação está usando o gerenciador de pacotes. Espere ela terminar ou encerre-a e tente novamente.</string>
+    <string name="bg_script_reason_broken">Uma instalação anterior deixou pacotes configurados pela metade, e o reparo automático não funcionou. Veja a saída abaixo ou execute no terminal.</string>
+    <string name="bg_script_reason_stale">Um pacote não foi encontrado, mesmo após atualizar a lista de pacotes. Esta versão do sistema talvez não o tenha. Veja a saída abaixo.</string>
+    <string name="bg_script_reason_source">Não foi possível verificar a assinatura de uma fonte de pacotes. Verifique as fontes deste ambiente e tente novamente.</string>
+    <string name="bg_script_reason_path">Os comandos terminaram, mas o programa não foi encontrado depois. Veja a saída abaixo e o README do plugin.</string>
+    <string name="bg_script_show_output">Mostrar saída</string>
+    <string name="bg_script_hide_output">Ocultar saída</string>
+    <string name="bg_script_checking">Verificando %1$s</string>
+    <string name="bg_script_step_running">Em execução</string>
+    <string name="bg_script_step_done">Concluído</string>
+    <string name="bg_script_step_failed">Falhou</string>
+    <string name="bg_script_step_mirror">O download falhou. Tentando de novo por um espelho</string>
+    <string name="bg_script_step_repair">A instalação falhou. Reparando e tentando de novo</string>
 </resources>

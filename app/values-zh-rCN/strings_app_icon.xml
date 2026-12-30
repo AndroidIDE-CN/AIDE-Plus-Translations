@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_icon_title">应用图标</string>
+    <string name="app_icon_old">旧版</string>
+    <string name="app_icon_new">新版</string>
+    <string name="app_icon_summary">当前：%1$s</string>
+    <string name="app_icon_hint">有的桌面可能需要几秒才更新图标，图标在桌面上的位置也可能变化。</string>
+    <string name="app_icon_switch_failed">无法切换应用图标，已保持原样。</string>
+    <string name="app_icon_reopen_title">重新打开 AIDE+ 来更换图标？</string>
+    <string name="app_icon_reopen_message">更换图标时，系统会关闭应用已打开的页面。请先保存文件；也可以等下次启动 AIDE+ 时再更换。</string>
+    <string name="app_icon_reopen">重新打开</string>
+    <string name="app_icon_later">下次启动时</string>
+</resources>

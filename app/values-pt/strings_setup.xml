@@ -46,9 +46,6 @@
     <string name="setup_manage">Gerir</string>
     <string name="setup_preferences_intro">As alterações usam as mesmas definições da aplicação. O idioma e o tema são aplicados de imediato, mantendo este passo.</string>
     <string name="setup_language">Idioma da interface</string>
-    <string name="setup_light_theme">Tema claro</string>
-    <string name="setup_light_theme_summary">Escolher o aspeto claro ou escuro</string>
-    <string name="setup_theme_manual">A escolha manual do tema desativa «Seguir o tema do sistema». Continuar?</string>
     <string name="setup_skip_home">Iniciar diretamente no editor</string>
     <string name="setup_skip_home_summary">Ignorar a página inicial ao abrir a aplicação</string>
     <string name="setup_auto_updates">Procurar atualizações automaticamente</string>
@@ -64,5 +61,5 @@
     <string name="setup_linux_installed">Ambiente Linux instalado · gerir ambientes</string>
     <string name="setup_linux_missing">Sem ambiente Linux instalado · opcional</string>
     <string name="usage_stats_title">Estatísticas de utilização</string>
-    <string name="usage_stats_summary">Desativadas por predefinição. Só enviam um ID aleatório, a versão e o modelo do dispositivo</string>
+    <string name="usage_stats_summary">Ativadas por predefinição. Só enviam um ID aleatório, a versão e o modelo do dispositivo</string>
 </resources>

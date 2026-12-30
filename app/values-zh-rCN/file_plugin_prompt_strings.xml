@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="fpp_title">安装 %1$s 插件？</string>
+    <string name="fpp_title_enable">启用 %1$s 插件？</string>
+    <string name="fpp_message">%1$s 插件为这类文件提供代码补全、诊断等支持。不想看到这类询问，可以在设置里关闭“提示安装插件”。</string>
+    <string name="fpp_never">不再询问这个插件</string>
+    <string name="fpp_banner">安装 %1$s 插件后，这个文件有代码补全与诊断</string>
+    <string name="fpp_banner_disabled">%1$s 插件已停用，这个文件没有语言支持</string>
+</resources>

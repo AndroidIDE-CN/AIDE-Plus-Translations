@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="dialog_learn_code_style_message">O AIDE vai aprender o estilo de código deste arquivo e atualizar as configurações para corresponderem à formatação do código deste arquivo. Continuar?</string>
+    <string name="dialog_create_file_error_title">Criar arquivo</string>
+</resources>

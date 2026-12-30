@@ -19,8 +19,8 @@
     <string name="settings_page_warnings_summary">Quais avisos aparecem no editor e no navegador de problemas</string>
     <string name="settings_page_decompile">Descompilação</string>
     <string name="settings_page_decompile_summary">Motor de descompilação e opções de leitura de classes</string>
-    <string name="settings_page_format">Formatação e recuo</string>
-    <string name="settings_page_format_summary">Largura do recuo por linguagem, importações Java e formatador Eclipse</string>
+    <string name="settings_page_format">Formatação e estilo de código</string>
+    <string name="settings_page_format_summary">Largura do recuo, formatadores e estilo de código de Java, Kotlin e JavaScript</string>
     <string name="settings_page_style_java">Estilo de código Java</string>
     <string name="settings_page_style_java_summary">Opções de recuo, quebra de linha e espaçamento do formatador interno</string>
     <string name="settings_page_style_kotlin">Estilo de código Kotlin</string>
@@ -52,7 +52,7 @@
     </plurals>
     <string name="settings_about_legal">Informações legais</string>
     <string name="settings_about_legal_summary">Licenças e termos de uso</string>
-    <string name="settings_configure_code_style_summary">Opções detalhadas do formatador para Java, Kotlin e JavaScript</string>
+    <string name="settings_group_code_style">Estilo de código</string>
     <string name="settings_share_logs_summary">Compactar os registros de falhas e de execução num arquivo zip e enviá-lo com outro app</string>
     <string name="settings_project_license_summary">Criar um arquivo LICENSE no projeto atual a partir dos modelos de licença do GitHub</string>
     <string name="settings_section_ui">Interface</string>

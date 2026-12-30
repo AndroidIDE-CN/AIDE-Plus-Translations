@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="toolchain_plugin_details">Requer LLVM %1$s. Download do plugin: %2$s. Instalado: %3$s.</string>
+    <string name="toolchain_plugin_confirm">Instalar primeiro o LLVM %1$s (%2$s) e depois o plugin OLLVM (%3$s)? Os downloads na fila não serão repetidos.\n\nTotal a baixar: %4$s. Após a instalação: %5$s.</string>
+    <string name="toolchain_plugin_ready">O LLVM %1$s já está instalado. Só será baixado o plugin.</string>
+</resources>

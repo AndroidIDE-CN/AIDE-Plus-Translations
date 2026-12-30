@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="build_steps_busy">Another build is still running. Wait for it to finish or stop it first.</string>
+    <string name="build_steps_exit">Ended with exit code %1$d</string>
+    <string name="build_steps_done">%1$s finished</string>
+    <string name="build_steps_failed">%1$s failed</string>
+    <string name="build_steps_setting_title">Show builds step by step</string>
+    <string name="build_steps_setting_summary">Run Gradle, make, cargo test, Flutter and plugin builds in the Build panel, one row per step. Off: run them in the terminal.</string>
+</resources>

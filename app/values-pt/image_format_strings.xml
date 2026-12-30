@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="image_format_title">A extensão não corresponde à imagem</string>
+    <string name="image_format_mismatch">Contém dados %1$s, mas a extensão é .%2$s</string>
+    <string name="image_format_message">%1$s contém, na verdade, uma imagem %2$s, mas a extensão é .%3$s.</string>
+    <string name="image_format_rename">Usar .%1$s</string>
+    <string name="image_format_rename_note">Alterar extensão: mudar o nome para %1$s sem alterar a imagem. O código ou as páginas web que usam o nome completo do ficheiro têm de ser atualizados.</string>
+    <string name="image_format_convert">Converter para %1$s</string>
+    <string name="image_format_convert_note">Converter: manter o nome do ficheiro e recodificar a imagem como %1$s, substituindo o ficheiro original.</string>
+    <string name="image_format_first_frame">Só é mantido o primeiro fotograma das animações.</string>
+    <string name="image_format_no_alpha">As áreas transparentes ficam brancas.</string>
+    <string name="image_format_fix">Corrigir</string>
+    <string name="image_format_exists">%1$s já existe. Nada foi alterado.</string>
+    <string name="image_format_failed">Não foi possível corrigir %1$s. O ficheiro original não foi alterado.</string>
+    <string name="image_format_renamed">Nome alterado para %1$s</string>
+    <string name="image_format_converted">%1$s convertido para %2$s</string>
+</resources>

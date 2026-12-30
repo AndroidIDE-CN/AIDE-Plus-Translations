@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pi_permission">KI-Zugriff für Plugins</string>
+    <string name="pi_send">%1$s möchte Inhalte an %2$s senden. Das verbraucht Modellkontingent und kann Kosten verursachen. „Nur diesmal“ gilt für diesen Durchlauf; nach einer Minute ohne Anfrage wird erneut gefragt.</string>
+    <string name="pi_once">Nur diesmal</string>
+    <string name="pi_always">Immer erlauben</string>
+    <string name="pi_deny">Nicht erlauben</string>
+    <string name="pi_revoke">KI-Zugriff entziehen</string>
+    <string name="pi_review">Änderungen prüfen</string>
+    <string name="pi_apply">Anwenden</string>
+    <string name="pi_move">Umbenennen</string>
+    <string name="pi_create">Erstellen</string>
+    <string name="pi_edit">Ändern</string>
+    <string name="pi_delete">Löschen</string>
+    <string name="pi_line">Zeile %1$d: %2$s</string>
+    <string name="pi_notes">Hinweise: %1$d</string>
+    <string name="pi_git">Umbenennungen separat in Git committen</string>
+    <string name="pi_git_details">Der lokale Commit umfasst nur folgende Umbenennungen mit ursprünglichem Inhalt. Änderungen bleiben uncommittet. Kein Push.</string>
+    <string name="pi_failed">Änderungen nicht übernommen. Ungespeicherte Dateien und Git-Status prüfen.</string>
+    <string name="pi_restore">Einige Dateien konnten nicht wiederhergestellt werden. Lokalen Verlauf prüfen.</string>
+    <string name="pi_skipped">Seit der Vorschau geändert: %1$d übersprungen. Erste Datei: %2$s</string>
+    <string name="pi_diff_error">Unterschiede nicht darstellbar.</string>
+</resources>

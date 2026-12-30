@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="run_target_not_in_project">这个文件不在当前项目参与编译的源码里，不能运行</string>
+    <string name="run_target_waiting">项目正在载入，完成后自动开始构建</string>
     <string name="run_target_not_ready">项目还在载入，请稍后再运行</string>
     <string name="run_target_downloading">正在下载依赖，下载完成后再运行一次</string>
     <string name="run_target_switch_title">切换模块？</string>

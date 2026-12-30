@@ -119,6 +119,7 @@
     <string name="command_files_goto_res">Ir para a pasta res</string>
     <string name="command_files_goto_dir">Ir para a pasta</string>
     <string name="command_files_goto_java">Ir para a pasta Java</string>
+    <string name="command_files_goto_module">Ir para a pasta raiz do módulo</string>
     <string name="command_files_icon_manager">Gestor de recursos</string>
     <string name="command_run_aapt">Executar aapt</string>
     <string name="create_project_loading">A criar projeto...</string>
@@ -159,11 +160,11 @@
     <string name="module_properties_java_packaging">Java e empacotamento</string>
     <string name="module_properties_resource_excludes">Exclusões de recursos (uma por linha)</string>
     <string name="module_properties_signing">Assinatura</string>
-    <string name="module_properties_add_signing">+ Adicionar configuração de assinatura</string>
+    <string name="module_properties_add_signing">Adicionar configuração de assinatura</string>
     <string name="module_properties_library_signing_note">Os módulos de biblioteca são assinados pela aplicação que os utiliza.</string>
     <string name="module_properties_build_types">Tipos de compilação</string>
     <string name="module_properties_build_types_note">São apresentadas apenas as opções declaradas. Adicione ou remova entradas para substituir ou herdar os valores predefinidos.</string>
-    <string name="module_properties_add_build_type">+ Adicionar tipo de compilação</string>
+    <string name="module_properties_add_build_type">Adicionar tipo de compilação</string>
     <string name="module_properties_android_plugin">Plugin Android</string>
     <string name="module_properties_android_plugin_note">Só é alterada a declaração do plugin Android; a assinatura, os tipos de compilação e os restantes plugins são preservados.</string>
     <string name="module_properties_code_generation">Geração de código</string>
@@ -227,7 +228,7 @@
     <string name="module_properties_dpt_crc">Desativar verificação de integridade da libc</string>
     <string name="module_properties_dpt_antidebug">Desativar proteção antidepuração</string>
     <string name="module_properties_dpt_footer">Os recursos são versionados pelo AIDE. A assinatura, o zipalign e os caminhos de saída utilizam a cadeia de compilação existente. As regras devem permanecer dentro do módulo.</string>
-    <string name="module_properties_add_option">+ Adicionar opção</string>
+    <string name="module_properties_add_option">Adicionar opção</string>
     <string name="module_properties_no_explicit_options">Sem opções explícitas; são utilizados os valores herdados/predefinidos.</string>
     <string name="module_properties_choose_build_option">Escolher opção de compilação</string>
     <string name="module_properties_remove_option">Remover opção</string>
@@ -482,8 +483,6 @@
     <string name="l10n_main_options_menu_title_b923b26d">Ver logs</string>
     <string name="l10n_main_options_menu_title_4d4c692b">Injetar logs</string>
     <string name="l10n_main_options_menu_title_0247fc6b">Logcat flutuante</string>
-    <string name="l10n_preferences_application_summary_00d4e82f">Seguir o sistema quando está no modo noturno</string>
-    <string name="l10n_preferences_application_title_92bb67da">Tema conforme o sistema</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_1186e381">Página de definições</string>
     <string name="l10n_preferences_setting_zeroaicy_title_a70a1513">Janela</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_459ad96a">Reinicie MainActivity para aplicar</string>
@@ -596,7 +595,7 @@
     <string name="l10n_preferences_setting_zeroaicy_title_122b2e7a">Configurar formato de data e hora</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_a952a176">Funcionalidades instáveis</string>
     <string name="l10n_preferences_setting_zeroaicy_title_4ae2c4c7">Laboratório</string>
-    <string name="l10n_preferences_setting_zeroaicy_summary_5a133019">Desativado, usa o aapt1. O aapt1 será removido na próxima versão; use o aapt2. O aapt2 não suporta projetos descompilados com apktool e necessita de um aapt2 específico</string>
+    <string name="l10n_preferences_setting_zeroaicy_summary_5a133019">Desativado, usa o aapt1. O aapt1 está obsoleto e será removido mais tarde; use o aapt2. O aapt2 não suporta projetos descompilados com apktool e necessita de um aapt2 específico</string>
     <string name="l10n_preferences_setting_zeroaicy_title_547903aa">Ativar aapt2</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_627e2516">Obsoleto. Configure build.gradle adicionando em android{}: buildFeatures{\n\tviewBinding true\n}</string>
     <string name="l10n_preferences_setting_zeroaicy_title_4f3b33e4">Ativar ViewBinding</string>
@@ -610,7 +609,7 @@
     <string name="l10n_preferences_setting_zeroaicy_summary_87335dd4">Aumentar a memória disponível para o AIDE+ (Android 11 ou superior); desative se houver problemas</string>
     <string name="l10n_preferences_setting_zeroaicy_title_0c658967">Aumentar memória do AIDE+</string>
     <string name="l10n_preferences_setting_zeroaicy_title_d8d6c0a5">Implementação do compilador</string>
-    <string name="l10n_preferences_setting_zeroaicy_summary_c1e601c5">Analisa e compila Java com o compilador Eclipse. Se desativado, são usados o analisador e o compilador integrados (sintaxe do Java 8 ao 22). Reinicie para aplicar.</string>
+    <string name="l10n_preferences_setting_zeroaicy_summary_c1e601c5">Analisa e compila Java com o compilador Eclipse. Se desativado, são usados o analisador e o compilador integrados (sintaxe do Java 8 ao 22); sintaxe mais recente, como as importações de módulos do Java 25, exige esta opção. Reinicie para aplicar.</string>
     <string name="l10n_preferences_setting_zeroaicy_title_309d0486">Ativar Eclipse Compiler for Java [ECJ]</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_f86caac7">[Reinicie para aplicar] Conclusão de membros (após .) com inferência de tipos pelo ECJ; suporta parâmetros lambda, var e chamadas encadeadas genéricas. Quando o ECJ não consegue analisar o código, usa a conclusão integrada; as restantes conclusões não mudam. Requer o ECJ.</string>
     <string name="l10n_preferences_setting_zeroaicy_title_5239028d">Ativar conclusão de membros JDT</string>
@@ -1670,7 +1669,6 @@
     <string name="l10n_errorbrowser_f0942f5a">Copiar problemas ou ver compilação atual</string>
     <string name="l10n_errorbrowser_fac5d860">Problemas e compilação atual</string>
     <string name="l10n_errorbrowser_0be64f75">A categoria atual não tem conteúdo para copiar</string>
-    <string name="l10n_errorbrowser_d7a0f584">Copiado\u0020</string>
     <string name="l10n_errorbrowser_038075f9">Informações copiadas para a área de transferência</string>
     <string name="l10n_buildservice_5b0cdac1">Compilação interrompida</string>
     <string name="l10n_buildservice_5a499533">Erro de compilação</string>
@@ -1707,7 +1705,7 @@
     <string name="designer_preview_theme_needs_build">Este tema ainda não está no último APK compilado. Até compilar o projeto, a pré-visualização usa o tema base.</string>
     <string name="designer_preview_theme_system_material">Material do sistema (android:Theme.Material)</string>
     <string name="terminal_environment_title">Ambientes de terminal</string>
-    <string name="terminal_environment_summary">Gerir pacotes Termux, distribuições Linux e shells do sistema</string>
+    <string name="terminal_environment_summary">Gerir distribuições Linux e shells do sistema</string>
     <string name="toolchain_status_heading">Estado</string>
     <string name="toolchain_search_versions">Pesquisar versões</string>
     <string name="toolchain_active_overview">NDK (ndk-build): %1$s\nCMake: selecionado por cada projeto</string>

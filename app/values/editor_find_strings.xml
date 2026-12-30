@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="find_next">Next match</string>
+    <string name="find_previous">Previous match</string>
+    <string name="find_close">Close find</string>
+    <string name="find_in_lines">Selected lines</string>
+    <string name="find_show_replace">Show replace</string>
+    <string name="find_hide_replace">Hide replace</string>
+    <string name="find_replace_all">Replace all</string>
+    <string name="find_none">No matches</string>
+    <string name="find_bad_regex">Bad regex</string>
+    <string name="find_passed_start">Reached the start, continuing from the end</string>
+    <string name="find_read_only">This file cannot be edited right now</string>
+    <string name="find_next_result">Next search result</string>
+    <string name="find_previous_result">Previous search result</string>
+    <string name="find_close_results">Close search results</string>
+    <string name="find_result_list">Show all results</string>
+    <string name="find_result_position">%1$d of %2$d · %3$s</string>
+    <string name="find_recent">Recent searches</string>
+    <plurals name="find_count">
+        <item quantity="one">%1$s match</item>
+        <item quantity="other">%1$s matches</item>
+    </plurals>
+    <plurals name="find_replaced">
+        <item quantity="one">Replaced %1$d match</item>
+        <item quantity="other">Replaced %1$d matches</item>
+    </plurals>
+    <string name="error_bar_list">Show all errors</string>
+    <string name="error_bar_close">Close error bar</string>
+    <string name="error_bar_fixed">This one is fixed</string>
+    <string name="error_bar_none">No errors left</string>
+    <string name="error_bar_no_fix">No fix for this error</string>
+    <plurals name="error_bar_left">
+        <item quantity="one">%1$d error left</item>
+        <item quantity="other">%1$d errors left</item>
+    </plurals>
+</resources>

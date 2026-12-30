@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="run_target_not_in_project">Diese Datei gehört nicht zu den Quellen des geöffneten Projekts und kann nicht ausgeführt werden</string>
+    <string name="run_target_waiting">Das Projekt wird fertig geladen. Danach startet der Build</string>
     <string name="run_target_not_ready">Das Projekt wird noch geladen. Versuche es gleich noch einmal</string>
     <string name="run_target_downloading">Abhängigkeiten werden heruntergeladen. Führe das Programm nach dem Download erneut aus</string>
     <string name="run_target_switch_title">Modul wechseln?</string>

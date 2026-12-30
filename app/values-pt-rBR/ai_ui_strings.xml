@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ai_ui_context_fixed">Instruções e configurações de ferramentas</string>
+    <string name="ai_ui_session_gone">Esta conversa foi excluída</string>
+    <string name="ai_ui_rules_files">Arquivos de regras deste projeto</string>
+    <string name="ai_ui_rules_no_project">Abra um projeto para ver os arquivos de regras.</string>
+    <string name="ai_ui_rules_note">Todos os arquivos de regras existentes são lidos no início da conversa, até %1$d caracteres no total.</string>
+    <string name="ai_ui_rules_create">Criar arquivo de regras</string>
+</resources>

@@ -9,4 +9,11 @@
     <string name="signing_settings_failed">Não foi possível criar ou selecionar o repositório de chaves. Verifique o caminho, o acesso ao armazenamento e os dados do certificado.</string>
     <string name="signing_settings_backup">Salve uma cópia segura deste repositório de chaves e da respectiva senha. Sua perda pode impedir futuras atualizações do aplicativo.</string>
     <string name="signing_settings_saved">Repositório de chaves criado. O arquivo e a senha estão selecionados para a assinatura personalizada.</string>
+    <string name="signing_settings_suffix">Os novos repositórios de chaves são salvos no formato JKS. Utilize a extensão .jks ou .keystore; extensões como .bks, .p12 ou .pk8 fazem com que o Gradle e outras ferramentas leiam o arquivo no formato errado.</string>
+    <string name="signing_check_missing">Defina primeiro acima o arquivo do repositório de chaves e a respectiva senha.</string>
+    <string name="signing_check_ok_bks">O arquivo termina em .bks mas contém JKS: não defina storeType \"BKS\" em signingConfigs.</string>
+    <string name="signing_check_alias">O alias %1$s contém letras maiúsculas (criado por uma versão antiga do AIDE). O Gradle e o keytool em um computador não encontram a respectiva chave (\"No key with alias\"). Pode guardá-lo como um novo arquivo no formato padrão; o arquivo original e o certificado de assinatura não são alterados.</string>
+    <string name="signing_check_password">A senha não corresponde ao repositório de chaves. O Gradle indica \"Keystore was tampered with, or password was incorrect\". Ao assinar, o AIDE+ só verifica a senha do alias, por isso a assinatura aqui ainda pode funcionar. Insira a senha utilizada na criação e verifique novamente.</string>
+    <string name="signing_check_key_file">Este é um arquivo de assinatura .pk8 / .x509.pem, não um repositório de chaves. O signingConfigs do Gradle precisa de um repositório de chaves JKS ou PKCS12.</string>
+    <string name="signing_check_converted">Salvo como %1$s com o mesmo certificado de assinatura. Utilize este arquivo como storeFile em signingConfigs.</string>
 </resources>

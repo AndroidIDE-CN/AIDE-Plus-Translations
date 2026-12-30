@@ -54,4 +54,16 @@
     <plurals name="mp_kotlin_plugin_count">
         <item quantity="other">%1$d 个 Kotlin 插件</item>
     </plurals>
+    <string name="mp_section_build_plugins">构建插件</string>
+    <string name="mp_protection_app_only">仅 Android 应用模块可在此编辑保护配置，其他模块可查看原文件。</string>
+    <string name="mp_build_plugin_owner">由 %1$s 提供</string>
+    <string name="mp_build_plugin_from">来自 %1$s</string>
+    <string name="mp_build_plugin_missing">该构建插件页面已不可用</string>
+    <string name="mp_build_plugin_load_failed">无法读取这些设置：%1$s</string>
+    <string name="mp_build_plugin_no_fields">此插件没有快速配置项</string>
+    <string name="mp_build_plugin_required">不能为空</string>
+    <string name="mp_build_plugin_integer">请输入整数</string>
+    <string name="mp_build_plugin_choice">请选择列表中的值</string>
+    <string name="mp_build_plugin_boolean">请选择开启或关闭</string>
+    <string name="mp_build_plugin_changes_failed">无法准备文件改动：%1$s</string>
 </resources>

@@ -38,7 +38,7 @@
     <string name="sn_discarded">未填写完整的片段已丢弃</string>
     <string name="sn_kept_last_valid">无效的改动没有保存</string>
     <string name="sn_help">片段写法</string>
-    <string name="sn_help_message">在编辑器里输入片段的触发词，然后在补全列表中选择它。\n\n代码中可以使用：\n$0 —— 插入后光标所在的位置\n${1:名称} —— 插入“名称”并选中，可以直接改写\n$1 —— 空占位符；编号相同的位置插入相同的文字\n\\$ —— 字面的美元符号\n\n行首的制表符表示一级缩进（编辑器用空格缩进时换成空格）。第一行之后的各行沿用输入触发词那一行的缩进。</string>
+    <string name="sn_help_message">在编辑器里输入片段的触发词，然后在补全列表中选择它。\n\n代码中可以使用：\n$0 —— 插入后光标所在的位置\n${1:名称} —— 插入“名称”并选中，可以直接改写\n$1 —— 空占位符；编号相同的位置插入相同的文字\n\\$ —— 字面的美元符号\n\n行首的制表符表示一级缩进（编辑器用空格缩进时换成空格）。第一行之后的各行沿用输入触发词那一行的缩进。\n\n写完再改写（后缀）：在一段代码后面打点号和后缀，再从补全列表里选中。user.isActive().if 会变成 if (user.isActive()) { … }。常用的有 if、else、for、fori、null、nn（不为空）、var、return、not、par。可用于 Java、Kotlin、JavaScript、TypeScript、Python、C/C++、Go、Rust、Lua、Dart。</string>
     <string name="sn_import">导入 JSON</string>
     <string name="sn_export">导出 JSON</string>
     <string name="sn_reset">恢复默认</string>

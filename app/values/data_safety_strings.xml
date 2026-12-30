@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clipboard_text_too_large">This text is too large to copy to the clipboard.</string>
+    <string name="share_text_too_large">This text is too long to share. Export it to a file instead.</string>
+    <string name="storage_settings_missing">This device has no settings page for file access. Allow it in the system settings.</string>
+    <string name="drafts_restored">Restored the unsaved changes from last time. Undo to go back to the saved file.</string>
+    <string name="drafts_kept_in_history">%1$s has changed since your last unsaved edits. They were kept in its local history.</string>
+    <string name="exit_save_failed">Some files could not be saved. AIDE+ stays open so you don\'t lose your changes.</string>
+</resources>

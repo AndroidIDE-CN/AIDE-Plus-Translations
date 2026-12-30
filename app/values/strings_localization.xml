@@ -61,8 +61,6 @@
     <string name="l10n_main_options_menu_title_b923b26d">View logs</string>
     <string name="l10n_main_options_menu_title_4d4c692b">Inject logging</string>
     <string name="l10n_main_options_menu_title_0247fc6b">Floating Logcat</string>
-    <string name="l10n_preferences_application_summary_00d4e82f">Follow the system when it switches to night mode</string>
-    <string name="l10n_preferences_application_title_92bb67da">Follow system theme</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_1186e381">Settings</string>
     <string name="l10n_preferences_setting_zeroaicy_title_a70a1513">Window</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_459ad96a">Takes effect after restarting MainActivity</string>
@@ -175,7 +173,7 @@
     <string name="l10n_preferences_setting_zeroaicy_title_122b2e7a">Configure date format</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_a952a176">Unstable features</string>
     <string name="l10n_preferences_setting_zeroaicy_title_4ae2c4c7">Experimental features</string>
-    <string name="l10n_preferences_setting_zeroaicy_summary_5a133019">When off, aapt1 is used. aapt1 will be removed in the next version, please use aapt2 instead. aapt2 does not support apktool-decompiled projects and requires a special build</string>
+    <string name="l10n_preferences_setting_zeroaicy_summary_5a133019">When off, aapt1 is used. aapt1 is outdated and will be removed later, please use aapt2 instead. aapt2 does not support apktool-decompiled projects and requires a special build</string>
     <string name="l10n_preferences_setting_zeroaicy_title_547903aa">Enable aapt2</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_627e2516">Deprecated. Configure this in build.gradle by adding the following inside android{}: buildFeatures{\n\tviewBinding true\n}</string>
     <string name="l10n_preferences_setting_zeroaicy_title_4f3b33e4">Enable ViewBinding</string>
@@ -189,7 +187,7 @@
     <string name="l10n_preferences_setting_zeroaicy_summary_87335dd4">Increase memory available to AIDE+ on Android 11 and later. Disable if problems occur.</string>
     <string name="l10n_preferences_setting_zeroaicy_title_0c658967">Increase AIDE+ runtime memory</string>
     <string name="l10n_preferences_setting_zeroaicy_title_d8d6c0a5">Compiler implementation</string>
-    <string name="l10n_preferences_setting_zeroaicy_summary_c1e601c5">Analyze and compile Java with the Eclipse compiler. When off, AIDE\'s built-in analyzer and compiler are used, which support Java 8 to 22 syntax. Restart to apply.</string>
+    <string name="l10n_preferences_setting_zeroaicy_summary_c1e601c5">Analyze and compile Java with the Eclipse compiler. When off, AIDE\'s built-in analyzer and compiler are used, which support Java 8 to 22 syntax; newer syntax such as Java 25 module imports needs this turned on. Restart to apply.</string>
     <string name="l10n_preferences_setting_zeroaicy_title_309d0486">Enable Eclipse Compiler For Java [ecj]</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_f86caac7">[Restart required] Use ecj type inference for member completion after a dot. Supports lambda parameters, var and chained generic calls. Falls back to the built-in completion when ecj cannot analyze the code; other completion remains unchanged. Requires ECJ.</string>
     <string name="l10n_preferences_setting_zeroaicy_title_5239028d">Enable JDT member completion</string>
@@ -1249,7 +1247,6 @@
     <string name="l10n_errorbrowser_f0942f5a">Copy problems or view the current build</string>
     <string name="l10n_errorbrowser_fac5d860">Problems and current build</string>
     <string name="l10n_errorbrowser_0be64f75">Nothing to copy in the current category</string>
-    <string name="l10n_errorbrowser_d7a0f584">Copied\u0020</string>
     <string name="l10n_errorbrowser_038075f9">Information copied to clipboard</string>
     <string name="l10n_buildservice_5b0cdac1">Build stopped</string>
     <string name="l10n_buildservice_5a499533">Build error</string>

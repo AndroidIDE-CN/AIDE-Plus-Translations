@@ -14,9 +14,9 @@
     <string name="format_external_failed_title">%1$s konnte diese Datei nicht formatieren</string>
     <string name="format_external_exit_code">Beendet mit Code %1$d, ohne etwas auszugeben.</string>
     <string name="format_external_missing_title">%1$s installieren?</string>
-    <string name="format_external_missing_message">%1$s wurde in der Terminal-Umgebung „%2$s“ nicht gefunden. Diese Befehle installieren es dort:</string>
+    <string name="format_external_missing_message">%1$s wurde in der Terminal-Umgebung „%2$s“ nicht gefunden. Schlägt ein Download oder eine Paketquelle fehl, repariert AIDE+ das und versucht es noch einmal, bei Bedarf vorübergehend über einen anderen Spiegelserver. Diese Befehle installieren es dort:</string>
     <string name="format_external_missing_no_steps">%1$s wurde in der Terminal-Umgebung „%2$s“ nicht gefunden, und für diese Art von Umgebung gibt es keine Installationsschritte. Installiere es selbst im Terminal und formatiere dann erneut.</string>
-    <string name="format_external_no_environment">%1$s läuft in einer Terminal-Umgebung. Richte zuerst im Terminal eine Termux- oder Linux-Umgebung ein und formatiere dann erneut.</string>
+    <string name="format_external_no_environment">%1$s läuft in einer Terminal-Umgebung. Richte zuerst im Terminal eine Linux-Umgebung ein und formatiere dann erneut.</string>
     <string name="editor_lsp_no_implementation">Dieser Sprachserver kann keine Implementierungen suchen</string>
     <string name="editor_lsp_no_documentation">Dieser Sprachserver liefert keine Dokumentation</string>
     <string name="editor_lsp_documentation_empty">Hier gibt es keine Dokumentation</string>

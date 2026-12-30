@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="find_next">Ocorrência seguinte</string>
+    <string name="find_previous">Ocorrência anterior</string>
+    <string name="find_close">Fechar a pesquisa</string>
+    <string name="find_in_lines">Linhas selecionadas</string>
+    <string name="find_show_replace">Mostrar substituição</string>
+    <string name="find_hide_replace">Ocultar substituição</string>
+    <string name="find_replace_all">Substituir tudo</string>
+    <string name="find_none">Nada encontrado</string>
+    <string name="find_bad_regex">Regex inválida</string>
+    <string name="find_passed_start">Chegou ao início, a continuar a partir do fim</string>
+    <string name="find_read_only">Não é possível editar este ficheiro agora</string>
+    <string name="find_next_result">Resultado seguinte</string>
+    <string name="find_previous_result">Resultado anterior</string>
+    <string name="find_close_results">Fechar os resultados</string>
+    <string name="find_result_list">Mostrar todos os resultados</string>
+    <string name="find_result_position">%1$d de %2$d · %3$s</string>
+    <string name="find_recent">Pesquisas recentes</string>
+    <plurals name="find_count">
+        <item quantity="one">%1$s ocorrência</item>
+        <item quantity="other">%1$s ocorrências</item>
+    </plurals>
+    <plurals name="find_replaced">
+        <item quantity="one">%1$d ocorrência substituída</item>
+        <item quantity="other">%1$d ocorrências substituídas</item>
+    </plurals>
+    <string name="error_bar_list">Mostrar todos os erros</string>
+    <string name="error_bar_close">Fechar a barra de erros</string>
+    <string name="error_bar_fixed">Este já está corrigido</string>
+    <string name="error_bar_none">Já não há erros</string>
+    <string name="error_bar_no_fix">Não há correção para este erro</string>
+    <plurals name="error_bar_left">
+        <item quantity="one">Resta %1$d erro</item>
+        <item quantity="other">Restam %1$d erros</item>
+    </plurals>
+</resources>

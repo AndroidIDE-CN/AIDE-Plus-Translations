@@ -17,4 +17,10 @@
     <string name="background_agent_waiting_tool">Aguardando sua aprovação para %1$s</string>
     <string name="background_agent_waiting_title">O assistente de IA precisa de você</string>
     <string name="background_agent_done_title">O assistente de IA terminou</string>
+    <string name="background_install_title">O AIDE+ fica aberto enquanto você instala e testa o app</string>
+    <string name="background_stop_install">Não manter aberto</string>
+    <string name="background_clone_title">Clonando %1$s</string>
+    <string name="background_clone_done">Clonagem concluída: %1$s</string>
+    <string name="background_clone_failed">Falha ao clonar: %1$s</string>
+    <string name="background_stop_clone">Parar clonagem</string>
 </resources>

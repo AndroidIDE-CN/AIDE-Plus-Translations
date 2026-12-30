@@ -6,4 +6,21 @@
     <string name="designer_view_callback_fault">%1$s hat in einem Callback einen Fehler ausgelöst; die Vorschau wurde angehalten: %2$s</string>
     <string name="designer_side_layout">Layout</string>
     <string name="designer_side_attributes">Attribute</string>
+    <string name="designer_bool_title">Schalter</string>
+    <string name="designer_bool_enabled">Aktiviert</string>
+    <string name="designer_resource_search">Ressourcen suchen</string>
+    <string name="designer_resource_missing">Ressource nicht gefunden</string>
+    <string name="designer_state_selected">Ausgewählt</string>
+    <string name="designer_state_not_selected">Nicht ausgewählt</string>
+    <string name="designer_include_too_deep">include (zu tief verschachtelt)</string>
+    <string name="designer_child_not_shown">%1$s kann keine untergeordneten Views direkt aufnehmen. Sie bleiben in der Datei, werden aber nicht angezeigt.</string>
+    <string name="designer_type_string">Text</string>
+    <string name="designer_type_color">Farbe</string>
+    <string name="designer_type_dimen">Maß</string>
+    <string name="designer_type_drawable">Bild</string>
+    <string name="designer_type_mipmap">Symbol</string>
+    <string name="designer_type_style">Stil</string>
+    <string name="designer_type_attr">Attribut</string>
+    <string name="designer_type_integer">Ganzzahl</string>
+    <string name="designer_type_bool">Wahrheitswert</string>
 </resources>

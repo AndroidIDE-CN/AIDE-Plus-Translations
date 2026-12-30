@@ -23,4 +23,19 @@
     <string name="bg_script_ran">%1$s 已完成</string>
     <string name="bg_script_run_failed">%1$s 没能完成</string>
     <string name="bg_script_started_hidden">%1$s（在后台运行，完成后会提示）</string>
+    <string name="bg_script_reason_space">手机或终端环境的空间不够了。腾出一些空间后再重试。</string>
+    <string name="bg_script_reason_network">原来的源和镜像都下载失败，是你的网络有问题。请检查 Wi‑Fi、移动数据、VPN 或代理后重试。</string>
+    <string name="bg_script_reason_busy">另一个安装正在占用包管理器。等它结束或把它关掉后再重试。</string>
+    <string name="bg_script_reason_broken">之前的安装中断，留下了没配置完的软件包，自动修复没有成功。看下面的输出，或改在终端里运行。</string>
+    <string name="bg_script_reason_stale">刷新软件包列表后仍找不到需要的软件包，这个系统版本可能没有它。看下面的输出。</string>
+    <string name="bg_script_reason_source">软件源的签名没有通过校验。请检查这个环境的软件源，再重试。</string>
+    <string name="bg_script_reason_path">命令都运行完了，但还是找不到程序。看下面的输出和插件的 README。</string>
+    <string name="bg_script_show_output">显示输出</string>
+    <string name="bg_script_hide_output">收起输出</string>
+    <string name="bg_script_checking">正在检查 %1$s</string>
+    <string name="bg_script_step_running">进行中</string>
+    <string name="bg_script_step_done">已完成</string>
+    <string name="bg_script_step_failed">失败</string>
+    <string name="bg_script_step_mirror">下载失败，换镜像重试</string>
+    <string name="bg_script_step_repair">安装失败，修复后重试</string>
 </resources>

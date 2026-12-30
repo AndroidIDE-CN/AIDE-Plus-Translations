@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="lsp_prompt_message">O ambiente do terminal “%2$s” não tem %1$s, por isso o preenchimento automático e a verificação de erros deste arquivo estão indisponíveis. Instale-o nesse ambiente ou mude para um ambiente onde já esteja instalado.</string>
+    <string name="lsp_prompt_message_no_install">O ambiente do terminal “%2$s” não tem %1$s, por isso o preenchimento automático e a verificação de erros deste arquivo estão indisponíveis. Instale-o você mesmo nesse ambiente ou mude para um ambiente onde já esteja instalado.</string>
+</resources>

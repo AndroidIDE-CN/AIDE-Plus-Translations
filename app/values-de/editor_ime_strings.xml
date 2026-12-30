@@ -2,4 +2,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="editor_ime_text_access_title">Text und Auswahl mit der Tastatur teilen</string>
     <string name="editor_ime_text_access_summary">Ermöglicht Tastaturen, den Cursor zu bewegen, Text auszuwählen und ihre Schaltflächen für Alles auswählen, Ausschneiden, Kopieren und Einfügen zu nutzen. Ausschalten, wenn sich eine Tastatur im Editor falsch verhält.</string>
+    <string name="editor_ime_no_suggestions_title">Vorschläge und Autokorrektur der Tastatur ausschalten</string>
+    <string name="editor_ime_no_suggestions_summary">Einschalten, wenn sich beim Schreiben von Code Buchstaben wiederholen oder Wörter ändern. Manche Tastaturen wechseln dann im Editor zu einem sicheren oder rein lateinischen Layout ohne Zwischenablage.</string>
 </resources>

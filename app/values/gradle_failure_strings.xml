@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="gradle_failure_title">Why the build failed</string>
+    <string name="gradle_failure_open_environment">Terminal environments</string>
+    <string name="gradle_failure_google_services">The project uses Firebase, and its google-services.json is usually kept out of the repository. Create a project for this app on the Firebase website, download the file and put it in the app module\'s folder.</string>
+    <string name="gradle_failure_properties">A file is missing:\n%1$s\n\nSuch files usually hold signing details or keys that the author keeps out of the repository. Check the project\'s README for what it should contain and create your own.</string>
+    <string name="gradle_failure_keystore">The signing key is missing:\n%1$s\n\nAuthors usually keep it out of the repository. Create your own key and point the module\'s signingConfigs at it, or build the debug variant.</string>
+    <string name="gradle_failure_sdk">Gradle cannot find the Android SDK. In Terminal environments, open the menu of the environment you build in and choose “%1$s”.</string>
+    <string name="gradle_failure_licenses">Some Android SDK components need their licences accepted. In Terminal environments, open the menu of the environment you build in and choose “%1$s”.</string>
+    <string name="gradle_failure_aapt2">The aapt2 that Gradle downloads does not run on phones. In Terminal environments, open the menu of the environment you build in and choose “%1$s” to use the one that comes with AIDE+.</string>
+    <string name="gradle_failure_jdk">The JDK in this environment has the wrong version for this project. The full output names the version it needs. “%1$s” in Terminal environments installs JDK 17; for another version, install it in the terminal and set JAVA_HOME in the build environment variables.</string>
+    <string name="gradle_failure_killed">Gradle was stopped during the build, most likely because the phone ran out of memory. Close other apps and try again, or lower -Xmx in org.gradle.jvmargs and add org.gradle.workers.max=1 in gradle.properties.</string>
+    <string name="gradle_failure_heap">Gradle does not have enough memory. Raise -Xmx in org.gradle.jvmargs in gradle.properties, for example to -Xmx2g.</string>
+    <string name="gradle_failure_network">Some dependencies could not be downloaded. Check the network. If you need a proxy, set systemProp.https.proxyHost and systemProp.https.proxyPort in ~/.gradle/gradle.properties in the build environment.</string>
+</resources>

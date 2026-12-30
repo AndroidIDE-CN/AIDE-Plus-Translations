@@ -125,4 +125,20 @@
         <item quantity="one">%1$d Commit</item>
         <item quantity="other">%1$d Commits</item>
     </plurals>
+    <string name="git_clone_stage_preparing">Der Server bereitet die Daten vor</string>
+    <string name="git_clone_stage_downloading">Wird heruntergeladen</string>
+    <string name="git_clone_stage_unpacking">Wird entpackt</string>
+    <string name="git_clone_stage_references">Branches werden aktualisiert</string>
+    <string name="git_clone_stage_checkout">Dateien werden geschrieben</string>
+    <string name="git_clone_stage_finishing">Projekt wird hinzugefügt</string>
+    <string name="git_clone_step">%1$s (%2$d/%3$d)</string>
+    <string name="git_clone_speed">%1$s/s</string>
+    <string name="git_clone_elapsed">%1$s vergangen</string>
+    <string name="git_clone_stall_network">Seit %1$d Sekunden keine Daten. Dein Netzwerk ist möglicherweise langsam oder %2$s ist schlecht erreichbar. Nach %3$d Sekunden ohne Daten wird abgebrochen.</string>
+    <string name="git_clone_stall_storage">Seit %1$d Sekunden kein Fortschritt. Große Dateien brauchen etwas länger.</string>
+    <string name="git_clone_error_unreachable">Keine Verbindung zu %1$s. Prüfe dein Netzwerk oder richte einen Proxy bzw. ein VPN ein, falls der Server in deinem Netzwerk nicht erreichbar ist, und versuche es erneut.\n\nGrund: %2$s</string>
+    <string name="git_clone_error_interrupted">Die Verbindung zu %1$s wurde unterbrochen oder es kamen lange keine Daten an. Prüfe dein Netzwerk und versuche es erneut.\n\nGrund: %2$s</string>
+    <string name="git_clone_error_not_found">Repository nicht gefunden. Prüfe die Adresse. Für ein privates Repository brauchst du außerdem ein Konto mit Zugriff.</string>
+    <string name="git_clone_error_space">Nicht genügend Speicherplatz. Gib Speicher frei und klone erneut.</string>
+    <string name="git_clone_retry">Erneut versuchen</string>
 </resources>

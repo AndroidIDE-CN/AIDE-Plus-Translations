@@ -6,4 +6,21 @@
     <string name="designer_view_callback_fault">%1$s gerou um erro num callback e a pré-visualização foi parada: %2$s</string>
     <string name="designer_side_layout">Layout</string>
     <string name="designer_side_attributes">Atributos</string>
+    <string name="designer_bool_title">Interruptor</string>
+    <string name="designer_bool_enabled">Ativado</string>
+    <string name="designer_resource_search">Pesquisar recursos</string>
+    <string name="designer_resource_missing">Recurso não encontrado</string>
+    <string name="designer_state_selected">Selecionado</string>
+    <string name="designer_state_not_selected">Não selecionado</string>
+    <string name="designer_include_too_deep">include (demasiado aninhado)</string>
+    <string name="designer_child_not_shown">%1$s não pode conter views filhas diretamente. Ficam guardadas no ficheiro, mas não aparecem na tela de desenho.</string>
+    <string name="designer_type_string">Texto</string>
+    <string name="designer_type_color">Cor</string>
+    <string name="designer_type_dimen">Dimensão</string>
+    <string name="designer_type_drawable">Imagem</string>
+    <string name="designer_type_mipmap">Ícone</string>
+    <string name="designer_type_style">Estilo</string>
+    <string name="designer_type_attr">Atributo</string>
+    <string name="designer_type_integer">Inteiro</string>
+    <string name="designer_type_bool">Booleano</string>
 </resources>

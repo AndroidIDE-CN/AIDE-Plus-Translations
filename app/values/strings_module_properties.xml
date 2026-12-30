@@ -24,11 +24,11 @@
     <string name="module_properties_java_packaging">Java and packaging</string>
     <string name="module_properties_resource_excludes">Resource excludes (one per line)</string>
     <string name="module_properties_signing">Signing</string>
-    <string name="module_properties_add_signing">+ Add signing config</string>
+    <string name="module_properties_add_signing">Add signing config</string>
     <string name="module_properties_library_signing_note">Library modules are signed by the consuming application.</string>
     <string name="module_properties_build_types">Build types</string>
     <string name="module_properties_build_types_note">Only declared options are shown. Add or remove entries to override or inherit defaults.</string>
-    <string name="module_properties_add_build_type">+ Add build type</string>
+    <string name="module_properties_add_build_type">Add build type</string>
     <string name="module_properties_android_plugin">Android plugin</string>
     <string name="module_properties_android_plugin_note">Only the Android plugin declaration is changed; signing, build types and other plugins are preserved.</string>
     <string name="module_properties_code_generation">Code generation</string>
@@ -92,7 +92,7 @@
     <string name="module_properties_dpt_crc">Disable libc integrity check</string>
     <string name="module_properties_dpt_antidebug">Disable anti-debugging</string>
     <string name="module_properties_dpt_footer">Resources are versioned by AIDE. Signing, zipalign and output paths use the existing build chain. Rules must stay inside the module.</string>
-    <string name="module_properties_add_option">+ Add option</string>
+    <string name="module_properties_add_option">Add option</string>
     <string name="module_properties_no_explicit_options">No explicit options; inherited/default values are used.</string>
     <string name="module_properties_choose_build_option">Choose build option</string>
     <string name="module_properties_remove_option">Remove option</string>

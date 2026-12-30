@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pf_type">类型</string>
+    <string name="pf_state">运行状态</string>
+    <string name="pf_needs">用到的环境与工具</string>
+    <string name="pf_kind_java">Java / Kotlin 代码</string>
+    <string name="pf_kind_lua">Lua 脚本</string>
+    <string name="pf_kind_declarative">只有声明，不含代码</string>
+    <string name="pf_kind_file_icons">文件图标：%1$s</string>
+    <string name="pf_state_disabled">已停用</string>
+    <string name="pf_state_not_loaded">已启用，但没有加载</string>
+    <string name="pf_state_loaded">已加载</string>
+    <string name="pf_state_isolated">正在单独的插件进程中运行</string>
+    <string name="pf_state_in_app">正在应用进程中运行</string>
+    <string name="pf_origin_different">与插件仓库中同版本（%1$s）的安装包不一致</string>
+    <string name="pf_origin_other_version">插件仓库中现为 %1$s 版，无法核对这个安装包</string>
+    <string name="pf_origin_unlisted">插件仓库未收录</string>
+    <string name="pf_origin_unknown">尚未与插件仓库核对</string>
+    <string name="pf_downgrade">%1$s → %2$s（降级）</string>
+    <string name="pf_reinstall">%1$s（重新安装）</string>
+    <string name="pf_server_files">支持的文件：%1$s</string>
+    <string name="pf_course_packs">课程包：%1$d 个</string>
+    <string name="pf_provides_in_code">由代码注册的功能在安装并运行后才会列出。</string>
+    <string name="pf_notes_of">%1$s 更新说明</string>
+</resources>

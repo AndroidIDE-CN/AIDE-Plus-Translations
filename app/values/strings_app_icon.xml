@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_icon_title">App icon</string>
+    <string name="app_icon_old">Legacy</string>
+    <string name="app_icon_new">New</string>
+    <string name="app_icon_summary">Current: %1$s</string>
+    <string name="app_icon_hint">Some launchers take a few seconds to update the icon, and its position on the home screen may change.</string>
+    <string name="app_icon_switch_failed">Could not switch the app icon; it was left unchanged.</string>
+    <string name="app_icon_reopen_title">Reopen AIDE+ to change the icon?</string>
+    <string name="app_icon_reopen_message">Android closes the open pages of an app when its icon changes. Save your files first, or let the icon change the next time you start AIDE+.</string>
+    <string name="app_icon_reopen">Reopen</string>
+    <string name="app_icon_later">Next start</string>
+</resources>

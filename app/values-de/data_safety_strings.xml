@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clipboard_text_too_large">Dieser Text ist zu groß für die Zwischenablage.</string>
+    <string name="share_text_too_large">Dieser Text ist zu lang zum Teilen. Exportiere ihn stattdessen als Datei.</string>
+    <string name="storage_settings_missing">Auf diesem Gerät fehlt die Einstellungsseite für den Dateizugriff. Erlaube ihn in den Systemeinstellungen.</string>
+    <string name="drafts_restored">Nicht gespeicherte Änderungen vom letzten Mal wiederhergestellt. Mit Rückgängig kehrst du zur gespeicherten Datei zurück.</string>
+    <string name="drafts_kept_in_history">%1$s wurde seit deinen letzten, nicht gespeicherten Änderungen geändert. Sie liegen im lokalen Verlauf der Datei.</string>
+    <string name="exit_save_failed">Einige Dateien konnten nicht gespeichert werden. AIDE+ bleibt geöffnet, damit keine Änderungen verloren gehen.</string>
+</resources>

@@ -16,4 +16,5 @@
     <string name="mcp_tools_empty">Nenhuma ferramenta encontrada</string>
     <string name="mcp_tools_reload">Recarregar</string>
     <string name="mcp_tools_writes_needed">Ative primeiro “Permitir alterações de arquivos” nas configurações do servidor MCP</string>
+    <string name="mcp_tools_batch_blocked">Ainda fechadas até ativar “Permitir alterações de arquivos”: %1$d</string>
 </resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clipboard_text_too_large">内容太大，无法复制到剪贴板。</string>
+    <string name="share_text_too_large">内容太长，无法直接分享，请改用导出文件。</string>
+    <string name="storage_settings_missing">系统里没有文件访问权限的设置页，请在系统设置中允许。</string>
+    <string name="drafts_restored">已恢复上次没保存的修改，撤销可回到已保存的内容。</string>
+    <string name="drafts_kept_in_history">%1$s 在上次编辑后又被改过，没保存的修改已放进它的本地历史。</string>
+    <string name="exit_save_failed">有文件没能保存，先不退出，以免丢失修改。</string>
+</resources>

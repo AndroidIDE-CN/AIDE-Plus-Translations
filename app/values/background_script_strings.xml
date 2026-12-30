@@ -23,4 +23,19 @@
     <string name="bg_script_ran">%1$s finished</string>
     <string name="bg_script_run_failed">%1$s failed</string>
     <string name="bg_script_started_hidden">%1$s in the background. You will be told when it finishes.</string>
+    <string name="bg_script_reason_space">The device or the terminal environment is out of space. Free some space, then retry.</string>
+    <string name="bg_script_reason_network">The download failed from the official source and from a mirror. This is a problem with your network connection: check Wi-Fi, mobile data, VPN or proxy, then retry.</string>
+    <string name="bg_script_reason_busy">Another install is using the package manager. Wait for it to finish or close it, then retry.</string>
+    <string name="bg_script_reason_broken">An earlier install left packages half configured, and the automatic repair did not work. Check the output below, or run it in the terminal.</string>
+    <string name="bg_script_reason_stale">A package was not found, also after refreshing the package list. This system version may not have it. Check the output below.</string>
+    <string name="bg_script_reason_source">The signature of a package source could not be verified. Check the package sources of this environment, then retry.</string>
+    <string name="bg_script_reason_path">The commands finished, but the program was not found afterwards. Check the output below and the plugin’s README.</string>
+    <string name="bg_script_show_output">Show output</string>
+    <string name="bg_script_hide_output">Hide output</string>
+    <string name="bg_script_checking">Checking %1$s</string>
+    <string name="bg_script_step_running">Running</string>
+    <string name="bg_script_step_done">Done</string>
+    <string name="bg_script_step_failed">Failed</string>
+    <string name="bg_script_step_mirror">Download failed. Switching to a mirror and trying again</string>
+    <string name="bg_script_step_repair">Install failed. Repairing and trying again</string>
 </resources>

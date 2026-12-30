@@ -23,6 +23,18 @@
     <string name="aa_by_abi">Bibliotecas nativas por ABI</string>
     <string name="aa_abi_note">O pacote traz mais de uma ABI. Publicar uma única ABI, ou dividir por ABI, remove os bytes das demais.</string>
     <string name="aa_largest">Maiores entradas</string>
+    <string name="aa_pages">Páginas de memória de 16 KB</string>
+    <string name="aa_pages_ok">Bibliotecas prontas para 16 KB</string>
+    <string name="aa_pages_bad">Bibliotecas sem suporte a 16 KB</string>
+    <string name="aa_pages_count">%1$d de %2$d bibliotecas de 64 bits estão prontas</string>
+    <string name="aa_pages_none">Não há bibliotecas nativas de 64 bits, então não há nada a verificar aqui.</string>
+    <string name="aa_pages_failed">Não foi possível ler o alinhamento das bibliotecas nativas.</string>
+    <string name="aa_pages_load">Precisa recompilar: segmentos alinhados só a %1$s</string>
+    <string name="aa_pages_relro">Precisa recompilar: o fim de GNU_RELRO não está alinhado a 16 KB</string>
+    <string name="aa_pages_zip">Sem alinhamento de 16 KB no APK: empacote de novo</string>
+    <string name="aa_pages_unreadable">Não é um arquivo ELF de 64 bits legível</string>
+    <string name="aa_pages_recompile_note">O empacotamento não muda o alinhamento interno de uma biblioteca. Recompile com o NDK r28 ou mais novo ou, em um NDK mais antigo, adicione as opções de link -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384. Para bibliotecas de terceiros, use uma versão compatível com páginas de 16 KB.</string>
+    <string name="aa_pages_repack_note">Ao compilar ou assinar de novo o APK com o AIDE+, as bibliotecas não compactadas ficam alinhadas a 16 KB.</string>
     <string name="aa_dex">DEX</string>
     <string name="aa_dex_note">O limite de 64K vale para REFERÊNCIAS a métodos e campos em cada arquivo DEX separadamente, não para os métodos que você escreveu: chamadas a bibliotecas usam a mesma cota. Os números por pacote abaixo são DEFINIÇÕES e não se comparam com isto.</string>
     <string name="aa_dex_counts">%1$d refs de método · %2$d refs de campo · %3$d classes</string>

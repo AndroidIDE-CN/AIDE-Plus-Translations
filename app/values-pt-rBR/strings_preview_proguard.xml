@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ppro_title">Regras de redução</string>
+    <string name="ppro_empty">Ainda não há regras</string>
+    <string name="ppro_empty_hint">Toque em “Adicionar regra” acima para começar com uma regra comum.</string>
+    <string name="ppro_error">A linha %1$d não é uma regra válida. Toque para corrigi-la no código.</string>
+    <string name="ppro_add">Adicionar regra</string>
+    <string name="ppro_edit">Editar regra</string>
+    <string name="ppro_delete">Excluir regra</string>
+    <string name="ppro_kind">O que fazer</string>
+    <string name="ppro_class">Classe</string>
+    <string name="ppro_value">Valor</string>
+    <string name="ppro_members">Membros, um por linha</string>
+    <string name="ppro_allow_rename">Permitir renomear</string>
+    <string name="ppro_allow_remove">Permitir remover se não for usado</string>
+    <string name="ppro_wrong">Este valor não é válido.</string>
+    <string name="ppro_wrong_class">Escreva class, interface ou enum seguido de um nome.</string>
+    <string name="ppro_group_keep">Manter</string>
+    <string name="ppro_group_assume">Suposições</string>
+    <string name="ppro_group_warning">Avisos</string>
+    <string name="ppro_group_attribute">Atributos</string>
+    <string name="ppro_group_option">Opções</string>
+    <string name="ppro_keep">Manter classes e membros</string>
+    <string name="ppro_keep_members">Manter apenas os membros</string>
+    <string name="ppro_keep_with_members">Manter classes com estes membros</string>
+    <string name="ppro_keep_names">Manter os nomes se forem usados</string>
+    <string name="ppro_keep_member_names">Manter os nomes dos membros se forem usados</string>
+    <string name="ppro_keep_with_member_names">Manter os nomes das classes com estes membros se forem usadas</string>
+    <string name="ppro_remove_calls">Remover estas chamadas</string>
+    <string name="ppro_dontwarn">Ocultar avisos</string>
+    <string name="ppro_dontnote">Ocultar notas</string>
+    <string name="ppro_keep_attributes">Manter atributos</string>
+    <string name="ppro_dontobfuscate">Não renomear nada</string>
+    <string name="ppro_dontshrink">Não remover código não usado</string>
+    <string name="ppro_dontoptimize">Não otimizar</string>
+    <string name="ppro_template_class">Manter uma classe</string>
+    <string name="ppro_template_package">Manter um pacote</string>
+    <string name="ppro_template_members">Manter os campos de uma classe</string>
+    <string name="ppro_template_annotated">Manter classes marcadas com @Keep</string>
+    <string name="ppro_template_native">Manter os nomes dos métodos nativos</string>
+    <string name="ppro_template_enum">Manter os valores dos enums</string>
+    <string name="ppro_template_parcelable">Manter o CREATOR de Parcelable</string>
+    <string name="ppro_template_javascript">Manter métodos chamados pelo JavaScript</string>
+    <string name="ppro_template_remove_log">Remover Log.v e Log.d</string>
+    <string name="ppro_template_line_numbers">Manter os números de linha nos stack traces</string>
+    <string name="ppro_template_annotations">Manter anotações e tipos genéricos</string>
+    <string name="ppro_template_dontwarn">Ocultar avisos sobre um pacote</string>
+    <plurals name="ppro_status">
+        <item quantity="one">%d regra</item>
+        <item quantity="many">%d regras</item>
+        <item quantity="other">%d regras</item>
+    </plurals>
+</resources>

@@ -2,8 +2,14 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="main_no_handler_for_type">没有能打开 %1$s 类型文件的应用</string>
     <string name="main_open_files_title">已打开的文件</string>
-    <string name="main_close_files_action">关闭文件…</string>
-    <string name="main_close_files_title">关闭文件</string>
+    <string name="main_open_files_menu">已打开的文件…</string>
+    <string name="main_open_files_search">按名字或目录找</string>
+    <string name="main_open_files_close">关闭 %1$s</string>
+    <string name="main_open_files_close_others">关闭其他已保存的文件</string>
+    <string name="main_open_files_closed">最近关掉的</string>
+    <string name="main_open_files_unsaved">未保存</string>
+    <string name="main_open_files_errors">%1$d 个错误</string>
+    <string name="main_open_files_no_match">没有符合的文件</string>
     <string name="open_file_conflict_title">文件在别处被改过</string>
     <string name="open_file_conflict_message">下面的文件在编辑器之外被改过，而你在编辑器里也有没保存的修改：\n\n%1$s\n\n保留你的修改，下次保存会盖掉磁盘上的内容；载入磁盘上的内容后，撤销可以找回你的修改。</string>
     <string name="open_file_conflict_reload">载入磁盘上的</string>

@@ -46,9 +46,6 @@
     <string name="setup_manage">Manage</string>
     <string name="setup_preferences_intro">Changes use the same settings as the rest of the app. Language and theme changes apply immediately; this step is preserved.</string>
     <string name="setup_language">Interface language</string>
-    <string name="setup_light_theme">Light theme</string>
-    <string name="setup_light_theme_summary">Choose a light or dark appearance</string>
-    <string name="setup_theme_manual">Selecting a theme manually turns off “Follow system theme”. Continue?</string>
     <string name="setup_skip_home">Start directly in the editor</string>
     <string name="setup_skip_home_summary">Skip the home page when launching the app</string>
     <string name="setup_auto_updates">Check for updates automatically</string>
@@ -64,5 +61,5 @@
     <string name="setup_linux_installed">Linux environment installed · manage environments</string>
     <string name="setup_linux_missing">No Linux environment installed · optional</string>
     <string name="usage_stats_title">Usage statistics</string>
-    <string name="usage_stats_summary">Off by default. Sends only a random ID, the app version and the device model, to count users</string>
+    <string name="usage_stats_summary">On by default. Sends only a random ID, the app version and the device model, to count users</string>
 </resources>

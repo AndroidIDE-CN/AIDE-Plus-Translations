@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="feature_tips_title">Tips</string>
+    <string name="feature_tips_summary">Gestures and shortcuts that are easy to miss</string>
+    <string name="feature_tips_enabled">Show tips</string>
+    <string name="feature_tips_enabled_summary">A short tip appears once, the first time you use a feature</string>
+    <string name="feature_tips_all">All tips</string>
+    <string name="feature_tips_again">Show all tips again</string>
+    <string name="feature_tips_again_done">Tips will appear again as you use each feature</string>
+    <string name="feature_tips_got_it">Got it</string>
+    <string name="feature_tips_turn_off">Turn off tips</string>
+    <string name="feature_tips_turned_off">Tips are off. You can read them any time in Settings › About › Tips.</string>
+    <string name="feature_tip_quick_bar_title">Make the quick toolbar yours</string>
+    <string name="feature_tip_quick_bar_text">Tap the sliders icon on the toolbar to choose which actions appear and in what order. The arrow next to it hides the toolbar when you need more room.</string>
+    <string name="feature_tip_build_panel_title">Hold Run for more build options</string>
+    <string name="feature_tip_build_panel_text">A tap runs the app. Touch and hold to open the build panel with Gradle tasks, custom commands and plugin actions.</string>
+    <string name="feature_tip_preview_title">Preview files as you work</string>
+    <string name="feature_tip_preview_text">The eye switches to the preview and the angle brackets switch back to code. It works for layouts, Compose, Markdown, HTML and more. On large screens you can also show both side by side.</string>
+    <string name="feature_tip_arrow_slide_title">Slide to move the cursor</string>
+    <string name="feature_tip_arrow_slide_text">Hold an arrow key on the symbol bar, then slide your finger to move the cursor like on a touchpad. To select whole lines, hold a line number, then drag up or down.</string>
+    <string name="feature_tip_files_title">More in the file list</string>
+    <string name="feature_tip_files_text">Touch and hold a file for more actions. Tap any folder in the path to jump to it. The menu at the top right takes you straight to the module root folder.</string>
+    <string name="feature_tip_terminal_title">Handling terminal sessions</string>
+    <string name="feature_tip_terminal_text">The small arrow next to + chooses the environment for a new session. Double-tap a tab to rename it, or hold and drag it to change the order.</string>
+    <string name="feature_tip_ai_handle_title">AI button in the way?</string>
+    <string name="feature_tip_ai_handle_text">Drag it up or down to move it. You can also hide it in Settings › AI assistant and open the assistant from the menu.</string>
+</resources>

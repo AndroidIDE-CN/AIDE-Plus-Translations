@@ -33,4 +33,7 @@
     <string name="rc_invalid_public_id">Invalid resource ID \"%1$s\": it must look like 0x7f010000.</string>
     <string name="rc_ignored_in_public_group">The %1$s attribute is not allowed on &lt;public> inside &lt;public-group>.</string>
     <string name="rc_invalid_resource_type">Invalid resource type \"%1$s\" in &lt;%2$s>.</string>
+    <string name="rc_binding_unknown_name">\"%1$s\" is not a variable, an imported class or a view of this layout.</string>
+    <string name="rc_binding_unknown_member">\"%2$s\" has no \"%1$s\".</string>
+    <string name="rc_binding_unknown_class">Class \"%1$s\" does not exist.</string>
 </resources>

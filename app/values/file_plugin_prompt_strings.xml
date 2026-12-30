@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="fpp_title">Install the %1$s plugin?</string>
+    <string name="fpp_title_enable">Enable the %1$s plugin?</string>
+    <string name="fpp_message">The %1$s plugin adds support for this type of file, such as completion and diagnostics. You can turn these suggestions off in the settings (“Suggest plugins”).</string>
+    <string name="fpp_never">Don\'t ask about this plugin again</string>
+    <string name="fpp_banner">The %1$s plugin adds completion and diagnostics for this file</string>
+    <string name="fpp_banner_disabled">The %1$s plugin is disabled, so this file has no language support</string>
+</resources>

@@ -16,9 +16,9 @@
     <string name="toolchain_default_cmake">CMake for CMake builds</string>
     <string name="toolchain_default_cmake_info">Used when the project does not set externalNativeBuild { cmake { version } }. A version set in the project also matches another source of the same version (for example 3.22.1-homu).\n\nWith CMake 4 or newer, -DCMAKE_POLICY_VERSION_MINIMUM=3.5 is added unless the project passes it, so projects with cmake_minimum_required below 3.5 still configure.\n\nA CMake found in a Shell provider environment can be chosen too: the CMake build then runs in that environment and uses its NDK.</string>
     <string name="toolchain_default_build_tools">Build-Tools for the terminal</string>
-    <string name="toolchain_default_build_tools_info">Added to PATH in Termux and Linux terminals: aapt2, aapt, aidl, zipalign, dexdump, apksigner, d8. The platform-tools (adb, fastboot) are added as well, and ANDROID_HOME points at this SDK unless you set it yourself.</string>
+    <string name="toolchain_default_build_tools_info">Added to PATH in the terminal: aapt2, aapt, aidl, zipalign, dexdump, apksigner, d8. The platform-tools (adb, fastboot) are added as well, and ANDROID_HOME points at this SDK unless you set it yourself.</string>
     <string name="toolchain_default_llvm">LLVM for the terminal and clangd</string>
-    <string name="toolchain_default_llvm_info">Added to PATH in Termux and Linux terminals: clang, clang++, ld.lld, clang-format, clang-tidy, llvm-objdump and the rest, so the clang-format formatter works without installing a package. Turn on “clangd from LLVM” to use its clangd for C/C++ editing.</string>
+    <string name="toolchain_default_llvm_info">Added to PATH in the terminal: clang, clang++, ld.lld, clang-format, clang-tidy, llvm-objdump and the rest, so the clang-format formatter works without installing a package. Turn on “clangd from LLVM” to use its clangd for C/C++ editing.</string>
     <string name="toolchain_default_none">No %1$s installed</string>
     <string name="toolchain_default_auto">Automatic · %1$s</string>
     <string name="toolchain_default_provider_option">%1$s · %2$s</string>
@@ -29,7 +29,7 @@
     <string name="toolchain_clangd_llvm_unavailable">Install an LLVM package that includes clangd first</string>
     <string name="toolchain_clangd_llvm_info">clangd from the default LLVM package serves completion, diagnostics and navigation in C/C++ files. An NDK is still needed: it provides the Android headers and the compiler that compile_commands.json names.</string>
     <string name="toolchain_terminal_tools">Use in the terminal</string>
-    <string name="toolchain_terminal_tools_on">Available in Termux and Linux terminals</string>
+    <string name="toolchain_terminal_tools_on">Available in the terminal</string>
     <string name="toolchain_terminal_tools_off">Not added to the terminal</string>
     <string name="toolchain_terminal_tools_info">The default Build-Tools, platform-tools, CMake and LLVM are appended to PATH (tools installed in the environment itself still come first), and ANDROID_HOME / ANDROID_SDK_ROOT / ANDROID_NDK_HOME are set when empty. Linux distributions see the SDK at %1$s.\n\nThe system shell is not supported: since Android 10 apps cannot run programs from their data directory directly, these tools run through uProot / PRoot.</string>
     <string name="toolchain_cmake4_hint">CMake 4 rejects projects whose cmake_minimum_required is below 3.5; AIDE+ adds -DCMAKE_POLICY_VERSION_MINIMUM=3.5 for them.</string>

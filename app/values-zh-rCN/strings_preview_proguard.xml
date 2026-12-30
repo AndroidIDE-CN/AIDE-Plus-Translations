@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ppro_title">混淆规则</string>
+    <string name="ppro_empty">还没有规则</string>
+    <string name="ppro_empty_hint">点上方的“新增规则”，从常用的写法开始。</string>
+    <string name="ppro_error">第 %1$d 行写错了，点这里去源代码里改。</string>
+    <string name="ppro_add">新增规则</string>
+    <string name="ppro_edit">修改规则</string>
+    <string name="ppro_delete">删除规则</string>
+    <string name="ppro_kind">做什么</string>
+    <string name="ppro_class">类</string>
+    <string name="ppro_value">内容</string>
+    <string name="ppro_members">成员，一行一个</string>
+    <string name="ppro_allow_rename">允许改名</string>
+    <string name="ppro_allow_remove">没用到时允许删除</string>
+    <string name="ppro_wrong">这里不能写成这样。</string>
+    <string name="ppro_wrong_class">要写 class、interface 或 enum，后面是名字。</string>
+    <string name="ppro_group_keep">保留</string>
+    <string name="ppro_group_assume">假定</string>
+    <string name="ppro_group_warning">警告</string>
+    <string name="ppro_group_attribute">属性</string>
+    <string name="ppro_group_option">选项</string>
+    <string name="ppro_keep">保留类和成员</string>
+    <string name="ppro_keep_members">只保留成员</string>
+    <string name="ppro_keep_with_members">保留有这些成员的类</string>
+    <string name="ppro_keep_names">用到时保留名字</string>
+    <string name="ppro_keep_member_names">用到时保留成员的名字</string>
+    <string name="ppro_keep_with_member_names">用到时保留有这些成员的类的名字</string>
+    <string name="ppro_remove_calls">去掉这些调用</string>
+    <string name="ppro_dontwarn">不显示警告</string>
+    <string name="ppro_dontnote">不显示提示</string>
+    <string name="ppro_keep_attributes">保留属性</string>
+    <string name="ppro_dontobfuscate">全部不改名</string>
+    <string name="ppro_dontshrink">不删除没用到的代码</string>
+    <string name="ppro_dontoptimize">不优化</string>
+    <string name="ppro_template_class">保留一个类</string>
+    <string name="ppro_template_package">保留一个包</string>
+    <string name="ppro_template_members">保留类的字段</string>
+    <string name="ppro_template_annotated">保留标了 @Keep 的类</string>
+    <string name="ppro_template_native">保留 native 方法的名字</string>
+    <string name="ppro_template_enum">保留枚举的取值</string>
+    <string name="ppro_template_parcelable">保留 Parcelable 的 CREATOR</string>
+    <string name="ppro_template_javascript">保留给 JavaScript 调用的方法</string>
+    <string name="ppro_template_remove_log">去掉 Log.v 和 Log.d</string>
+    <string name="ppro_template_line_numbers">崩溃堆栈里保留行号</string>
+    <string name="ppro_template_annotations">保留注解和泛型信息</string>
+    <string name="ppro_template_dontwarn">不显示某个包的警告</string>
+    <plurals name="ppro_status">
+        <item quantity="other">%d 条规则</item>
+    </plurals>
+</resources>

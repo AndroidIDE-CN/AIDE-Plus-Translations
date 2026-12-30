@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="goto_title">Gehe zu</string>
-    <string name="goto_hint">Klassen, Dateien, Symbole, Aktionen…</string>
+    <string name="goto_menu">Suchen und springen</string>
+    <string name="goto_hint">Klassen, Dateien, Aktionen, Einstellungen…</string>
     <string name="goto_tab_all">Alle</string>
     <string name="goto_tab_classes">Klassen</string>
     <string name="goto_tab_files">Dateien</string>
     <string name="goto_tab_symbols">Symbole</string>
     <string name="goto_tab_actions">Aktionen</string>
+    <string name="goto_tab_settings">Einstellungen</string>
     <string name="goto_section_open_files">Geöffnete Dateien</string>
     <string name="goto_show_all">Alle (%1$d)</string>
     <string name="goto_line">Gehe zu Zeile %1$d</string>

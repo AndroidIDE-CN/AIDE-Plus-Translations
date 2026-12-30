@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="course_samples_download_message">Os projetos de exemplo não vêm com o aplicativo. Baixe o arquivo de exemplos uma vez (%1$s) e todos passam a abrir sem conexão. As lições e a verificação do código funcionam sem ele.</string>
+    <string name="course_samples_download">Baixar</string>
+    <string name="course_samples_choose_file">Escolher arquivo</string>
+    <string name="course_samples_downloading">Baixando os exemplos</string>
+    <string name="course_samples_importing">Verificando o arquivo</string>
+    <string name="course_samples_mismatch">Este arquivo não é o arquivo de exemplos ou está danificado. Baixe-o novamente.</string>
+</resources>

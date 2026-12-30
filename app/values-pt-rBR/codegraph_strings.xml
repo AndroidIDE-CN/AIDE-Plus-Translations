@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="codegraph_rebuild_confirm">O índice atual é excluído e criado de novo desde o início.</string>
+    <string name="codegraph_delete">Excluir índice</string>
+    <string name="codegraph_delete_confirm">Excluir o índice de %1$s? Os arquivos do projeto não são afetados.</string>
+    <string name="codegraph_state_none_files">Ainda sem índice · arquivos de código: %1$s</string>
+    <string name="codegraph_state_ready">Arquivos: %1$s · Símbolos: %2$s · %3$s</string>
+    <string name="codegraph_state_deleting">Excluindo…</string>
+    <string name="codegraph_phase_scanning">Procurando arquivos…</string>
+    <string name="codegraph_risky">Este projeto tem muitos arquivos de código (%1$s) e o dispositivo tem pouca memória. A criação demora minutos e o sistema pode terminá-la ou fechar outros aplicativos.</string>
+    <string name="codegraph_auto_sync_summary">Atualizar o índice quando há arquivos do projeto alterados</string>
+    <string name="codegraph_clean">Excluir índices de projetos inexistentes</string>
+    <string name="codegraph_clear">Excluir todos os índices</string>
+    <string name="codegraph_clear_confirm">Excluir os índices de todos os projetos? Os arquivos dos projetos não são afetados.</string>
+    <string name="codegraph_offer_message">Com um índice CodeGraph deste projeto (arquivos de código: %1$s), o assistente de IA encontra código em menos passos e usa menos tokens. A criação decorre em segundo plano e pode demorar alguns minutos.</string>
+</resources>

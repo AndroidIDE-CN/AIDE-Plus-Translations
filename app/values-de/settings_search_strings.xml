@@ -19,8 +19,8 @@
     <string name="settings_page_warnings_summary">Welche Warnungen im Editor und im Problembrowser erscheinen</string>
     <string name="settings_page_decompile">Dekompilieren</string>
     <string name="settings_page_decompile_summary">Dekompilierer und Optionen zum Lesen von Klassen</string>
-    <string name="settings_page_format">Formatierung und Einrückung</string>
-    <string name="settings_page_format_summary">Einrückungsbreite je Sprache, Java-Importe und Eclipse-Formatierer</string>
+    <string name="settings_page_format">Formatierung und Codestil</string>
+    <string name="settings_page_format_summary">Einrückungsbreite, Formatierer und Codestil für Java, Kotlin und JavaScript</string>
     <string name="settings_page_style_java">Java-Codestil</string>
     <string name="settings_page_style_java_summary">Einrückung, Zeilenumbrüche und Abstände des eingebauten Formatierers</string>
     <string name="settings_page_style_kotlin">Kotlin-Codestil</string>
@@ -53,7 +53,7 @@
     </plurals>
     <string name="settings_about_legal">Rechtliches</string>
     <string name="settings_about_legal_summary">Lizenzen und Nutzungsbedingungen</string>
-    <string name="settings_configure_code_style_summary">Ausführliche Formatierer-Optionen für Java, Kotlin und JavaScript</string>
+    <string name="settings_group_code_style">Codestil</string>
     <string name="settings_share_logs_summary">Absturz- und Laufzeitprotokolle als ZIP-Datei packen und mit einer anderen App senden</string>
     <string name="settings_project_license_summary">Aus den Lizenzvorlagen von GitHub eine LICENSE-Datei im aktuellen Projekt erstellen</string>
     <string name="settings_section_ui">Oberfläche</string>

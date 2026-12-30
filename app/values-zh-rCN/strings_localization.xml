@@ -61,8 +61,6 @@
     <string name="l10n_main_options_menu_title_b923b26d">查看日志</string>
     <string name="l10n_main_options_menu_title_4d4c692b">注入日志</string>
     <string name="l10n_main_options_menu_title_0247fc6b">悬浮 Logcat</string>
-    <string name="l10n_preferences_application_summary_00d4e82f">系统是夜间模式时将跟随系统</string>
-    <string name="l10n_preferences_application_title_92bb67da">主题跟随系统</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_1186e381">设置界面</string>
     <string name="l10n_preferences_setting_zeroaicy_title_a70a1513">窗口</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_459ad96a">MainActivity重启生效</string>
@@ -175,7 +173,7 @@
     <string name="l10n_preferences_setting_zeroaicy_title_122b2e7a">配置时间格式</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_a952a176">不稳定的功能</string>
     <string name="l10n_preferences_setting_zeroaicy_title_4ae2c4c7">实验室</string>
-    <string name="l10n_preferences_setting_zeroaicy_summary_5a133019">关闭时使用 aapt1；aapt1 下个版本移除，请改用 aapt2。aapt2 不支持 apktool 反编译项目，需要特殊 aapt2</string>
+    <string name="l10n_preferences_setting_zeroaicy_summary_5a133019">关闭时使用 aapt1；aapt1 已过时，以后会移除，请改用 aapt2。aapt2 不支持 apktool 反编译项目，需要特殊 aapt2</string>
     <string name="l10n_preferences_setting_zeroaicy_title_547903aa">启用aapt2</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_627e2516">已弃用，请在build.gradle中配置如下，在android{}中添加 buildFeatures{\n\tviewBinding true\n}</string>
     <string name="l10n_preferences_setting_zeroaicy_title_4f3b33e4">启用ViewBinding</string>
@@ -189,7 +187,7 @@
     <string name="l10n_preferences_setting_zeroaicy_summary_87335dd4">用于增加AIDE+运行时的内存大小(Android11以上)，异常请关闭</string>
     <string name="l10n_preferences_setting_zeroaicy_title_0c658967">AIDE+运行内存扩容</string>
     <string name="l10n_preferences_setting_zeroaicy_title_d8d6c0a5">编译器实现</string>
-    <string name="l10n_preferences_setting_zeroaicy_summary_c1e601c5">用 Eclipse 编译器分析和编译 Java；关闭时使用内置的分析器与编译器（支持 Java 8～22 的语法）。重启生效</string>
+    <string name="l10n_preferences_setting_zeroaicy_summary_c1e601c5">用 Eclipse 编译器分析和编译 Java；关闭时使用内置的分析器与编译器（支持 Java 8～22 的语法），Java 25 的模块导入等新语法需要开启。重启生效</string>
     <string name="l10n_preferences_setting_zeroaicy_title_309d0486">启用Eclipse Compiler For Java[ecj]</string>
     <string name="l10n_preferences_setting_zeroaicy_summary_f86caac7">[重启生效] 成员补全（.后）由 ecj 推断类型，支持 lambda 参数、var、泛型链式调用；ecj 分析不了时用原有补全，其余补全不变；需开启 ECJ</string>
     <string name="l10n_preferences_setting_zeroaicy_title_5239028d">启用 JDT 成员补全</string>
@@ -1249,7 +1247,6 @@
     <string name="l10n_errorbrowser_f0942f5a">复制问题或查看当前构建</string>
     <string name="l10n_errorbrowser_fac5d860">问题与当前构建</string>
     <string name="l10n_errorbrowser_0be64f75">当前分类没有可复制内容</string>
-    <string name="l10n_errorbrowser_d7a0f584">已复制\u0020</string>
     <string name="l10n_errorbrowser_038075f9">信息已复制到剪切板</string>
     <string name="l10n_buildservice_5b0cdac1">已停止构建</string>
     <string name="l10n_buildservice_5a499533">构建错误</string>

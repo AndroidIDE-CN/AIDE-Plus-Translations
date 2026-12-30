@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_page_backup">Backup e restauração</string>
+    <string name="settings_page_backup_summary">Exportar definições, atalhos, snippets e configuração de IA</string>
+    <string name="settings_backup_category_file">Ficheiro de backup</string>
+    <string name="settings_backup_category_privacy">Privacidade</string>
+    <string name="settings_backup_export">Exportar definições</string>
+    <string name="settings_backup_export_summary">Guardar num ficheiro, para reinstalar ou mudar de dispositivo</string>
+    <string name="settings_backup_restore">Restaurar de um ficheiro</string>
+    <string name="settings_backup_restore_summary">As definições atuais são guardadas para poder anular</string>
+    <string name="settings_backup_undo">Anular o último restauro</string>
+    <string name="settings_backup_undo_summary">Voltar às definições anteriores</string>
+    <string name="settings_backup_undo_message">As definições alteradas desde então também serão substituídas. Os perfis de IA e servidores MCP adicionados são mantidos.</string>
+    <string name="settings_backup_undo_action">Anular</string>
+    <string name="settings_backup_excluded">O que não é exportado</string>
+    <string name="settings_backup_excluded_summary">Chaves, tokens e palavras-passe de assinatura</string>
+    <string name="settings_backup_excluded_message">• Chaves de API, cabeçalhos, tokens de acesso e palavras-passe Git guardadas\n• Keystore e palavras-passe de assinatura\n• Permissões de root, instalação, controlo do dispositivo e acesso MCP, e aprovações de ferramentas de IA\n• Variáveis e comandos de compilação no terminal\n• Projetos, plugins, toolchains, ambientes de terminal e conversas de IA\n\nO ficheiro contém o seu nome e email do Git. Noutro dispositivo, terá de introduzir as chaves novamente.</string>
+    <string name="settings_backup_section_settings">Definições do editor, linguagens e compilação</string>
+    <string name="settings_backup_section_appearance">Tema e cores de realce</string>
+    <string name="settings_backup_section_keys">Atalhos, teclas rápidas e barra de ferramentas</string>
+    <string name="settings_backup_section_snippets">Snippets de código</string>
+    <string name="settings_backup_section_ai">IA e tradução</string>
+    <string name="settings_backup_export_action">Exportar</string>
+    <string name="settings_backup_restore_action">Restaurar</string>
+    <string name="settings_backup_exported">Definições exportadas</string>
+    <string name="settings_backup_exported_partly">Exportado, exceto: %1$s</string>
+    <string name="settings_backup_export_failed">Não foi possível escrever o ficheiro de backup</string>
+    <string name="settings_backup_invalid">Isto não é um backup de definições do AIDE+ ou o ficheiro está danificado. Nada foi alterado.</string>
+    <string name="settings_backup_newer">Este backup foi criado por uma versão mais recente do AIDE+. Atualize a aplicação primeiro.</string>
+    <string name="settings_backup_restore_failed">Não foi possível guardar as definições atuais, por isso nada foi alterado.</string>
+    <string name="settings_backup_undo_failed">Não foi possível ler as definições anteriores.</string>
+    <string name="settings_backup_result_restored">Restaurado: %1$s</string>
+    <string name="settings_backup_result_failed">Não restaurado: %1$s</string>
+    <string name="settings_backup_result_skipped">Itens não aplicáveis a este dispositivo, ignorados: %1$d</string>
+    <string name="settings_backup_result_credentials">Introduza novamente as chaves dos serviços de IA, tradução ou MCP.</string>
+    <string name="settings_backup_result_undo_profile">Se anular este restauro, selecione depois o perfil de IA “%1$s” para voltar a usar a chave anterior.</string>
+    <string name="settings_backup_result_restart">Algumas definições só têm efeito após reiniciar o AIDE+.</string>
+    <string name="settings_backup_kept_profile">Antes do restauro</string>
+</resources>

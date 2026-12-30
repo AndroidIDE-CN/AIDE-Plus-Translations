@@ -20,4 +20,10 @@
     <string name="background_agent_waiting_title">Der KI-Assistent braucht dich</string>
     <string name="background_agent_done_title">KI-Assistent ist fertig</string>
     <string name="background_agent_failed_title">KI-Assistent mit Fehler beendet</string>
+    <string name="background_install_title">AIDE+ bleibt offen, während du die App installierst und testest</string>
+    <string name="background_stop_install">Nicht mehr offen halten</string>
+    <string name="background_clone_title">%1$s wird geklont</string>
+    <string name="background_clone_done">Klonen abgeschlossen: %1$s</string>
+    <string name="background_clone_failed">Klonen fehlgeschlagen: %1$s</string>
+    <string name="background_stop_clone">Klonen stoppen</string>
 </resources>

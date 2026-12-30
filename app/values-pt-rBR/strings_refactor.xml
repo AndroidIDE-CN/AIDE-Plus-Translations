@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="rf_msg_method_kotlin">Este método é declarado em Kotlin. Altere a assinatura no arquivo Kotlin.</string>
+    <string name="rf_msg_class_kotlin">Esta classe é declarada em Kotlin. Mova-a no arquivo Kotlin.</string>
+    <string name="rf_msg_resource_file_name">Os nomes de recursos em arquivo só podem conter letras minúsculas, algarismos e sublinhados.</string>
+    <string name="rf_msg_application_id">O applicationId não está definido, então ele muda junto com o namespace.</string>
+    <string name="rf_msg_database_name">O banco de dados também usa este nome, então os apps instalados precisam de uma migração.</string>
+    <string name="rf_tasks_search_hint">Pesquisar texto ou nome de arquivo</string>
+    <string name="rf_tasks_empty">Nenhum comentário com %1$s nos arquivos analisados.</string>
+</resources>

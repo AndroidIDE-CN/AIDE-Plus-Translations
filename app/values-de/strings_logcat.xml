@@ -62,9 +62,21 @@
         <item quantity="one">%1$d Zeile kopiert</item>
         <item quantity="other">%1$d Zeilen kopiert</item>
     </plurals>
-    <!-- 工具菜单“注入日志”：改由 ADRT 送回日志，旧版加进工程的 liblog 可以移除 -->
+    <!-- Menü „Protokoll einfügen“: fügt das Protokollwerkzeug (liblog) hinzu oder sendet das Protokoll über ADRT -->
+    <string name="project_logging_inject">Protokollwerkzeug zum Projekt hinzufügen</string>
+    <string name="project_logging_inject_summary">Für Apps, die du weitergibst: Die App zeichnet ihr Protokoll selbst auf, und Nutzer können es als Datei teilen. Gilt für Debug- und Release-Builds.</string>
+    <string name="project_logging_update">Protokollwerkzeug im Projekt aktualisieren</string>
+    <string name="project_logging_update_summary">Das Modul liblog in diesem Projekt ist veraltet oder unvollständig. Von dir geänderte Dateien bleiben erhalten.</string>
+    <string name="project_logging_current">Das Protokollwerkzeug ist bereits im Projekt</string>
+    <string name="project_logging_current_summary">Tippen, um zu sehen, wie Nutzer das Protokoll teilen.</string>
+    <string name="project_logging_occupied">Dieses Projekt hat bereits ein eigenes Modul namens liblog. Das Protokollwerkzeug kann nicht hinzugefügt werden.</string>
+    <string name="project_logging_unsupported">Das Protokollwerkzeug lässt sich nur einem Android-Modul eines Gradle-Projekts hinzufügen (settings.gradle und build.gradle mit android-Block).</string>
+    <string name="project_logging_inject_message">Wird hinzugefügt oder geändert:\n%1$s\n\nDie App zeichnet danach Protokoll und Abstürze auf dem Gerät auf. Es wird nichts gesendet, bis der Nutzer die Datei selbst teilt. Du kannst es hier jederzeit entfernen.</string>
+    <string name="project_logging_usage">Baue und starte die App neu. Nutzer können das Protokoll so als Textdatei teilen:\n\n• Nach einem Absturz auf der Absturzseite auf „Share log file“ tippen.\n• App-Symbol lange drücken und „Share log“ wählen (ab Android 7.1).\n• Über eine eigene Schaltfläche: io.github.zeroaicy.util.Log.share(context)</string>
+    <string name="project_logging_update_kept">Diese Dateien hast du geändert, sie wurden nicht aktualisiert:\n%1$s</string>
+    <string name="project_logging_inject_failed">Das Protokollwerkzeug konnte nicht hinzugefügt werden: %1$s</string>
     <string name="project_logging_message">Aus AIDE+ gestartete Debug-Builds senden ihr Protokoll über ADRT an LogCat. Dem Projekt wird nichts hinzugefügt, Release-Builds bleiben unberührt. Nach dem Einschalten neu bauen und starten.</string>
-    <string name="project_logging_old">Dieses Projekt enthält noch das Modul liblog, das eine frühere Version dieses Befehls hinzugefügt hat. Es funktioniert weiterhin und kann entfernt werden.</string>
+    <string name="project_logging_old">Entfernt das Modul liblog und die Verweise darauf. Von dir geänderte oder hinzugefügte Dateien bleiben erhalten.</string>
     <string name="project_logging_enable">Einschalten und LogCat öffnen</string>
     <string name="project_logging_open">LogCat öffnen</string>
     <string name="project_logging_remove">liblog entfernen</string>

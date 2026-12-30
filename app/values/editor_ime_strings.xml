@@ -2,4 +2,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="editor_ime_text_access_title">Share text and selection with the keyboard</string>
     <string name="editor_ime_text_access_summary">Lets keyboards move the cursor, select text and use their select all / cut / copy / paste buttons. Turn off if a keyboard misbehaves in the editor.</string>
+    <string name="editor_ime_no_suggestions_title">Turn off keyboard suggestions and autocorrect</string>
+    <string name="editor_ime_no_suggestions_summary">Turn on if letters are repeated or words change while you type code. Some keyboards then switch to a secure or Latin-only layout in the editor, without Chinese input or a clipboard.</string>
 </resources>

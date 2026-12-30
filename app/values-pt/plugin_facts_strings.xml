@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pf_type">Tipo</string>
+    <string name="pf_state">Estado</string>
+    <string name="pf_needs">Ferramentas usadas</string>
+    <string name="pf_kind_java">Código Java / Kotlin</string>
+    <string name="pf_kind_lua">Script Lua</string>
+    <string name="pf_kind_declarative">Somente declarações, sem código</string>
+    <string name="pf_kind_file_icons">Ícones de arquivos: %1$s</string>
+    <string name="pf_state_disabled">Desativado</string>
+    <string name="pf_state_not_loaded">Ativado, mas não carregado</string>
+    <string name="pf_state_loaded">Carregado</string>
+    <string name="pf_state_isolated">Em execução no processo separado de plugins</string>
+    <string name="pf_state_in_app">Em execução no processo do aplicativo</string>
+    <string name="pf_origin_different">Diferente do pacote da mesma versão (%1$s) no repositório</string>
+    <string name="pf_origin_other_version">O repositório agora tem a versão %1$s; não é possível verificar este pacote</string>
+    <string name="pf_origin_unlisted">Não consta no repositório de plugins</string>
+    <string name="pf_origin_unknown">Ainda não verificado com o repositório de plugins</string>
+    <string name="pf_downgrade">%1$s → %2$s (versão anterior)</string>
+    <string name="pf_reinstall">%1$s (reinstalação)</string>
+    <string name="pf_server_files">Arquivos compatíveis: %1$s</string>
+    <string name="pf_course_packs">Pacotes de cursos: %1$d</string>
+    <string name="pf_provides_in_code">Os recursos registrados por código aparecem depois que o plugin é instalado e está em execução.</string>
+    <string name="pf_notes_of">Novidades da versão %1$s</string>
+</resources>

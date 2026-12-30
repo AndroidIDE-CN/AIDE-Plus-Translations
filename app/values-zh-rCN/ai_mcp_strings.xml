@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="ai_mcp_enable_title">本机 MCP 服务</string>
-    <string name="ai_mcp_enable_summary">在 127.0.0.1 上提供 MCP，供 Termux 中的 Claude Code、Codex 等 AI 客户端查看当前项目、读取文件、获取 AIDE+ 的代码错误</string>
+    <string name="ai_mcp_enable_summary">在 127.0.0.1 上提供 MCP，供终端里的 Claude Code、Codex 等 AI 客户端查看当前项目、读取文件、获取 AIDE+ 的代码错误</string>
     <string name="ai_mcp_writes_title">允许修改文件</string>
     <string name="ai_mcp_writes_summary">允许 MCP 客户端调用 edit_file、write_file 修改项目文件</string>
     <string name="ai_mcp_port_title">端口</string>

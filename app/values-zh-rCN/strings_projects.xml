@@ -2,6 +2,7 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="pj_details">详情</string>
     <string name="pj_info_path">路径</string>
+    <string name="pj_info_name">构建脚本里的项目名</string>
     <string name="pj_info_modules">模块</string>
     <string name="pj_info_package">包名</string>
     <string name="pj_info_modified">最近修改</string>
@@ -55,5 +56,8 @@
     </plurals>
     <plurals name="pj_remove_missing_message">
         <item quantity="other">从列表移除 %d 个目录已不存在的项目？不会删除文件。</item>
+    </plurals>
+    <plurals name="pj_share_unsaved">
+        <item quantity="other">还有 %1$d 个文件的修改没有保存，不会打包进去。要带上它们，请先打开项目并保存。</item>
     </plurals>
 </resources>

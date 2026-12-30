@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="dock_large_screen_title">Seitenleisten auf großen Bildschirmen anheften</string>
+    <string name="dock_large_screen_summary">Auf Tablets, Foldables und in breiten Fenstern stehen Dateien, KI-Assistent und die Leisten des Layout-Designers neben dem Inhalt statt in Schubladen. Die Breite lässt sich am Rand ziehen. Ausschalten bringt die Schubladen zurück.</string>
+</resources>

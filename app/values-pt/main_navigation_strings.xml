@@ -2,8 +2,14 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="main_no_handler_for_type">Nenhuma app consegue abrir ficheiros do tipo %1$s</string>
     <string name="main_open_files_title">Ficheiros abertos</string>
-    <string name="main_close_files_action">Fechar ficheiros…</string>
-    <string name="main_close_files_title">Fechar ficheiros</string>
+    <string name="main_open_files_menu">Ficheiros abertos…</string>
+    <string name="main_open_files_search">Procurar por nome ou pasta</string>
+    <string name="main_open_files_close">Fechar %1$s</string>
+    <string name="main_open_files_close_others">Fechar todos os outros ficheiros sem alterações por guardar</string>
+    <string name="main_open_files_closed">Fechados recentemente</string>
+    <string name="main_open_files_unsaved">Não guardado</string>
+    <string name="main_open_files_errors">Erros: %1$d</string>
+    <string name="main_open_files_no_match">Nenhum ficheiro corresponde</string>
     <string name="open_file_conflict_title">Arquivo alterado fora do editor</string>
     <string name="open_file_conflict_message">Estes arquivos foram alterados fora do editor, e você também tem alterações não salvas neles:\n\n%1$s\n\nSe mantiver as suas alterações, o próximo salvamento substitui a versão no disco. Se carregar a versão do disco, desfazer recupera as suas alterações.</string>
     <string name="open_file_conflict_reload">Carregar do disco</string>

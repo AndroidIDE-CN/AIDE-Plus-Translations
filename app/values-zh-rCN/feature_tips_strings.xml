@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="feature_tips_title">使用技巧</string>
+    <string name="feature_tips_summary">不容易发现的手势和快捷操作</string>
+    <string name="feature_tips_enabled">显示功能提示</string>
+    <string name="feature_tips_enabled_summary">第一次用到某个功能时，简短提示一次</string>
+    <string name="feature_tips_all">全部技巧</string>
+    <string name="feature_tips_again">全部重新提示</string>
+    <string name="feature_tips_again_done">之后用到这些功能时会再提示一次</string>
+    <string name="feature_tips_got_it">知道了</string>
+    <string name="feature_tips_turn_off">不再提示</string>
+    <string name="feature_tips_turned_off">已关闭提示。想看时到 设置 › 关于 › 使用技巧。</string>
+    <string name="feature_tip_quick_bar_title">快捷工具栏可以自己排</string>
+    <string name="feature_tip_quick_bar_text">点工具栏右边的滑杆图标，选择放哪些操作、怎么排序。需要更多空间时，点旁边的箭头收起。</string>
+    <string name="feature_tip_build_panel_title">长按运行，打开构建面板</string>
+    <string name="feature_tip_build_panel_text">点按直接运行；长按打开构建面板，里面有 Gradle 任务、自定义命令和插件动作。</string>
+    <string name="feature_tip_preview_title">边写边看预览</string>
+    <string name="feature_tip_preview_text">点眼睛看预览，点尖括号回到代码。布局、Compose、Markdown、HTML 等文件都可以；大屏上还能左右分屏。</string>
+    <string name="feature_tip_arrow_slide_title">滑动手指移动光标</string>
+    <string name="feature_tip_arrow_slide_text">按住符号栏的方向键，再滑动手指，光标就像用触摸板一样跟着走。要选整行，按住行号，再上下拖。</string>
+    <string name="feature_tip_files_title">文件列表的更多操作</string>
+    <string name="feature_tip_files_text">长按文件有更多操作。点路径里的任意一级可以直接跳过去；右上角菜单里的“跳转项目根目录”能一步回到当前模块。</string>
+    <string name="feature_tip_terminal_title">终端会话可以这样管理</string>
+    <string name="feature_tip_terminal_text">点 + 旁边的小箭头，可以选择新会话用哪个环境。双击标签改名，按住标签拖动可以排序。</string>
+    <string name="feature_tip_ai_handle_title">AI 按钮挡住代码了？</string>
+    <string name="feature_tip_ai_handle_text">上下拖动可以把它挪开。也可以在 设置 › AI 助手 里隐藏它，之后从菜单打开助手。</string>
+</resources>

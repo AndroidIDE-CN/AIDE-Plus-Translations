@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cp_title">Projekt kopieren</string>
+    <string name="cp_start">Kopieren</string>
+    <string name="cp_reading">Projekt wird gelesen…</string>
+    <string name="cp_copying">Projekt wird kopiert</string>
+    <string name="cp_name">Neuer Projektname</string>
+    <string name="cp_app_name">App-Name</string>
+    <string name="cp_app_name_copy">%1$s Kopie</string>
+    <string name="cp_app_name_all">Ersetzt den Namen in allen Sprachen.</string>
+    <string name="cp_app_name_empty">Gib einen App-Namen ein.</string>
+    <string name="cp_package">Paketname (applicationId)</string>
+    <string name="cp_package_help">Nur die applicationId ändert sich. Die package-Deklarationen und der namespace im Quellcode bleiben unverändert.</string>
+    <string name="cp_keys">Signaturdateien kopieren</string>
+    <string name="cp_keys_help">Release-Builds benötigen sie. Die Kopie bleibt auf diesem Gerät.</string>
+    <string name="cp_git">Git-Verlauf kopieren (.git)</string>
+    <string name="cp_git_help">Aus: Die Kopie beginnt ohne Commits und ohne Remote. An: Sie verwendet dasselbe Remote wie das Original.</string>
+    <string name="cp_skipped_builds">Ordner, die der Build neu erzeugt, etwa build und .gradle, werden nicht kopiert.</string>
+    <string name="cp_done_title">Projekt kopiert</string>
+    <string name="cp_done">Gespeichert in %1$s. Das Originalprojekt wurde nicht verändert.</string>
+    <string name="cp_close">Schließen</string>
+    <string name="cp_git_linked">Die Git-Daten gehören zu einem Repository außerhalb dieses Projekts (Worktree oder Submodul) und werden daher nicht kopiert.</string>
+    <string name="cp_no_space">Nicht genug Speicherplatz: %1$s benötigt, %2$s frei. Es wurde nichts kopiert.</string>
+    <string name="cp_nested">Die Kopie würde im Projekt selbst liegen.</string>
+    <string name="cp_exists">Ein Ordner mit diesem Namen ist bereits vorhanden.</string>
+    <string name="cp_notes">Bitte beachten</string>
+    <string name="cp_note_label">Der App-Name steht nicht als fester Text im Manifest oder in den String-Ressourcen und wird daher nicht geändert.</string>
+    <string name="cp_note_launcher">Der Launcher-Eintrag hat einen eigenen Namen, „%1$s“, der nicht geändert wird.</string>
+    <string name="cp_note_variant">Diese Build-Varianten haben einen eigenen App-Namen, der nicht geändert wird: %1$s</string>
+    <string name="cp_note_package_source">Der Paketname %1$s ist auch das Paket des Quellcodes, weil dieses Projekt keinen namespace festlegt. Er wird nicht geändert; die Kopie ersetzt bei der Installation die Original-App.</string>
+    <string name="cp_note_package_expression">Die applicationId wird berechnet oder in einem anderen Skript gesetzt und daher nicht geändert. Ändere sie selbst, sonst ersetzt die Kopie bei der Installation die Original-App.</string>
+    <string name="cp_note_other_id">Diese Paketnamen gehören nicht zur Haupt-App und werden nicht geändert: %1$s</string>
+    <string name="cp_note_conflicts">Das Manifest enthält feste Namen, die nur eine installierte App besitzen kann: %1$s. Ändere sie in der Kopie, wenn du beide Apps installieren möchtest.</string>
+    <string name="cp_note_google">%1$s ist für den alten Paketnamen registriert. Builds, die die Datei verwenden, schlagen fehl, bis du den neuen Paketnamen in Firebase hinzufügst und die Datei ersetzt.</string>
+    <string name="cp_note_root_name">rootProject.name im Settings-Skript ist kein fester Text und wird daher nicht geändert.</string>
+    <string name="cp_note_absolute">Diese Dateien enthalten den vollständigen Pfad des Originalprojekts und verweisen weiterhin darauf: %1$s</string>
+    <string name="cp_note_outside">Diese Module liegen außerhalb des Projektordners. Die Kopie teilt sie mit dem Original: %1$s</string>
+    <plurals name="cp_size">
+        <item quantity="one">%1$d Datei, %2$s. Speicherort: %3$s</item>
+        <item quantity="other">%1$d Dateien, %2$s. Speicherort: %3$s</item>
+    </plurals>
+    <plurals name="cp_links">
+        <item quantity="one">%1$d symbolischer Link oder Spezialdatei wird nicht kopiert</item>
+        <item quantity="other">%1$d symbolische Links oder Spezialdateien werden nicht kopiert</item>
+    </plurals>
+    <plurals name="cp_unsaved">
+        <item quantity="one">%1$d Datei hat noch nicht gespeicherte Änderungen. Sie sind auch in der Kopie: Öffne die Datei dort, um weiterzuarbeiten. Weicht eine Datei inzwischen ab, liegen sie in ihrem lokalen Verlauf.</item>
+        <item quantity="other">%1$d Dateien haben noch nicht gespeicherte Änderungen. Sie sind auch in der Kopie: Öffne die Dateien dort, um weiterzuarbeiten. Weicht eine Datei inzwischen ab, liegen sie in ihrem lokalen Verlauf.</item>
+    </plurals>
+</resources>

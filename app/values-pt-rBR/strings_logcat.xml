@@ -64,4 +64,20 @@
     <string name="logcat_exported">%1$d linhas salvas em %2$s</string>
     <string name="logcat_export_failed">Não foi possível salvar o log: %1$s</string>
     <string name="logcat_nothing_to_export">Nenhuma linha corresponde ao filtro</string>
+    <string name="logcat_ui_source_file">Arquivo de registro…</string>
+    <string name="project_logging_inject_summary">Para aplicativos que entrega a outras pessoas: o aplicativo grava o próprio registro e quem o usa pode compartilhá-lo como arquivo. Funciona em debug e release.</string>
+    <string name="project_logging_update">Atualizar a ferramenta de registro do projeto</string>
+    <string name="project_logging_update_summary">O módulo liblog deste projeto é antigo ou está incompleto. Os arquivos que alterou são mantidos.</string>
+    <string name="project_logging_current">A ferramenta de registro já está no projeto</string>
+    <string name="project_logging_current_summary">Toque para ver como os usuários compartilham o registro.</string>
+    <string name="project_logging_occupied">Este projeto já tem um módulo próprio chamado liblog, por isso não é possível adicionar a ferramenta de registro.</string>
+    <string name="project_logging_unsupported">A ferramenta de registro só pode ser adicionada a um módulo Android de um projeto Gradle (settings.gradle e build.gradle com um bloco android).</string>
+    <string name="project_logging_inject_message">Será adicionado ou alterado:\n%1$s\n\nDepois disso, o aplicativo grava o registro e as falhas no dispositivo. Nada é enviado até o usuário compartilhar o arquivo. Pode removê-la aqui a qualquer momento.</string>
+    <string name="project_logging_usage">Compile e execute novamente o aplicativo. Os usuários podem compartilhar o registro como arquivo de texto destas formas:\n\n• Depois de uma falha, tocar em “Share log file” na página da falha.\n• Manter pressionado o ícone do aplicativo e escolher “Share log” (Android 7.1 ou posterior).\n• Em um botão seu: io.github.zeroaicy.util.Log.share(context)</string>
+    <string name="project_logging_update_kept">Estes arquivos foram alterados por você e não foram atualizados:\n%1$s</string>
+    <string name="project_logging_inject_failed">Não foi possível adicionar a ferramenta de registro: %1$s</string>
+    <string name="project_logging_message">As compilações de depuração executadas a partir do AIDE+ enviam o registro para o LogCat através do ADRT. Nada é adicionado ao projeto e as compilações release não são afetadas. Depois de ativar, compile e execute novamente.</string>
+    <string name="project_logging_old">Remove o módulo liblog e as referências a ele. Os arquivos que alterou ou adicionou são mantidos.</string>
+    <string name="project_logging_remove_message">Será reposto ou removido:\n%1$s\n\nOs arquivos que alterou ou adicionou são mantidos.</string>
+    <string name="project_logging_usages">Estes arquivos ainda usam classes do liblog e deixarão de compilar:\n%1$s</string>
 </resources>

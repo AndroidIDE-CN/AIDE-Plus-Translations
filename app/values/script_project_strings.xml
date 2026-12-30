@@ -21,7 +21,7 @@
     <string name="script_project_kind_lua_plugin">AIDE+ plugin (Lua)</string>
     <string name="script_project_runs_plugin">Run packages the plugin and asks whether to import it.</string>
     <string name="script_project_runs">Run runs: %1$s</string>
-    <string name="script_project_tools_hint">Run, Install dependencies and the other project actions run in a terminal environment; switch it with Container in the build panel (Build on the quick toolbar). Install node, dart, flutter, php, python3, go, cargo or lua in that environment first (for example in a Termux or Linux environment).</string>
+    <string name="script_project_tools_hint">Run, Install dependencies and the other project actions run in a terminal environment; switch it with Container in the build panel (Build on the quick toolbar). Install node, dart, flutter, php, python3, go, cargo or lua in that environment first (for example in a Linux environment).</string>
     <string name="script_project_started">Started in the terminal: %1$s</string>
     <string name="script_project_install_started">Installing in the background: %1$s</string>
     <string name="script_project_tool_missing">%1$s was not found in %2$s. Install it there first, or pick another environment under Container in the build panel.</string>
@@ -66,9 +66,9 @@
     <string name="runtime_environment_auto">Automatic (the one that has the needed programs)</string>
     <string name="runtime_none">This project needs no additional programs</string>
     <string name="runtime_plugin_runs">“%1$s” runs this project with the plugin, so the programs below are only needed in the terminal.</string>
-    <string name="runtime_no_environment">The system shell cannot install these programs. Install a Linux or Termux environment first.</string>
+    <string name="runtime_no_environment">The system shell cannot install these programs. Install a Linux environment first.</string>
     <string name="runtime_install_title">Install %1$s</string>
-    <string name="runtime_install_message">These commands will run in “%1$s”:</string>
+    <string name="runtime_install_message">If a download or package source fails, AIDE+ repairs it and tries once more, temporarily through another mirror if needed. These commands will run in “%1$s”:</string>
     <string name="runtime_install_run">Run in terminal</string>
     <string name="runtime_install_started">Installing in the terminal. Run the project again when it has finished.</string>
     <string name="runtime_install_failed">Could not start the installation: %1$s</string>

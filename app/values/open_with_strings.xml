@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ow_open_with">Open with AIDE+</string>
+    <string name="ow_category">Opening files from other apps</string>
+    <string name="ow_any_title">Any file</string>
+    <string name="ow_any_summary">Show AIDE+ under “Open with” and Share for every file; a plugin or built-in viewer is chosen by extension</string>
+    <string name="ow_sqlite_title">SQLite databases</string>
+    <string name="ow_sqlite_summary">.db, .sqlite; appears once the SQLite preview plugin is installed</string>
+    <string name="ow_plist_title">Property lists</string>
+    <string name="ow_plist_summary">.plist; appears once the binary plist preview plugin is installed</string>
+    <string name="ow_java_title">Java archives and classes</string>
+    <string name="ow_java_summary">.jar, .class; appears once the Vineflower plugin is installed</string>
+    <string name="ow_notebook_title">Jupyter notebooks</string>
+    <string name="ow_notebook_summary">.ipynb; appears once the notebook preview plugin is installed</string>
+    <string name="ow_certificate_title">Certificates</string>
+    <string name="ow_certificate_summary">.pem, .crt, .cer, .der, .p7b; needs the certificate preview plugin</string>
+    <string name="ow_pdf_title">PDF documents</string>
+    <string name="ow_pdf_summary">Needs the PDF preview plugin; Android may ask again which app to use by default</string>
+    <string name="ow_media_title">Audio and video</string>
+    <string name="ow_media_summary">Needs the audio and video preview plugin; Android may ask again which app to use by default</string>
+    <string name="ow_missing_title">Open %1$s files</string>
+    <string name="ow_missing_absent">AIDE+ cannot display this file type by itself. The plugin “%1$s” can. Open the file again after installing it.</string>
+    <string name="ow_missing_disabled">The plugin “%1$s” can open this file type, but it is turned off. Open the file again after turning it on.</string>
+    <string name="ow_view">View plugin</string>
+    <string name="ow_enable">Turn on</string>
+    <string name="ow_plugin_opens">Opens files from other apps: %1$s</string>
+</resources>

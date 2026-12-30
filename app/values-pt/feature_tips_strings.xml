@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="feature_tips_title">Dicas</string>
+    <string name="feature_tips_summary">Gestos e atalhos fáceis de passar despercebidos</string>
+    <string name="feature_tips_enabled">Mostrar dicas</string>
+    <string name="feature_tips_enabled_summary">Uma dica curta aparece uma vez, na primeira utilização de cada funcionalidade</string>
+    <string name="feature_tips_all">Todas as dicas</string>
+    <string name="feature_tips_again">Mostrar todas novamente</string>
+    <string name="feature_tips_again_done">As dicas voltam a aparecer à medida que usar cada funcionalidade</string>
+    <string name="feature_tips_got_it">Percebi</string>
+    <string name="feature_tips_turn_off">Desativar dicas</string>
+    <string name="feature_tips_turned_off">As dicas estão desativadas. Pode lê-las em Definições › Sobre › Dicas.</string>
+    <string name="feature_tip_quick_bar_title">Personalize a barra rápida</string>
+    <string name="feature_tip_quick_bar_text">Toque no ícone de controlos da barra para escolher as ações e a ordem. A seta ao lado oculta a barra quando precisar de mais espaço.</string>
+    <string name="feature_tip_build_panel_title">Mantenha premido Executar</string>
+    <string name="feature_tip_build_panel_text">Um toque executa a aplicação. Mantenha premido para abrir o painel de compilação, com tarefas Gradle, comandos próprios e ações de plugins.</string>
+    <string name="feature_tip_preview_title">Pré-visualize enquanto trabalha</string>
+    <string name="feature_tip_preview_text">O olho mostra a pré-visualização e os parênteses angulares voltam ao código. Funciona com layouts, Compose, Markdown, HTML e outros. Em ecrãs grandes, pode ver ambos lado a lado.</string>
+    <string name="feature_tip_arrow_slide_title">Deslizar para mover o cursor</string>
+    <string name="feature_tip_arrow_slide_text">Mantenha premida uma seta da barra de símbolos e deslize o dedo: o cursor acompanha como num touchpad. Para selecionar linhas inteiras, mantenha premido um número de linha e arraste.</string>
+    <string name="feature_tip_files_title">Mais na lista de ficheiros</string>
+    <string name="feature_tip_files_text">Mantenha premido um ficheiro para ver mais ações. Toque numa pasta do caminho para ir até ela. O menu no canto superior direito leva diretamente à pasta raiz do módulo.</string>
+    <string name="feature_tip_terminal_title">Gerir sessões do terminal</string>
+    <string name="feature_tip_terminal_text">A seta pequena junto a + escolhe o ambiente da nova sessão. Toque duas vezes num separador para mudar o nome, ou mantenha premido e arraste para o reordenar.</string>
+    <string name="feature_tip_ai_handle_title">O botão de IA está a tapar o código?</string>
+    <string name="feature_tip_ai_handle_text">Arraste-o para cima ou para baixo. Também pode ocultá-lo em Definições › Assistente de IA e abrir o assistente pelo menu.</string>
+</resources>

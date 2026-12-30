@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="build_steps_busy">另一个构建还在进行，等它结束或先停止它。</string>
+    <string name="build_steps_exit">以退出码 %1$d 结束</string>
+    <string name="build_steps_done">%1$s 已完成</string>
+    <string name="build_steps_failed">%1$s 失败</string>
+    <string name="build_steps_setting_title">分步显示构建</string>
+    <string name="build_steps_setting_summary">Gradle、make、cargo test、Flutter 与插件的构建在构建面板里运行，每一步一行。关闭后改在终端里运行。</string>
+</resources>

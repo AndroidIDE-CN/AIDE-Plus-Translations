@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="run_target_not_in_project">This file isn\'t part of the open project\'s sources, so it can\'t be run</string>
+    <string name="run_target_waiting">Finishing loading the project. The build starts right after</string>
     <string name="run_target_not_ready">The project is still loading. Try again in a moment</string>
     <string name="run_target_downloading">Dependencies are being downloaded. Run again when the download finishes</string>
     <string name="run_target_switch_title">Switch module?</string>

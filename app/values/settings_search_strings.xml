@@ -19,8 +19,8 @@
     <string name="settings_page_warnings_summary">Which warnings show in the editor and the problem browser</string>
     <string name="settings_page_decompile">Decompiler</string>
     <string name="settings_page_decompile_summary">Decompiler engine and class reading options</string>
-    <string name="settings_page_format">Formatting and indentation</string>
-    <string name="settings_page_format_summary">Indentation width per language, Java imports and the Eclipse formatter</string>
+    <string name="settings_page_format">Formatting and code style</string>
+    <string name="settings_page_format_summary">Indentation width, formatters, and code style for Java, Kotlin and JavaScript</string>
     <string name="settings_page_style_java">Java code style</string>
     <string name="settings_page_style_java_summary">Indentation, line break and spacing options of the built-in formatter</string>
     <string name="settings_page_style_kotlin">Kotlin code style</string>
@@ -53,7 +53,7 @@
     </plurals>
     <string name="settings_about_legal">Legal</string>
     <string name="settings_about_legal_summary">Licenses and terms of use</string>
-    <string name="settings_configure_code_style_summary">Detailed formatter options for Java, Kotlin and JavaScript</string>
+    <string name="settings_group_code_style">Code style</string>
     <string name="settings_share_logs_summary">Pack the crash and run logs into a zip file and send it with another app</string>
     <string name="settings_project_license_summary">Create a LICENSE file in the current project from GitHub\'s license templates</string>
     <string name="settings_section_ui">Interface</string>

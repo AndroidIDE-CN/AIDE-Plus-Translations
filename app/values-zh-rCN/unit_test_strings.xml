@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="unit_test_menu">运行单元测试</string>
+    <string name="unit_test_run_failed">只重新运行没通过的</string>
     <string name="unit_test_console_title">单元测试</string>
     <string name="unit_test_none">项目里没有单元测试（src/test/java 或 src/test/kotlin）</string>
     <string name="unit_test_scope_title">运行哪些测试？</string>

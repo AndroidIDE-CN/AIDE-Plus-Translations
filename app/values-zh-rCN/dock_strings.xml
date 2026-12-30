@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="dock_large_screen_title">大屏幕上固定显示侧栏</string>
+    <string name="dock_large_screen_summary">平板、折叠屏等宽窗口上，文件等面板、AI 助手和布局设计器两侧的栏直接排在内容旁边，不用再侧滑打开；拖动边缘可调宽度。关闭后恢复侧滑抽屉</string>
+</resources>

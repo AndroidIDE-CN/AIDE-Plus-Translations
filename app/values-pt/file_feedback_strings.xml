@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="editor_file_save_failed">Não foi possível guardar %1$s</string>
+    <string name="editor_file_load_failed">Não foi possível abrir %1$s</string>
+    <string name="export_apk_output_file">Ficheiro APK de saída</string>
+    <plurals name="problems_copied">
+        <item quantity="one">%1$d problema copiado</item>
+        <item quantity="many">%1$d problemas copiados</item>
+        <item quantity="other">%1$d problemas copiados</item>
+    </plurals>
+    <string name="search_results_empty">Nenhum resultado de pesquisa</string>
+</resources>

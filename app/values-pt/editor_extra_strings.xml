@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="editor_paste_recent">Colar cópia recente…</string>
+    <string name="editor_paste_recent_empty">Nada foi copiado no editor ainda. O texto copiado ou recortado nele aparece aqui até o app ser fechado.</string>
+    <string name="editor_paste_recent_blank">(em branco)</string>
+    <string name="editor_toggle_case">Alternar maiúsculas/minúsculas</string>
+    <string name="editor_complete_line">Completar esta linha</string>
+    <string name="editor_new_line_below">Nova linha abaixo</string>
+    <string name="editor_next_same_word">Próxima palavra igual</string>
+    <string name="editor_previous_same_word">Palavra igual anterior</string>
+    <string name="editor_last_edit">Ir para a última edição</string>
+    <string name="editor_previous_file">Voltar ao arquivo anterior</string>
+    <string name="editor_last_edit_none">Nenhuma edição anterior</string>
+    <string name="editor_previous_file_none">Nenhum outro arquivo aberto</string>
+    <string name="editor_lines">Linhas</string>
+    <string name="editor_join_lines">Juntar linhas</string>
+    <string name="editor_sort_lines">Ordenar linhas</string>
+    <string name="editor_sort_lines_select">Selecione pelo menos duas linhas para ordenar</string>
+    <string name="editor_shrink_selection">Reduzir seleção</string>
+    <string name="editor_shrink_selection_none">Não há uma seleção menor para repor</string>
+    <string name="editor_reopen_closed">Reabrir arquivo fechado</string>
+    <string name="editor_reopen_none">Nenhum arquivo fechado recentemente</string>
+    <string name="same_words_command">Editar palavras iguais juntas</string>
+    <string name="same_words_started">Editando %1$d lugares juntos. Mova o cursor para parar.</string>
+    <string name="same_words_only_one">Aparece só uma vez neste arquivo</string>
+    <string name="same_words_no_word">Coloque o cursor em uma palavra ou selecione texto em uma linha</string>
+    <string name="same_words_too_many">Lugares demais para editar juntos. Use Substituir.</string>
+    <string name="compare_command">Comparar…</string>
+    <string name="compare_title">Comparação</string>
+    <string name="compare_with">Comparar %1$s com</string>
+    <string name="compare_with_current">Comparar com o arquivo em edição</string>
+    <string name="compare_clipboard">Área de transferência</string>
+    <string name="compare_selection">%1$s (seleção)</string>
+    <string name="compare_clipboard_empty">Não há texto na área de transferência</string>
+    <string name="compare_too_large">Grande demais para comparar</string>
+    <string name="compare_not_text">Este arquivo não é texto ou não pode ser lido</string>
+    <plurals name="editor_paste_recent_lines">
+        <item quantity="one">%d linha</item>
+        <item quantity="many">%d linhas</item>
+        <item quantity="other">%d linhas</item>
+    </plurals>
+</resources>

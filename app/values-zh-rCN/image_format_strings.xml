@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="image_format_title">图片后缀与内容不符</string>
+    <string name="image_format_mismatch">内容是 %1$s，后缀却是 .%2$s</string>
+    <string name="image_format_message">%1$s 的内容其实是 %2$s 图片，后缀却是 .%3$s。</string>
+    <string name="image_format_rename">改为 .%1$s</string>
+    <string name="image_format_rename_note">改后缀：重命名为 %1$s，图片内容不变。代码或网页里写了完整文件名的地方需要跟着改。</string>
+    <string name="image_format_convert">转换为 %1$s</string>
+    <string name="image_format_convert_note">转换：文件名不变，把图片重新编码成 %1$s，替换原文件。</string>
+    <string name="image_format_first_frame">动图只保留第一帧。</string>
+    <string name="image_format_no_alpha">透明部分会变成白色。</string>
+    <string name="image_format_fix">修正</string>
+    <string name="image_format_exists">%1$s 已存在，没有做任何修改。</string>
+    <string name="image_format_failed">无法修正 %1$s，原文件没有改动。</string>
+    <string name="image_format_renamed">已重命名为 %1$s</string>
+    <string name="image_format_converted">%1$s 已转换为 %2$s</string>
+</resources>

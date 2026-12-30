@@ -18,6 +18,7 @@
     <string name="hp_search_directories">Search folders in this directory</string>
     <string name="hp_loading">Loading folders…</string>
     <string name="hp_open">Open</string>
+    <string name="hp_other_location">Other location</string>
     <string name="hp_project_directory">Project directory · Ready to open</string>
     <string name="hp_not_project">Not a project directory</string>
     <string name="hp_directory_error">Cannot read this directory. Check storage access or choose another folder.</string>
@@ -64,6 +65,8 @@
     <string name="hp_ext_table_desc">Preview CSV and TSV as tables.</string>
     <string name="hp_ext_data_tree">Structured data</string>
     <string name="hp_ext_data_tree_desc">Browse JSON, YAML, TOML and properties as trees.</string>
+    <string name="hp_ext_proguard">Shrinking rules</string>
+    <string name="hp_ext_proguard_desc">View and edit ProGuard and R8 rules as a list.</string>
     <string name="hp_ext_svg">SVG graphics</string>
     <string name="hp_ext_svg_desc">Preview scalable vector graphics.</string>
     <string name="hp_ext_plist">Property lists</string>

@@ -38,4 +38,8 @@
     <string name="kotlin_fix_add_branches">Add missing branches %1$s</string>
     <string name="kotlin_fix_var_to_val">Change var %1$s to val</string>
     <string name="kotlin_fix_remove_unreachable">Remove unreachable code</string>
+    <string name="kotlin_fix_add_modifier">Add %1$s modifier</string>
+    <string name="kotlin_fix_create_function">Create function %1$s</string>
+    <string name="kotlin_fix_create_property">Create property %1$s</string>
+    <string name="kotlin_fix_create_class">Create class %1$s</string>
 </resources>

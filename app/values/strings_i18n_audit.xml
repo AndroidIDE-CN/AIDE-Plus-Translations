@@ -112,7 +112,6 @@
     <string name="action_bar_default_mode">Default (%1$s)</string>
     <string name="crash_restart">Restart</string>
     <string name="crash_share">Share</string>
-    <string name="crash_share_image">Share image</string>
     <string name="crash_logs_saved">Crash logs saved in %1$s</string>
     <string name="errors_filter_errors">Errors</string>
     <string name="errors_filter_warnings">Warnings</string>
@@ -194,7 +193,7 @@
         <item quantity="other">%1$d compilation errors</item>
     </plurals>
     <string name="build_errors_listed">%1$s (first %2$d listed)</string>
-    <string name="build_aapt1_removal_notice">This build uses aapt1, which will be removed in the next version. Turn on “Enable aapt2” in the build settings.</string>
+    <string name="build_aapt1_removal_notice">This build uses aapt1, which is outdated and will be removed later. Turn on “Enable aapt2” in the build settings.</string>
     <string name="build_aapt2_phase">AAPT2: compile and link resources</string>
     <string name="project_library_added">Library added</string>
     <string-array name="maven_query_modes">
@@ -216,7 +215,7 @@
     <string name="app_downgrade_failed">Installation failed: downgrading is not allowed. Uninstall the current version before installing.</string>
     <string name="app_not_installed">The app was not installed.</string>
     <string name="app_launch_intent_missing">The app was installed successfully, but no launch intent was found in the manifest.</string>
-    <string name="native_toolchain_install_hint">%1$s\n\nInstall the toolchain in Settings → Build &amp; Run → NDK / CMake Manager, then build again.</string>
+    <string name="native_toolchain_install_hint">%1$s\n\nInstall the toolchain in Settings › Terminal and native code › Toolchains and build again.</string>
     <string name="signing_build_error">Build error</string>
     <string name="signing_invalid_credentials">Invalid keystore credentials!</string>
     <string name="signing_select_alias">Select keystore alias</string>

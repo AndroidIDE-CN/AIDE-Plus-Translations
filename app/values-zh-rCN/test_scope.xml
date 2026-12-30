@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="scope_main">主代码 %1$d</string>
+    <string name="scope_unit">单元测试 %1$d</string>
+    <string name="scope_all">全部 %1$d</string>
+    <string name="scope_run">本次运行 %1$d</string>
+    <string name="scope_modules">全部模块</string>
+    <string name="scope_find_module">查找模块</string>
+    <string name="scope_notify">主代码 %1$d · 测试 %2$d</string>
+    <string name="scope_file">%1$s · %2$s</string>
+    <string name="scope_copy_all">复制全部模块和源码集</string>
+    <string name="scope_module_test">运行 %1$s 的测试</string>
+    <string name="scope_module_failed">%1$s 编译失败</string>
+    <string name="scope_module_title">模块 · %1$s</string>
+    <string name="scope_choose">选择模块或运行全部</string>
+    <string name="scope_summary">模块 %1$d · 准备失败 %2$d · 测试失败 %3$d</string>
+    <string name="scope_prepare_error">%1$s 未能运行</string>
+    <string name="scope_test_file">%1$s / test · %2$s</string>
+</resources>

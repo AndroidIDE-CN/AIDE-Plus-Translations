@@ -57,4 +57,5 @@
     <string name="semantic_highlight_changed_rows_summary">Ao receber um novo realce semântico, redesenha apenas as linhas cujas cores mudaram e nada se ficarem iguais. Desative para redesenhar o arquivo inteiro sempre, como antes.</string>
     <string name="textmate_js_html_title">Realçar JavaScript e HTML com TextMate</string>
     <string name="textmate_js_html_summary">Utilizar o realce de sintaxe TextMate para ficheiros .js e .html de projetos normais: JavaScript moderno e também scripts e estilos dentro de HTML. Nos projetos de script mantém-se como antes. Se o TextMate estiver desativado, falhar ou exceder o tempo, o realce original colore o ficheiro como antes. Reabra o ficheiro após alterar esta opção.</string>
+    <string name="format_xml_invalid">Erro de XML perto da linha %1$d. O ficheiro não foi alterado.</string>
 </resources>

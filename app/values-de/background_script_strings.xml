@@ -23,4 +23,19 @@
     <string name="bg_script_ran">%1$s abgeschlossen</string>
     <string name="bg_script_run_failed">%1$s ist fehlgeschlagen</string>
     <string name="bg_script_started_hidden">%1$s im Hintergrund. Du wirst benachrichtigt, wenn es fertig ist.</string>
+    <string name="bg_script_reason_space">Auf dem Gerät oder in der Terminalumgebung ist kein Speicherplatz mehr frei. Gib Speicher frei und versuche es erneut.</string>
+    <string name="bg_script_reason_network">Der Download ist sowohl von der ursprünglichen Quelle als auch von einem Spiegel fehlgeschlagen. Das liegt an deiner Netzwerkverbindung: Prüfe WLAN, mobile Daten, VPN oder Proxy und versuche es erneut.</string>
+    <string name="bg_script_reason_busy">Eine andere Installation verwendet gerade die Paketverwaltung. Warte, bis sie fertig ist, oder beende sie und versuche es erneut.</string>
+    <string name="bg_script_reason_broken">Eine frühere Installation hat unvollständig eingerichtete Pakete hinterlassen, und die automatische Reparatur war nicht erfolgreich. Sieh dir die Ausgabe unten an oder führe es im Terminal aus.</string>
+    <string name="bg_script_reason_stale">Ein Paket wurde auch nach dem Aktualisieren der Paketliste nicht gefunden. Diese Systemversion enthält es möglicherweise nicht. Sieh dir die Ausgabe unten an.</string>
+    <string name="bg_script_reason_source">Die Signatur einer Paketquelle konnte nicht überprüft werden. Prüfe die Paketquellen dieser Umgebung und versuche es erneut.</string>
+    <string name="bg_script_reason_path">Die Befehle wurden ausgeführt, aber das Programm wurde danach nicht gefunden. Sieh dir die Ausgabe unten und die README des Plugins an.</string>
+    <string name="bg_script_show_output">Ausgabe anzeigen</string>
+    <string name="bg_script_hide_output">Ausgabe ausblenden</string>
+    <string name="bg_script_checking">%1$s wird geprüft</string>
+    <string name="bg_script_step_running">Läuft</string>
+    <string name="bg_script_step_done">Fertig</string>
+    <string name="bg_script_step_failed">Fehlgeschlagen</string>
+    <string name="bg_script_step_mirror">Download fehlgeschlagen. Neuer Versuch über einen Spiegelserver</string>
+    <string name="bg_script_step_repair">Installation fehlgeschlagen. Reparatur und neuer Versuch</string>
 </resources>

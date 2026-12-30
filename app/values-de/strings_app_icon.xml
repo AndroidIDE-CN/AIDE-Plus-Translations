@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_icon_title">App-Symbol</string>
+    <string name="app_icon_old">Alt</string>
+    <string name="app_icon_new">Neu</string>
+    <string name="app_icon_summary">Aktuell: %1$s</string>
+    <string name="app_icon_hint">Manche Launcher brauchen einige Sekunden, um das Symbol zu aktualisieren; seine Position auf dem Startbildschirm kann sich ändern.</string>
+    <string name="app_icon_switch_failed">Das App-Symbol konnte nicht geändert werden und bleibt unverändert.</string>
+    <string name="app_icon_reopen_title">AIDE+ neu öffnen, um das Symbol zu ändern?</string>
+    <string name="app_icon_reopen_message">Android schließt beim Symbolwechsel die geöffneten Seiten der App. Speichere vorher deine Dateien oder lass das Symbol beim nächsten Start von AIDE+ wechseln.</string>
+    <string name="app_icon_reopen">Neu öffnen</string>
+    <string name="app_icon_later">Beim nächsten Start</string>
+</resources>

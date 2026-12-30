@@ -24,11 +24,11 @@
     <string name="module_properties_java_packaging">Java 与打包选项</string>
     <string name="module_properties_resource_excludes">排除资源（每行一项）</string>
     <string name="module_properties_signing">签名配置</string>
-    <string name="module_properties_add_signing">+ 新增签名配置</string>
+    <string name="module_properties_add_signing">新增签名配置</string>
     <string name="module_properties_library_signing_note">库模块由使用它的应用统一签名。</string>
     <string name="module_properties_build_types">构建类型</string>
     <string name="module_properties_build_types_note">仅显示已声明的配置；新增或移除配置项可覆盖默认值或恢复继承。</string>
-    <string name="module_properties_add_build_type">+ 新增构建类型</string>
+    <string name="module_properties_add_build_type">新增构建类型</string>
     <string name="module_properties_android_plugin">Android 插件</string>
     <string name="module_properties_android_plugin_note">仅修改 Android 插件声明；签名、构建类型及其他插件保持不变。</string>
     <string name="module_properties_code_generation">代码生成</string>
@@ -92,7 +92,7 @@
     <string name="module_properties_dpt_crc">关闭 libc 校验</string>
     <string name="module_properties_dpt_antidebug">关闭反调试</string>
     <string name="module_properties_dpt_footer">资源由 AIDE 内置版本管理；签名、zipalign 和输出路径继续使用现有 AIDE 编译链。规则文件必须位于模块目录内。</string>
-    <string name="module_properties_add_option">+ 新增配置项</string>
+    <string name="module_properties_add_option">新增配置项</string>
     <string name="module_properties_no_explicit_options">暂无显式配置，使用继承值 / 默认值。</string>
     <string name="module_properties_choose_build_option">选择构建配置项</string>
     <string name="module_properties_remove_option">移除配置项</string>

@@ -3,6 +3,7 @@
     <string name="hw_saf_explanation">Import a local working copy of the selected directory. The compiler needs local files. The source is not changed on import; edits are not synchronized automatically, use “Write changes back” in the project info. Up to 100,000 entries / 2 GiB.</string>
     <string name="hw_import">Import working copy</string>
     <string name="hw_importing">Importing project</string>
+    <string name="hw_import_progress">%1$d files copied</string>
     <string name="hw_already_imported">Already imported: %1$s. Your local working copy is kept.</string>
     <string name="hw_complete">Project added: %1$s. Tap it in the list to edit.</string>
     <string name="hw_busy">A project operation is already running.</string>

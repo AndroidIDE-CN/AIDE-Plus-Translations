@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="build_steps_busy">Ein anderer Build läuft noch. Warte, bis er fertig ist, oder stoppe ihn zuerst.</string>
+    <string name="build_steps_exit">Mit Exit-Code %1$d beendet</string>
+    <string name="build_steps_done">%1$s abgeschlossen</string>
+    <string name="build_steps_failed">%1$s fehlgeschlagen</string>
+    <string name="build_steps_setting_title">Builds schrittweise anzeigen</string>
+    <string name="build_steps_setting_summary">Gradle, make, cargo test, Flutter und Plugin-Builds laufen im Build-Bereich, eine Zeile pro Schritt. Aus: im Terminal ausführen.</string>
+</resources>

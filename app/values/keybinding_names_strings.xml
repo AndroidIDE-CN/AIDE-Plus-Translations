@@ -10,6 +10,7 @@
     <string name="kb_name_files_delete">Files - Delete</string>
     <string name="kb_name_files_context_menu">Files - Open Context Menu</string>
     <string name="kb_name_files_rename">Files - Rename</string>
+    <string name="kb_name_find_action">Find Action</string>
     <string name="kb_name_find_extended_usages">Find Extended Usages</string>
     <string name="kb_name_go_back">Go Back</string>
     <string name="kb_name_go_forward">Go Forward</string>

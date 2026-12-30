@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_page_backup">Sichern und Wiederherstellen</string>
+    <string name="settings_page_backup_summary">Einstellungen, Tastenkürzel, Snippets und KI-Konfiguration exportieren</string>
+    <string name="settings_backup_category_file">Sicherungsdatei</string>
+    <string name="settings_backup_category_privacy">Datenschutz</string>
+    <string name="settings_backup_export">Einstellungen exportieren</string>
+    <string name="settings_backup_export_summary">In einer Datei speichern, für Neuinstallation oder ein anderes Gerät</string>
+    <string name="settings_backup_restore">Aus Datei wiederherstellen</string>
+    <string name="settings_backup_restore_summary">Aktuelle Einstellungen werden aufbewahrt und lassen sich zurückholen</string>
+    <string name="settings_backup_undo">Letzte Wiederherstellung rückgängig machen</string>
+    <string name="settings_backup_undo_summary">Zu den vorherigen Einstellungen zurückkehren</string>
+    <string name="settings_backup_undo_message">Auch seitdem geänderte Einstellungen werden ersetzt. Hinzugefügte KI-Profile und MCP-Server bleiben erhalten.</string>
+    <string name="settings_backup_undo_action">Rückgängig</string>
+    <string name="settings_backup_excluded">Was nicht exportiert wird</string>
+    <string name="settings_backup_excluded_summary">Schlüssel, Token und Signaturpasswörter</string>
+    <string name="settings_backup_excluded_message">• API-Schlüssel, Anfrage-Header, Zugriffstoken und gespeicherte Git-Passwörter\n• Signatur-Keystore und Passwörter\n• Berechtigungen für Root, Installation, Gerätesteuerung und MCP-Zugriff sowie KI-Werkzeugfreigaben\n• Variablen und Befehle für Terminal-Builds\n• Projekte, Plugins, Toolchains, Terminalumgebungen und KI-Chats\n\nDie Datei enthält deinen Git-Namen und deine E-Mail-Adresse. Auf einem anderen Gerät müssen Schlüssel neu eingegeben werden.</string>
+    <string name="settings_backup_section_settings">Editor-, Sprach- und Build-Einstellungen</string>
+    <string name="settings_backup_section_appearance">Design und Hervorhebungsfarben</string>
+    <string name="settings_backup_section_keys">Tastenkürzel, Symbol- und Werkzeugleiste</string>
+    <string name="settings_backup_section_snippets">Code-Snippets</string>
+    <string name="settings_backup_section_ai">KI und Übersetzung</string>
+    <string name="settings_backup_export_action">Exportieren</string>
+    <string name="settings_backup_restore_action">Wiederherstellen</string>
+    <string name="settings_backup_exported">Einstellungen exportiert</string>
+    <string name="settings_backup_exported_partly">Exportiert, außer: %1$s</string>
+    <string name="settings_backup_export_failed">Sicherungsdatei konnte nicht geschrieben werden</string>
+    <string name="settings_backup_invalid">Das ist keine AIDE+-Einstellungssicherung oder die Datei ist beschädigt. Es wurde nichts geändert.</string>
+    <string name="settings_backup_newer">Diese Sicherung stammt von einer neueren AIDE+-Version. Bitte zuerst die App aktualisieren.</string>
+    <string name="settings_backup_restore_failed">Die aktuellen Einstellungen konnten nicht aufbewahrt werden, daher wurde nichts geändert.</string>
+    <string name="settings_backup_undo_failed">Die vorherigen Einstellungen konnten nicht gelesen werden.</string>
+    <string name="settings_backup_result_restored">Wiederhergestellt: %1$s</string>
+    <string name="settings_backup_result_failed">Nicht wiederhergestellt: %1$s</string>
+    <string name="settings_backup_result_skipped">Auf diesem Gerät nicht anwendbar und übersprungen: %1$d</string>
+    <string name="settings_backup_result_credentials">Schlüssel für KI-, Übersetzungs- oder MCP-Dienste müssen neu eingegeben werden.</string>
+    <string name="settings_backup_result_undo_profile">Falls du diese Wiederherstellung rückgängig machst, wähle danach das KI-Profil „%1$s“, um den bisherigen Schlüssel zu verwenden.</string>
+    <string name="settings_backup_result_restart">Einige Einstellungen gelten erst nach einem Neustart von AIDE+.</string>
+    <string name="settings_backup_kept_profile">Vor der Wiederherstellung</string>
+</resources>

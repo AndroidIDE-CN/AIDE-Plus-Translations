@@ -105,16 +105,16 @@
     <string name="course_javascript_l05_e04_code1_fail">使用!_!=_!运算符。</string>
     <string name="course_javascript_l05_e04_output_fail">嗯，那是错的。</string>
     <string name="course_javascript_l05_e04_run_success">正确！</string>
-    <string name="course_javascript_l05_e05_task">比较!_10_!是否小于或等于!_20_!。使用!_&lt; =_!运算符。</string>
-    <string name="course_javascript_l05_e05_code1_fail">使用!_&lt; =_!运算符。</string>
+    <string name="course_javascript_l05_e05_task">比较!_10_!是否小于或等于!_20_!。使用!_&lt;=_!运算符。</string>
+    <string name="course_javascript_l05_e05_code1_fail">使用!_&lt;=_!运算符。</string>
     <string name="course_javascript_l05_e05_output_fail">嗯，那是错的。</string>
     <string name="course_javascript_l05_e05_run_success">正确！</string>
-    <string name="course_javascript_l05_e06_task">比较!_10_!是否大于或等于!_20_!。使用!_&gt; =_!运算符。</string>
-    <string name="course_javascript_l05_e06_code1_fail">使用!_&gt; =_!运算符。</string>
+    <string name="course_javascript_l05_e06_task">比较!_10_!是否大于或等于!_20_!。使用!_&gt;=_!运算符。</string>
+    <string name="course_javascript_l05_e06_code1_fail">使用!_&gt;=_!运算符。</string>
     <string name="course_javascript_l05_e06_output_fail">嗯，那是错的。</string>
     <string name="course_javascript_l05_e06_run_success">正确！您现在知道相等运算符和关系运算符。让我们混淆一下。</string>
     <string name="course_javascript_l05_e07_task">比较!_123_!加!_456_!是否小于!_987_!减去!_654_!。</string>
-    <string name="course_javascript_l05_e07_code1_fail">使用!_+_!，!_-_!和!_&lt; _!运算符的组合。</string>
+    <string name="course_javascript_l05_e07_code1_fail">使用!_+_!，!_-_!和!_&lt;_!运算符的组合。</string>
     <string name="course_javascript_l05_e07_output_fail">不，那是错的。</string>
     <string name="course_javascript_l05_e07_run_success">太棒了！您已经学习了如何在JavaScript中结合数字和关系运算符。</string>
     <string name="course_javascript_l05_e08_task">恭喜！您已经完成了关系运算符的课程。现在，您可以自己尝试一些比较。然后继续。</string>
@@ -126,7 +126,7 @@
     <string name="course_javascript_l06_e01_run_success">正如您所看到的，变量可以保存可以稍后访问的值。</string>
     <string name="course_javascript_l06_e02_task">更改变量!_i_!的初始值，以便程序打印!_20_!。</string>
     <string name="course_javascript_l06_e02_output_fail">不，那不是!_20_!。</string>
-    <string name="course_javascript_l06_e02_output_hint">提示：将变量声明更改为!_int i = 20_!。</string>
+    <string name="course_javascript_l06_e02_output_hint">提示：将变量声明更改为!_var i = 20_!。</string>
     <string name="course_javascript_l06_e02_code1_fail">用!_log_!语句打印变量!_i_!。</string>
     <string name="course_javascript_l06_e02_run_success">完美！</string>
     <string name="course_javascript_l06_e03_task">检查这个程序。我们添加了变量!_j_!和!_k_!。!_k_!的值是从!_i_!和!_j_!的总和中得出的。</string>

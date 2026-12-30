@@ -6,4 +6,21 @@
     <string name="designer_view_callback_fault">%1$s 在回调中出错，已停止它的预览：%2$s</string>
     <string name="designer_side_layout">布局</string>
     <string name="designer_side_attributes">属性</string>
+    <string name="designer_bool_title">开关</string>
+    <string name="designer_bool_enabled">启用</string>
+    <string name="designer_resource_search">搜索资源</string>
+    <string name="designer_resource_missing">资源不存在</string>
+    <string name="designer_state_selected">已选择</string>
+    <string name="designer_state_not_selected">未选择</string>
+    <string name="designer_include_too_deep">include（嵌套过深）</string>
+    <string name="designer_child_not_shown">%1$s 不能直接放入子控件（文档中已保留，画布不显示）</string>
+    <string name="designer_type_string">文本</string>
+    <string name="designer_type_color">颜色</string>
+    <string name="designer_type_dimen">尺寸</string>
+    <string name="designer_type_drawable">图片</string>
+    <string name="designer_type_mipmap">图标</string>
+    <string name="designer_type_style">样式</string>
+    <string name="designer_type_attr">属性</string>
+    <string name="designer_type_integer">整数</string>
+    <string name="designer_type_bool">布尔</string>
 </resources>

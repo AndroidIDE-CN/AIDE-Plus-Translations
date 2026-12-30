@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="editor_file_save_failed">无法保存 %1$s</string>
+    <string name="editor_file_load_failed">无法打开 %1$s</string>
+    <string name="export_apk_output_file">输出的 APK 文件</string>
+    <plurals name="problems_copied">
+        <item quantity="other">已复制 %1$d 条问题</item>
+    </plurals>
+    <string name="search_results_empty">没有搜索结果</string>
+</resources>

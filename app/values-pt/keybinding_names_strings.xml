@@ -10,6 +10,7 @@
     <string name="kb_name_files_delete">Ficheiros - Eliminar</string>
     <string name="kb_name_files_context_menu">Ficheiros - Abrir menu de contexto</string>
     <string name="kb_name_files_rename">Ficheiros - Mudar o nome</string>
+    <string name="kb_name_find_action">Localizar ação</string>
     <string name="kb_name_find_extended_usages">Localizar utilizações alargadas</string>
     <string name="kb_name_go_back">Recuar</string>
     <string name="kb_name_go_forward">Avançar</string>

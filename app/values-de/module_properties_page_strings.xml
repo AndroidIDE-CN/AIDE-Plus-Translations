@@ -59,4 +59,16 @@
         <item quantity="one">%1$d Kotlin-Plugin</item>
         <item quantity="other">%1$d Kotlin-Plugins</item>
     </plurals>
+    <string name="mp_section_build_plugins">Build-Plugins</string>
+    <string name="mp_protection_app_only">Schutzeinstellungen können hier nur für Android-App-Module bearbeitet werden.</string>
+    <string name="mp_build_plugin_owner">Bereitgestellt von %1$s</string>
+    <string name="mp_build_plugin_from">Von %1$s</string>
+    <string name="mp_build_plugin_missing">Diese Build-Plugin-Seite ist nicht mehr verfügbar</string>
+    <string name="mp_build_plugin_load_failed">Einstellungen konnten nicht gelesen werden: %1$s</string>
+    <string name="mp_build_plugin_no_fields">Dieses Plugin hat keine Schnelleinstellungen</string>
+    <string name="mp_build_plugin_required">Ein Wert ist erforderlich</string>
+    <string name="mp_build_plugin_integer">Ganze Zahl eingeben</string>
+    <string name="mp_build_plugin_choice">Einen Wert aus der Liste wählen</string>
+    <string name="mp_build_plugin_boolean">Ein oder aus wählen</string>
+    <string name="mp_build_plugin_changes_failed">Dateiänderungen konnten nicht vorbereitet werden: %1$s</string>
 </resources>

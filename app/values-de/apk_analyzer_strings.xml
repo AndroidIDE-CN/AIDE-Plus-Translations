@@ -23,6 +23,18 @@
     <string name="aa_by_abi">Native Bibliotheken nach ABI</string>
     <string name="aa_abi_note">Das Paket enthält mehrere ABIs. Nur ein ABI auszuliefern oder pro ABI zu splitten entfernt die Bytes der übrigen.</string>
     <string name="aa_largest">Größte Einträge</string>
+    <string name="aa_pages">16-KB-Speicherseiten</string>
+    <string name="aa_pages_ok">Bibliotheken bereit für 16 KB</string>
+    <string name="aa_pages_bad">Bibliotheken ohne 16-KB-Support</string>
+    <string name="aa_pages_count">%1$d von %2$d 64-Bit-Bibliotheken sind bereit</string>
+    <string name="aa_pages_none">Keine nativen 64-Bit-Bibliotheken, hier ist nichts zu prüfen.</string>
+    <string name="aa_pages_failed">Die Ausrichtung der nativen Bibliotheken konnte nicht gelesen werden.</string>
+    <string name="aa_pages_load">Neu kompilieren: Segmente nur auf %1$s ausgerichtet</string>
+    <string name="aa_pages_relro">Neu kompilieren: Ende von GNU_RELRO nicht auf 16 KB ausgerichtet</string>
+    <string name="aa_pages_zip">Im APK nicht auf 16 KB ausgerichtet: neu packen</string>
+    <string name="aa_pages_unreadable">Keine lesbare 64-Bit-ELF-Datei</string>
+    <string name="aa_pages_recompile_note">Das Packen kann die Ausrichtung innerhalb einer Bibliothek nicht ändern. Mit NDK r28 oder neuer neu kompilieren oder bei älterem NDK die Linker-Optionen -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384 ergänzen. Bei fremden Bibliotheken eine Version verwenden, die 16-KB-Seiten unterstützt.</string>
+    <string name="aa_pages_repack_note">Wird das APK mit AIDE+ neu gebaut oder neu signiert, werden unkomprimierte Bibliotheken auf 16 KB ausgerichtet.</string>
     <string name="aa_dex">DEX</string>
     <string name="aa_dex_note">Die 64K-Grenze gilt für METHODEN- und FELDVERWEISE je DEX-Datei getrennt, nicht für die selbst geschriebenen Methoden: Aufrufe in Bibliotheken zählen mit. Die Werte pro Paket weiter unten sind DEFINITIONEN und nicht damit vergleichbar.</string>
     <string name="aa_dex_counts">%1$d Methodenverweise · %2$d Feldverweise · %3$d Klassen</string>

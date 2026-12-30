@@ -9,6 +9,9 @@
     <string name="home_copy_path">Copiar caminho</string>
     <string name="home_path_copied">Caminho copiado</string>
     <string name="hm_plugin_import">Importar plugin</string>
+    <string name="hm_plugin_open_with">Importar plugin do AIDE+</string>
+    <string name="hm_file_open_copy">Uma cópia foi aberta: %1$s. As alterações não são gravadas no arquivo original.</string>
+    <string name="hm_file_open_failed">Não é possível abrir este arquivo: %1$s</string>
     <string name="hm_plugins_installed">Plugins instalados</string>
     <string name="hm_plugins_empty_title">Ainda sem plugins de terceiros</string>
     <string name="hm_plugins_empty_message">Importe um pacote .aplug para adicionar pré-visualizações, extensões de Markdown, descompiladores e mais.</string>
@@ -87,7 +90,6 @@
     <string name="hm_detail_info">Informações</string>
     <string name="hm_detail_source">Origem</string>
     <string name="hm_source_builtin">Integrado no AIDE+ %1$s</string>
-    <string name="hm_source_plugin">Arquivo de plugin %1$s</string>
     <string name="hm_components_enabled">%1$d de %2$d ativos</string>
     <string name="hm_plugins_builtin">Funcionalidades integradas</string>
     <string name="hm_list_separator">,\u0020</string>

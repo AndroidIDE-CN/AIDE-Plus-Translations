@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="progress_opening_project">正在打开项目…</string>
+    <string name="progress_reloading_project">正在重新加载项目…</string>
+    <string name="progress_creating_flavor">正在创建渠道…</string>
+    <string name="progress_deleting">正在删除…</string>
+    <string name="icon_library_install_failed">图标没有下载或解压成功：%1$s</string>
+    <string name="icon_library_retry">重试</string>
+</resources>

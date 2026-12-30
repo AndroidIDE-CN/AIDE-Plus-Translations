@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="override_command">重写方法…</string>
+    <string name="override_title_in">在 %1$s 里重写</string>
+    <string name="override_filter">筛选</string>
+    <string name="override_write">写入</string>
+    <string name="override_none">没有能重写的成员，或项目还没有分析完</string>
+    <string name="override_none_java">没有能重写的方法。把光标放在类里面、方法外面的空行上。</string>
+    <string name="override_no_class">把光标放在要重写方法的类里</string>
+    <string name="override_unfinished">这个类还没有写完整，先补上大括号</string>
+    <string name="override_changed">代码已经变了，再试一次</string>
+</resources>

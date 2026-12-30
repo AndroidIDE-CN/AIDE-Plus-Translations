@@ -9,6 +9,9 @@
     <string name="home_copy_path">复制路径</string>
     <string name="home_path_copied">已复制路径</string>
     <string name="hm_plugin_import">导入插件</string>
+    <string name="hm_plugin_open_with">导入 AIDE+ 插件</string>
+    <string name="hm_file_open_copy">已打开副本：%1$s，修改不会写回原文件</string>
+    <string name="hm_file_open_failed">无法打开此文件：%1$s</string>
     <string name="hm_plugins_installed">已安装的插件</string>
     <string name="hm_plugins_empty_title">还没有第三方插件</string>
     <string name="hm_plugins_empty_message">导入 .aplug 插件包，扩展预览、Markdown 与反编译等功能。</string>
@@ -92,7 +95,6 @@
     <string name="hm_detail_info">信息</string>
     <string name="hm_detail_source">来源</string>
     <string name="hm_source_builtin">AIDE+ 内置（%1$s）</string>
-    <string name="hm_source_plugin">插件文件 %1$s</string>
     <string name="hm_components_enabled">%1$d/%2$d 已开启</string>
     <string name="hm_plugins_builtin">内置功能</string>
     <string name="hm_list_separator">、</string>
@@ -105,11 +107,11 @@
     <string name="hm_lsp_given_up">启动失败，已放弃</string>
     <string name="hm_lsp_install">安装语言服务器</string>
     <string name="hm_lsp_install_title">安装 %1$s</string>
-    <string name="hm_lsp_install_message">以下命令将在终端环境“%1$s”的新会话里运行。装好后，下次打开对应文件时语言服务器会自动启动，不用重启应用。</string>
+    <string name="hm_lsp_install_message">以下命令将在终端环境“%1$s”的新会话里运行。装好后，下次打开对应文件时语言服务器会自动启动，不用重启应用。下载或软件源出错时，AIDE+ 会自动修复并重试一次，必要时临时换用另一个镜像。</string>
     <string name="hm_lsp_install_third_party">命令来自插件“%1$s”，安装前请先看一遍。</string>
     <string name="hm_lsp_install_run">安装</string>
     <string name="hm_lsp_install_started">已在终端里开始安装…</string>
-    <string name="hm_lsp_install_no_package_manager">语言服务器在“%1$s”里运行，它没有包管理器。请先在“构建”面板里把构建容器换成 Termux 或 Linux 环境，再来安装。</string>
+    <string name="hm_lsp_install_no_package_manager">语言服务器在“%1$s”里运行，它没有包管理器。请先在“构建”面板里把构建容器换成 Linux 环境，再来安装。</string>
     <string name="hm_lsp_install_no_steps">这个插件没有为“%1$s”提供安装命令，请按插件的 README 自行安装。</string>
     <string name="hm_lsp_install_failed">无法打开终端：%1$s</string>
     <string name="hm_lsp_details">语言服务器详情</string>
@@ -135,6 +137,8 @@
     <string name="hm_official_install_action">安装 %1$s</string>
     <string name="hm_official_update_action">更新 %1$s</string>
     <string name="hm_official_install_failed">无法安装 %1$s</string>
+    <string name="hm_catalog_network">取不到插件目录，是你的网络有问题。请检查 Wi‑Fi、移动数据、VPN 或代理。</string>
+    <string name="hm_official_network">官方源和内置镜像都连不上，是你的网络有问题。请检查 Wi‑Fi、移动数据、VPN 或代理后再试。</string>
     <string name="hm_official_mismatch">下载的文件与插件列表登记的不符，已丢弃。如果设置了 GitHub 镜像，可能是镜像返回了别的内容。</string>
     <string name="hm_source_official">AIDE+ 官方插件（已核对 SHA-256）</string>
     <string name="hm_official_update_title">有新版本 %1$s</string>

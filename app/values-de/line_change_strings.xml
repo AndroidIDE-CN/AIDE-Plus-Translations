@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="line_change_command">Änderungen in dieser Datei…</string>
+    <string name="line_change_title">Änderung %1$d von %2$d</string>
+    <string name="line_change_added">Diese Zeilen sind neu.</string>
+    <string name="line_change_none">Keine Änderungen in dieser Datei</string>
+    <string name="line_change_unavailable">Der ursprüngliche Inhalt ist nicht verfügbar</string>
+    <string name="line_change_revert">Zurücksetzen</string>
+    <string name="line_change_next">Nächste Änderung</string>
+    <string name="line_change_previous">Vorherige Änderung</string>
+</resources>

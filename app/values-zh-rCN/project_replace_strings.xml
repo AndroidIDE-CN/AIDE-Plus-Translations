@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="rp_title">在项目内替换</string>
+    <string name="rp_find">查找</string>
+    <string name="rp_with">替换为</string>
+    <string name="rp_files">文件过滤</string>
+    <string name="rp_files_help">例如：*.java, app/src/**, !*Test.java</string>
+    <string name="rp_match_case">区分大小写</string>
+    <string name="rp_whole_word">全词匹配</string>
+    <string name="rp_regex">正则</string>
+    <string name="rp_preview">预览</string>
+    <string name="rp_replace">替换</string>
+    <string name="rp_undo">撤销</string>
+    <string name="rp_idle_title">先预览，再替换</string>
+    <string name="rp_idle_message">确认之前不会写入任何文件。预览时会先保存还没保存的文件。</string>
+    <string name="rp_none_title">没有找到</string>
+    <string name="rp_none_message">检查一下选项和文件过滤。构建产物与二进制文件不在查找范围内。</string>
+    <string name="rp_searching">正在查找…</string>
+    <string name="rp_writing">正在替换…</string>
+    <string name="rp_summary">%2$s里的 %1$s</string>
+    <string name="rp_truncated">匹配太多，只列出了前面的一部分；缩小范围可以看到其余的。</string>
+    <string name="rp_too_large">文件太大，没有查找：%1$s</string>
+    <string name="rp_undecodable">这些文件里有匹配，但认不出文字编码，不会改动：%1$s</string>
+    <string name="rp_confirm_title">替换选中的内容？</string>
+    <string name="rp_confirm_message">将修改 %1$s。原来的内容会先记进本地历史。</string>
+    <string name="rp_confirm_message_no_history">将修改 %1$s。本地历史已在设置中关闭，不会留下原来的内容。</string>
+    <string name="rp_done_title">已替换 %1$s</string>
+    <string name="rp_done_message">原来的内容记在本地历史里。</string>
+    <string name="rp_undone_title">已恢复 %1$s</string>
+    <string name="rp_skipped_changed">预览之后文件又变过，没有改动：%1$s</string>
+    <string name="rp_skipped_failed">无法写入 %1$s：%2$s</string>
+    <string name="rp_select_file">选择 %1$s 里的全部匹配</string>
+    <string name="rp_select_line">替换第 %1$d 行</string>
+    <string name="rp_line_deleted">（整行删除）</string>
+    <plurals name="rp_matches">
+        <item quantity="other">%1$d 处</item>
+    </plurals>
+    <plurals name="rp_file_count">
+        <item quantity="other">%1$d 个文件</item>
+    </plurals>
+</resources>

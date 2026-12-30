@@ -39,7 +39,7 @@
     <string name="sn_discarded">Incomplete snippet discarded</string>
     <string name="sn_kept_last_valid">Invalid changes were not saved</string>
     <string name="sn_help">How snippets work</string>
-    <string name="sn_help_message">Type the trigger of a snippet in the editor, then choose it from the completion list.\n\nIn the code:\n$0 — where the cursor ends up\n${1:name} — inserted as “name” and selected, ready to type over\n$1 — an empty placeholder; the same number repeats the same text\n\\$ — a literal dollar sign\n\nA tab at the start of a line is one indent level (spaces if the editor indents with spaces). Lines after the first keep the indentation of the line where you typed the trigger.</string>
+    <string name="sn_help_message">Type the trigger of a snippet in the editor, then choose it from the completion list.\n\nIn the code:\n$0 — where the cursor ends up\n${1:name} — inserted as “name” and selected, ready to type over\n$1 — an empty placeholder; the same number repeats the same text\n\\$ — a literal dollar sign\n\nA tab at the start of a line is one indent level (spaces if the editor indents with spaces). Lines after the first keep the indentation of the line where you typed the trigger.\n\nRewrite after typing (suffixes): after an expression, type a dot and a suffix, then choose it. user.isActive().if becomes if (user.isActive()) { … }. Common ones: if, else, for, fori, null, nn (not null), var, return, not, par. Java, Kotlin, JavaScript, TypeScript, Python, C/C++, Go, Rust, Lua and Dart.</string>
     <string name="sn_import">Import JSON</string>
     <string name="sn_export">Export JSON</string>
     <string name="sn_reset">Restore defaults</string>

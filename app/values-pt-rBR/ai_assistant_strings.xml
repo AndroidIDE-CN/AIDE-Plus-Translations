@@ -147,4 +147,7 @@
     <string name="ai_voice_input">Ditar</string>
     <string name="ai_voice_prompt">Diga o que você quer mudar</string>
     <string name="ai_voice_unavailable">Este dispositivo não tem reconhecimento de fala.</string>
+    <string name="ai_rotation_off_note">Só são usadas as configurações atuais do modelo.</string>
+    <string name="ai_context_fixed_note">As instruções e as configurações de ferramentas ocupam cerca de %1$d%% da janela, e compactar não as reduz. Desative servidores MCP ou ferramentas de que não precisa, ou aumente a janela de contexto nas configurações do modelo.</string>
+    <string name="ai_context_window_detected">O serviço indica que a janela deste modelo é de %1$d tokens, menor do que os %2$d nas configurações; esta conversa usa o valor menor. Defina-o nas configurações do modelo para evitar o primeiro pedido recusado da próxima vez.</string>
 </resources>

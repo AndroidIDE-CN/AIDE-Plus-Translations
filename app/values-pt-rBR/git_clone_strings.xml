@@ -50,7 +50,26 @@
     <string name="git_branch_delete_confirm">Excluir mesmo o branch “%1$s”?</string>
     <string name="git_branch_merge_confirm">Mesclar o branch “%1$s” no branch atual “%2$s”?</string>
     <string name="git_branch_progress_checkout">Git checkout…</string>
-    <string name="git_branch_progress_delete">Git delete branch…</string>
+    <string name="git_branch_progress_delete">Git excluir branch…</string>
     <string name="git_branch_progress_merge">Git merge…</string>
     <string name="git_branch_progress_listing">Obtendo branches…</string>
+    <string name="git_push_remote_prompt">Este repositório ainda não tem remoto. Insira o URL do repositório remoto:</string>
+    <string name="git_progress_deleting_branch">Excluindo branch…</string>
+    <string name="git_op_branch_delete">Exclusão do branch</string>
+    <string name="git_clone_stage_preparing">O servidor está preparando os dados</string>
+    <string name="git_clone_stage_downloading">Baixando</string>
+    <string name="git_clone_stage_unpacking">Descompactando</string>
+    <string name="git_clone_stage_references">Atualizando branches</string>
+    <string name="git_clone_stage_checkout">Gravando arquivos</string>
+    <string name="git_clone_stage_finishing">Adicionando o projeto</string>
+    <string name="git_clone_step">%1$s (%2$d/%3$d)</string>
+    <string name="git_clone_speed">%1$s/s</string>
+    <string name="git_clone_elapsed">%1$s decorridos</string>
+    <string name="git_clone_stall_network">Sem dados há %1$d segundos. A rede pode estar lenta ou %2$s pode estar inacessível. A clonagem para após %3$d segundos sem dados.</string>
+    <string name="git_clone_stall_storage">Sem progresso há %1$d segundos. Arquivos grandes demoram mais.</string>
+    <string name="git_clone_error_unreachable">Não foi possível conectar a %1$s. Verifique a rede ou configure um proxy ou VPN se o servidor não estiver acessível na sua rede, e tente novamente.\n\nMotivo: %2$s</string>
+    <string name="git_clone_error_interrupted">A conexão com %1$s foi interrompida ou não chegaram dados por muito tempo. Verifique a rede e tente novamente.\n\nMotivo: %2$s</string>
+    <string name="git_clone_error_not_found">Repositório não encontrado. Verifique o endereço. Um repositório privado também exige uma conta com acesso.</string>
+    <string name="git_clone_error_space">Espaço de armazenamento insuficiente. Libere espaço e clone novamente.</string>
+    <string name="git_clone_retry">Tentar novamente</string>
 </resources>

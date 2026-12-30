@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="li_menu">.alp-Projekt importieren</string>
+    <string name="li_open_with">Lua-Projekt importieren</string>
+    <string name="li_title">Lua-Projekt importieren</string>
+    <string name="li_import">Importieren</string>
+    <string name="li_reading">Lua-Projekt wird gelesen…</string>
+    <string name="li_archive">Lua-Projektarchiv</string>
+    <string name="li_folder_title">Dieser Ordner enthält nur Lua-Skripte</string>
+    <string name="li_folder_message">„%1$s“ ist ein AndLua-Projekt ohne Android-App-Projekt und kann nicht gebaut werden. Beim Import wird es in ein neues App-Projekt kopiert; der ursprüngliche Ordner bleibt unverändert.</string>
+    <string name="li_open_only">Nur öffnen</string>
+    <string name="li_app">App: %1$s · Version %2$s</string>
+    <string name="li_permissions">Berechtigungen, die die App anfordert: %1$s</string>
+    <string name="li_material">Die Skripte verwenden Material-Komponenten oder -Designs, die in der AndroLua+-Laufzeit fehlen. Das Projekt lässt sich bauen, aber diese Stellen müssen angepasst werden, bevor sie funktionieren.</string>
+    <string name="li_untrusted">Beim Import werden keine Skripte ausgeführt. Prüfe fremde Projekte, bevor du sie startest.</string>
+    <string name="li_not_lua">Keine main.lua gefunden, dies ist also kein AndLua-Projekt.</string>
+    <string name="li_too_large">Das Projekt ist zu groß für den Import. Erlaubt sind %1$d Dateien und entpackt %2$d MB.</string>
+    <string name="li_failed">Lua-Projekt konnte nicht importiert werden: %1$s</string>
+    <string name="li_plugin_title">Lua-Plugin erforderlich</string>
+    <string name="li_plugin_message">App-Vorlage und Laufzeit stammen aus dem Lua-Plugin. Installiere es oder aktiviere es auf der Seite „Plugins“ und importiere dann erneut.</string>
+    <string name="li_plugin_open">Plugin holen</string>
+    <plurals name="li_files">
+        <item quantity="one">%1$d Datei wird importiert</item>
+        <item quantity="other">%1$d Dateien werden importiert</item>
+    </plurals>
+    <plurals name="li_runtime_files">
+        <item quantity="one">%1$d Skript ist auch Teil der Laufzeit; deren Version wird verwendet</item>
+        <item quantity="other">%1$d Skripte sind auch Teil der Laufzeit; deren Versionen werden verwendet</item>
+    </plurals>
+</resources>

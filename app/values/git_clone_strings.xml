@@ -125,4 +125,20 @@
         <item quantity="one">%1$d commit</item>
         <item quantity="other">%1$d commits</item>
     </plurals>
+    <string name="git_clone_stage_preparing">Waiting for the server to prepare the data</string>
+    <string name="git_clone_stage_downloading">Downloading</string>
+    <string name="git_clone_stage_unpacking">Unpacking</string>
+    <string name="git_clone_stage_references">Updating branches</string>
+    <string name="git_clone_stage_checkout">Writing files</string>
+    <string name="git_clone_stage_finishing">Adding the project</string>
+    <string name="git_clone_step">%1$s (%2$d/%3$d)</string>
+    <string name="git_clone_speed">%1$s/s</string>
+    <string name="git_clone_elapsed">%1$s elapsed</string>
+    <string name="git_clone_stall_network">No data for %1$d seconds. Your network may be slow, or %2$s may be hard to reach. Cloning stops after %3$d seconds without data.</string>
+    <string name="git_clone_stall_storage">No progress for %1$d seconds. Large files take a while to process.</string>
+    <string name="git_clone_error_unreachable">Could not connect to %1$s. Check your network, or set up a proxy or VPN if this server is not reachable from your network, then retry.\n\nReason: %2$s</string>
+    <string name="git_clone_error_interrupted">The connection to %1$s was lost, or no data arrived for a long time. Check your network and retry.\n\nReason: %2$s</string>
+    <string name="git_clone_error_not_found">Repository not found. Check the address. A private repository also needs an account with access.</string>
+    <string name="git_clone_error_space">Not enough storage space. Free up some space and clone again.</string>
+    <string name="git_clone_retry">Retry</string>
 </resources>

@@ -2,4 +2,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="editor_ime_text_access_title">向输入法提供文本与选区</string>
     <string name="editor_ime_text_access_summary">让输入法的光标键盘、选择键盘以及全选、剪切、复制、粘贴按钮正常工作；某个输入法在编辑器里表现异常时可以关闭。</string>
+    <string name="editor_ime_no_suggestions_title">关闭输入法联想与自动更正</string>
+    <string name="editor_ime_no_suggestions_summary">写代码时字母重复、单词被改掉时可以开启。开启后有些输入法在编辑器里会换成安全键盘或只给英文键盘，可能打不了中文，也没有剪贴板。</string>
 </resources>

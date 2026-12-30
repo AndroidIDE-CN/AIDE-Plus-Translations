@@ -111,7 +111,6 @@
     <string name="action_bar_default_mode">Padrão (%1$s)</string>
     <string name="crash_restart">Reiniciar</string>
     <string name="crash_share">Compartilhar</string>
-    <string name="crash_share_image">Compartilhar imagem</string>
     <string name="crash_logs_saved">Registros de falhas salvos em %1$s</string>
     <string name="errors_filter_errors">Erros</string>
     <string name="errors_filter_warnings">Avisos</string>
@@ -214,7 +213,7 @@
     <string name="app_downgrade_failed">Falha na instalação: não é permitido instalar uma versão anterior. Desinstale a versão atual antes de instalar.</string>
     <string name="app_not_installed">O aplicativo não foi instalada.</string>
     <string name="app_launch_intent_missing">O aplicativo foi instalada, mas não foi encontrado um intent de lançamento no manifesto.</string>
-    <string name="native_toolchain_install_hint">%1$s\n\nInstale as ferramentas em Configurações → Compilar e executar → Gerenciador de NDK / CMake e volte a compilar.</string>
+    <string name="native_toolchain_install_hint">%1$s\n\nInstale as ferramentas em Configurações › Terminal e código nativo › Ferramentas de compilação e volte a compilar.</string>
     <string name="signing_build_error">Erro de compilação</string>
     <string name="signing_invalid_credentials">Credenciais do keystore inválidas!</string>
     <string name="signing_select_alias">Selecionar alias do keystore</string>
@@ -232,4 +231,5 @@
     <string name="build_error_clip_title">Erro de compilação do AIDE</string>
     <string name="ndk_native_development">Desenvolvimento nativo (C/C++)</string>
     <string name="terminal_show">Mostrar terminal</string>
+    <string name="build_aapt1_removal_notice">Esta compilação usa o aapt1, que está obsoleto e será removido mais tarde. Ligue “Ativar aapt2” nas configurações de compilação.</string>
 </resources>

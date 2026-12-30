@@ -38,4 +38,8 @@
     <string name="kotlin_fix_add_branches">补全缺少的分支 %1$s</string>
     <string name="kotlin_fix_var_to_val">将 var %1$s 改为 val</string>
     <string name="kotlin_fix_remove_unreachable">删除不可达代码</string>
+    <string name="kotlin_fix_add_modifier">添加 %1$s 修饰符</string>
+    <string name="kotlin_fix_create_function">新建函数 %1$s</string>
+    <string name="kotlin_fix_create_property">新建属性 %1$s</string>
+    <string name="kotlin_fix_create_class">新建类 %1$s</string>
 </resources>

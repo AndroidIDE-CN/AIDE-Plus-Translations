@@ -53,6 +53,7 @@
     <string name="et_lh_reason_delete">Vor dem Löschen</string>
     <string name="et_lh_reason_restore">Wiederhergestellt</string>
     <string name="et_lh_reason_agent">KI-Assistent</string>
+    <string name="et_lh_reason_unsaved">Nicht gespeichert</string>
     <string name="et_lh_today">Heute</string>
     <string name="et_lh_yesterday">Gestern</string>
     <string name="et_lh_empty_title">Noch keine Versionen</string>
@@ -67,6 +68,7 @@
     <string name="et_lh_restored">Version wiederhergestellt</string>
     <string name="et_lh_restore_failed">Wiederherstellen fehlgeschlagen: %1$s</string>
     <string name="et_lh_read_failed">Diese Version ist beschädigt oder wurde bereinigt.</string>
+    <string name="et_lh_not_backed_up">Die Datei wurde nicht geändert: Der aktuelle Inhalt konnte nicht zuerst im lokalen Verlauf gesichert werden. Geben Sie Speicherplatz frei und versuchen Sie es erneut.</string>
     <string name="et_lh_identical">Identisch mit der aktuellen Datei</string>
     <string name="et_lh_diff_header">Version vom %1$s → aktuelle Datei</string>
     <string name="et_lh_diff_header_deleted">Version vom %1$s (die Datei wurde gelöscht)</string>

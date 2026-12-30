@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cp_title">Copy project</string>
+    <string name="cp_start">Copy</string>
+    <string name="cp_reading">Reading the project…</string>
+    <string name="cp_copying">Copying project</string>
+    <string name="cp_name">New project name</string>
+    <string name="cp_app_name">App name</string>
+    <string name="cp_app_name_copy">%1$s copy</string>
+    <string name="cp_app_name_all">Replaces the name in every language.</string>
+    <string name="cp_app_name_empty">Enter an app name.</string>
+    <string name="cp_package">Package name (applicationId)</string>
+    <string name="cp_package_help">Only the applicationId changes. The package declarations and namespace in the source stay as they are.</string>
+    <string name="cp_keys">Copy signing files</string>
+    <string name="cp_keys_help">Release builds need them. The copy stays on this device.</string>
+    <string name="cp_git">Copy Git history (.git)</string>
+    <string name="cp_git_help">Off: the copy starts without commits or a remote. On: it keeps the same remote as the original.</string>
+    <string name="cp_skipped_builds">Folders the build creates again, such as build and .gradle, are not copied.</string>
+    <string name="cp_done_title">Project copied</string>
+    <string name="cp_done">Saved to %1$s. The original project was not changed.</string>
+    <string name="cp_close">Close</string>
+    <string name="cp_git_linked">The Git data belongs to a repository outside this project (a worktree or submodule), so it is not copied.</string>
+    <string name="cp_no_space">Not enough storage: %1$s needed, %2$s free. Nothing was copied.</string>
+    <string name="cp_nested">The copy would be placed inside the project itself.</string>
+    <string name="cp_exists">A folder with this name already exists.</string>
+    <string name="cp_notes">Please note</string>
+    <string name="cp_note_label">The app name is not plain text in the manifest or string resources, so it is not changed.</string>
+    <string name="cp_note_launcher">The launcher entry has its own name, “%1$s”, which is not changed.</string>
+    <string name="cp_note_variant">These build variants have their own app name, which is not changed: %1$s</string>
+    <string name="cp_note_package_source">The package name %1$s is also the source package, because this project sets no namespace. It is not changed, so the copy replaces the original app when installed.</string>
+    <string name="cp_note_package_expression">The applicationId is computed or set in another script, so it is not changed. Change it yourself, or the copy replaces the original app when installed.</string>
+    <string name="cp_note_other_id">These package names are unrelated to the main app and are not changed: %1$s</string>
+    <string name="cp_note_conflicts">The manifest contains fixed names that only one installed app can own: %1$s. Change them in the copy if you want to install both apps.</string>
+    <string name="cp_note_google">%1$s is registered for the old package name. Builds that use it fail until you add the new package name in Firebase and replace the file.</string>
+    <string name="cp_note_root_name">rootProject.name in the settings script is not plain text, so it is not changed.</string>
+    <string name="cp_note_absolute">These files contain the full path of the original project and still point to it: %1$s</string>
+    <string name="cp_note_outside">These modules are outside the project folder. The copy shares them with the original: %1$s</string>
+    <plurals name="cp_size">
+        <item quantity="one">%1$d file, %2$s. Saved in %3$s</item>
+        <item quantity="other">%1$d files, %2$s. Saved in %3$s</item>
+    </plurals>
+    <plurals name="cp_links">
+        <item quantity="one">%1$d symbolic link or special file is not copied</item>
+        <item quantity="other">%1$d symbolic links or special files are not copied</item>
+    </plurals>
+    <plurals name="cp_unsaved">
+        <item quantity="one">%1$d file still has unsaved changes. They came along: open the file in the copy to continue. If a file differs from when you edited it, they are in its local history.</item>
+        <item quantity="other">%1$d files still have unsaved changes. They came along: open the files in the copy to continue. If a file differs from when you edited it, they are in its local history.</item>
+    </plurals>
+</resources>

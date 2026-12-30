@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="new_folder_failed_title">Não foi possível criar a pasta</string>
+    <string name="new_folder_exists">“%1$s” já existe.</string>
+    <string name="new_folder_failed">Não foi possível criar “%1$s”. O nome pode conter caracteres que este armazenamento não permite, ou a pasta não pode ser gravada.</string>
+</resources>

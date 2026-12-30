@@ -23,6 +23,18 @@
     <string name="aa_by_abi">原生库按 ABI</string>
     <string name="aa_abi_note">这个包带了多个 ABI。只发一个 ABI，或者按 ABI 分包，可以去掉其余那些字节。</string>
     <string name="aa_largest">最大的条目</string>
+    <string name="aa_pages">16 KB 内存页</string>
+    <string name="aa_pages_ok">原生库都支持 16 KB 内存页</string>
+    <string name="aa_pages_bad">有原生库不支持 16 KB 内存页</string>
+    <string name="aa_pages_count">%2$d 个 64 位库中有 %1$d 个符合要求</string>
+    <string name="aa_pages_none">没有 64 位原生库，不用检查这一项。</string>
+    <string name="aa_pages_failed">读不出原生库的对齐情况。</string>
+    <string name="aa_pages_load">需要重新编译：段只按 %1$s 对齐</string>
+    <string name="aa_pages_relro">需要重新编译：GNU_RELRO 结尾没按 16 KB 对齐</string>
+    <string name="aa_pages_zip">在 APK 里没按 16 KB 对齐：重新打包即可</string>
+    <string name="aa_pages_unreadable">不是能读取的 64 位 ELF 文件</string>
+    <string name="aa_pages_recompile_note">重新打包改不了库自身的对齐。请用 NDK r28 或更新的版本重新编译；旧版 NDK 要加上链接参数 -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384。第三方库请换成支持 16 KB 内存页的版本。</string>
+    <string name="aa_pages_repack_note">用 AIDE+ 重新构建或重新签名这个 APK，未压缩的原生库就会按 16 KB 对齐。</string>
     <string name="aa_dex">DEX</string>
     <string name="aa_dex_note">64K 限制说的是每个 DEX 文件里方法与字段的「引用」数，各自独立计算，不是你写了多少方法——调用库里的方法同样占这个额度。下面按包的数字是「定义」数，两者不能互相比较。</string>
     <string name="aa_dex_counts">%1$d 个方法引用 · %2$d 个字段引用 · %3$d 个类</string>

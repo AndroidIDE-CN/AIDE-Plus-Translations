@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="li_menu">Importar projeto .alp</string>
+    <string name="li_open_with">Importar projeto Lua</string>
+    <string name="li_title">Importar projeto Lua</string>
+    <string name="li_import">Importar</string>
+    <string name="li_reading">A ler o projeto Lua…</string>
+    <string name="li_archive">Arquivo de projeto Lua</string>
+    <string name="li_folder_title">Esta pasta só tem scripts Lua</string>
+    <string name="li_folder_message">“%1$s” é um projeto AndLua sem um projeto de aplicação Android, por isso não pode ser compilado. A importação copia-o para um novo projeto de aplicação; a pasta original não é alterada.</string>
+    <string name="li_open_only">Apenas abrir</string>
+    <string name="li_app">Aplicação: %1$s · Versão %2$s</string>
+    <string name="li_permissions">Permissões que a aplicação vai pedir: %1$s</string>
+    <string name="li_material">Os scripts usam componentes ou temas Material que o runtime AndroLua+ não inclui. O projeto pode ser compilado, mas estas partes têm de ser alteradas para funcionarem.</string>
+    <string name="li_untrusted">A importação não executa os scripts. Verifique-os antes de executar um projeto de outra pessoa.</string>
+    <string name="li_not_lua">Não foi encontrado nenhum main.lua, por isso este não é um projeto AndLua.</string>
+    <string name="li_too_large">O projeto é demasiado grande para importar. Os limites são %1$d ficheiros e %2$d MB descomprimidos.</string>
+    <string name="li_failed">Não foi possível importar o projeto Lua: %1$s</string>
+    <string name="li_plugin_title">É necessário o plugin Lua</string>
+    <string name="li_plugin_message">O modelo de aplicação e o runtime vêm do plugin Lua. Instale-o, ou ative-o na página Plugins, e importe novamente.</string>
+    <string name="li_plugin_open">Obter plugin</string>
+    <plurals name="li_files">
+        <item quantity="one">%1$d ficheiro a importar</item>
+        <item quantity="other">%1$d ficheiros a importar</item>
+    </plurals>
+    <plurals name="li_runtime_files">
+        <item quantity="one">%1$d script também faz parte do runtime; é usada a versão do runtime</item>
+        <item quantity="other">%1$d scripts também fazem parte do runtime; são usadas as versões do runtime</item>
+    </plurals>
+</resources>

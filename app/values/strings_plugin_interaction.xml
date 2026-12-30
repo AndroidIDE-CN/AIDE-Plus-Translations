@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pi_permission">Plugin AI access</string>
+    <string name="pi_send">%1$s wants to send content to %2$s. This uses your model quota and may cost money. “Only this time” covers this run; it asks again after a minute without requests.</string>
+    <string name="pi_once">Only this time</string>
+    <string name="pi_always">Always allow</string>
+    <string name="pi_deny">Do not allow</string>
+    <string name="pi_revoke">Revoke AI access</string>
+    <string name="pi_review">Review changes</string>
+    <string name="pi_apply">Apply</string>
+    <string name="pi_move">Rename</string>
+    <string name="pi_create">Create</string>
+    <string name="pi_edit">Modify</string>
+    <string name="pi_delete">Delete</string>
+    <string name="pi_line">Line %1$d: %2$s</string>
+    <string name="pi_notes">Notes: %1$d</string>
+    <string name="pi_git">Commit renames separately in Git</string>
+    <string name="pi_git_details">Only the original contents of the following renames go into the local commit. Edits stay uncommitted. Nothing is pushed.</string>
+    <string name="pi_failed">Could not apply changes. Check unsaved files and Git status.</string>
+    <string name="pi_restore">Some files could not be restored. Check local history.</string>
+    <string name="pi_skipped">Changed since preview, skipped %1$d. First: %2$s</string>
+    <string name="pi_diff_error">Could not display this diff.</string>
+</resources>

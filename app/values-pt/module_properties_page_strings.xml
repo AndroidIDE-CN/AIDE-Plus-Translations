@@ -59,4 +59,16 @@
         <item quantity="one">%1$d plugin Kotlin</item>
         <item quantity="other">%1$d plugins Kotlin</item>
     </plurals>
+    <string name="mp_section_build_plugins">Plugins de build</string>
+    <string name="mp_protection_app_only">Só é possível editar a proteção aqui em módulos de aplicativo Android.</string>
+    <string name="mp_build_plugin_owner">Fornecido por %1$s</string>
+    <string name="mp_build_plugin_from">De %1$s</string>
+    <string name="mp_build_plugin_missing">Esta página do plugin de build não está mais disponível</string>
+    <string name="mp_build_plugin_load_failed">Não foi possível ler estas configurações: %1$s</string>
+    <string name="mp_build_plugin_no_fields">Este plugin não tem configurações rápidas</string>
+    <string name="mp_build_plugin_required">Um valor é obrigatório</string>
+    <string name="mp_build_plugin_integer">Digite um número inteiro</string>
+    <string name="mp_build_plugin_choice">Escolha um dos valores listados</string>
+    <string name="mp_build_plugin_boolean">Escolha ativado ou desativado</string>
+    <string name="mp_build_plugin_changes_failed">Não foi possível preparar as alterações de arquivo: %1$s</string>
 </resources>

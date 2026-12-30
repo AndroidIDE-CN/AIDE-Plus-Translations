@@ -9,6 +9,7 @@
     <string name="app_update_none">当前已是最新版本。</string>
     <string name="app_update_no_notes">此版本尚未发布更新说明。</string>
     <string name="app_update_ignore_hint">“本次不再提示”仅忽略此版本，新版本仍会提示。</string>
+    <string name="app_update_check_failed">没能检查更新，请看看网络后再试。</string>
     <string name="app_update_open_failed">没有可打开更新链接的应用。</string>
     <string name="app_update_versions_size">%1$s → %2$s · %3$s</string>
     <string name="app_update_download_title">更新到 AIDE+ %1$s</string>

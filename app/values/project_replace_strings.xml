@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="rp_title">Replace in Project</string>
+    <string name="rp_find">Find</string>
+    <string name="rp_with">Replace with</string>
+    <string name="rp_files">File filter</string>
+    <string name="rp_files_help">For example: *.java, app/src/**, !*Test.java</string>
+    <string name="rp_match_case">Match case</string>
+    <string name="rp_whole_word">Whole words</string>
+    <string name="rp_regex">Regex</string>
+    <string name="rp_preview">Preview</string>
+    <string name="rp_replace">Replace</string>
+    <string name="rp_undo">Undo</string>
+    <string name="rp_idle_title">Preview first</string>
+    <string name="rp_idle_message">Nothing is written until you confirm. Unsaved files are saved when you preview.</string>
+    <string name="rp_none_title">No matches</string>
+    <string name="rp_none_message">Check the options and the file filter. Build outputs and binary files are not searched.</string>
+    <string name="rp_searching">Searching…</string>
+    <string name="rp_writing">Replacing…</string>
+    <string name="rp_summary">%1$s in %2$s</string>
+    <string name="rp_truncated">Too many matches. Only the first ones are listed; narrow the search to see the rest.</string>
+    <string name="rp_too_large">Not searched because of their size: %1$s</string>
+    <string name="rp_undecodable">These files contain matches but are left alone because their text encoding is unknown: %1$s</string>
+    <string name="rp_confirm_title">Replace the selected matches?</string>
+    <string name="rp_confirm_message">This changes %1$s. The current content is kept in local history first.</string>
+    <string name="rp_confirm_message_no_history">This changes %1$s. Local history is turned off in Settings, so the current content is not kept there.</string>
+    <string name="rp_done_title">Replaced %1$s</string>
+    <string name="rp_done_message">The previous content is kept in local history.</string>
+    <string name="rp_undone_title">Restored %1$s</string>
+    <string name="rp_skipped_changed">Left alone because the file was modified in the meantime: %1$s</string>
+    <string name="rp_skipped_failed">Could not write %1$s: %2$s</string>
+    <string name="rp_select_file">Select all matches in %1$s</string>
+    <string name="rp_select_line">Replace on line %1$d</string>
+    <string name="rp_line_deleted">(line removed)</string>
+    <plurals name="rp_matches">
+        <item quantity="one">%1$d match</item>
+        <item quantity="other">%1$d matches</item>
+    </plurals>
+    <plurals name="rp_file_count">
+        <item quantity="one">%1$d file</item>
+        <item quantity="other">%1$d files</item>
+    </plurals>
+</resources>

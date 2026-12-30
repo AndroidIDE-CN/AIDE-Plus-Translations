@@ -2,8 +2,14 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="main_no_handler_for_type">Keine App kann Dateien vom Typ %1$s öffnen</string>
     <string name="main_open_files_title">Geöffnete Dateien</string>
-    <string name="main_close_files_action">Dateien schließen…</string>
-    <string name="main_close_files_title">Dateien schließen</string>
+    <string name="main_open_files_menu">Geöffnete Dateien…</string>
+    <string name="main_open_files_search">Nach Name oder Ordner suchen</string>
+    <string name="main_open_files_close">%1$s schließen</string>
+    <string name="main_open_files_close_others">Alle anderen Dateien ohne ungespeicherte Änderungen schließen</string>
+    <string name="main_open_files_closed">Kürzlich geschlossen</string>
+    <string name="main_open_files_unsaved">Nicht gespeichert</string>
+    <string name="main_open_files_errors">Fehler: %1$d</string>
+    <string name="main_open_files_no_match">Keine passenden Dateien</string>
     <string name="open_file_conflict_title">Datei wurde außerhalb geändert</string>
     <string name="open_file_conflict_message">Diese Dateien wurden außerhalb des Editors geändert, und du hast darin auch ungespeicherte Änderungen:\n\n%1$s\n\nWenn du deine Änderungen behältst, überschreibt das nächste Speichern den Stand auf dem Datenträger. Wenn du diesen Stand lädst, holt „Rückgängig“ deine Änderungen zurück.</string>
     <string name="open_file_conflict_reload">Vom Datenträger laden</string>

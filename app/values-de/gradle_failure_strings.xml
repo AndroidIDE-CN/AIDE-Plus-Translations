@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="gradle_failure_title">Warum der Build fehlgeschlagen ist</string>
+    <string name="gradle_failure_open_environment">Terminalumgebungen</string>
+    <string name="gradle_failure_google_services">Das Projekt nutzt Firebase, und google-services.json liegt meist nicht im Repository. Lege auf der Firebase-Website ein Projekt für diese App an, lade die Datei herunter und lege sie in den Ordner des App-Moduls.</string>
+    <string name="gradle_failure_properties">Eine Datei fehlt:\n%1$s\n\nSolche Dateien enthalten meist Signaturdaten oder Schlüssel, die nicht ins Repository gehören. Sieh in der README des Projekts nach, was darin stehen muss, und lege eine eigene an.</string>
+    <string name="gradle_failure_keystore">Der Signaturschlüssel fehlt:\n%1$s\n\nEr liegt meist nicht im Repository. Erstelle einen eigenen Schlüssel und trage ihn in den signingConfigs des Moduls ein, oder baue die Debug-Variante.</string>
+    <string name="gradle_failure_sdk">Gradle findet das Android SDK nicht. Öffne unter „Terminalumgebungen“ das Menü der Umgebung, in der du baust, und wähle „%1$s“.</string>
+    <string name="gradle_failure_licenses">Für einige Komponenten des Android SDK müssen die Lizenzen akzeptiert werden. Öffne unter „Terminalumgebungen“ das Menü der Umgebung, in der du baust, und wähle „%1$s“.</string>
+    <string name="gradle_failure_aapt2">Das von Gradle heruntergeladene aapt2 läuft nicht auf Smartphones. Öffne unter „Terminalumgebungen“ das Menü der Umgebung, in der du baust, und wähle „%1$s“, um das aapt2 von AIDE+ zu verwenden.</string>
+    <string name="gradle_failure_jdk">Das JDK dieser Umgebung hat die falsche Version für dieses Projekt. Die nötige Version steht in der vollständigen Ausgabe. „%1$s“ unter „Terminalumgebungen“ installiert JDK 17; eine andere Version installierst du im Terminal und setzt dann JAVA_HOME in den Umgebungsvariablen für Builds.</string>
+    <string name="gradle_failure_killed">Gradle wurde während des Builds beendet, wahrscheinlich weil dem Smartphone der Speicher ausging. Schließe andere Apps und versuche es erneut, oder verringere in gradle.properties -Xmx in org.gradle.jvmargs und ergänze org.gradle.workers.max=1.</string>
+    <string name="gradle_failure_heap">Gradle hat zu wenig Speicher. Erhöhe in gradle.properties -Xmx in org.gradle.jvmargs, zum Beispiel auf -Xmx2g.</string>
+    <string name="gradle_failure_network">Einige Abhängigkeiten konnten nicht heruntergeladen werden. Prüfe die Internetverbindung. Falls du einen Proxy brauchst, setze systemProp.https.proxyHost und systemProp.https.proxyPort in ~/.gradle/gradle.properties der Build-Umgebung.</string>
+</resources>

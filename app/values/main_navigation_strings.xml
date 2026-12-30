@@ -2,8 +2,14 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="main_no_handler_for_type">No app can open files of type %1$s</string>
     <string name="main_open_files_title">Open files</string>
-    <string name="main_close_files_action">Close files…</string>
-    <string name="main_close_files_title">Close files</string>
+    <string name="main_open_files_menu">Open files…</string>
+    <string name="main_open_files_search">Search by name or folder</string>
+    <string name="main_open_files_close">Close %1$s</string>
+    <string name="main_open_files_close_others">Close every other file that has no unsaved changes</string>
+    <string name="main_open_files_closed">Recently closed</string>
+    <string name="main_open_files_unsaved">Not saved</string>
+    <string name="main_open_files_errors">Errors: %1$d</string>
+    <string name="main_open_files_no_match">No matching files</string>
     <string name="open_file_conflict_title">File changed on disk</string>
     <string name="open_file_conflict_message">These files were changed outside the editor, and you also have unsaved changes to them:\n\n%1$s\n\nIf you keep your changes, the next save overwrites the version on disk. If you load the version on disk, undo brings your changes back.</string>
     <string name="open_file_conflict_reload">Load from disk</string>

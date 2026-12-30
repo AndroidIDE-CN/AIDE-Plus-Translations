@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="goto_title">跳转</string>
-    <string name="goto_hint">类、文件、符号或操作…</string>
+    <string name="goto_menu">搜索与跳转</string>
+    <string name="goto_hint">类、文件、符号、操作或设置…</string>
     <string name="goto_tab_all">全部</string>
     <string name="goto_tab_classes">类</string>
     <string name="goto_tab_files">文件</string>
     <string name="goto_tab_symbols">符号</string>
     <string name="goto_tab_actions">操作</string>
+    <string name="goto_tab_settings">设置</string>
     <string name="goto_section_open_files">已打开的文件</string>
     <string name="goto_show_all">全部 (%1$d)</string>
     <string name="goto_line">跳转到第 %1$d 行</string>

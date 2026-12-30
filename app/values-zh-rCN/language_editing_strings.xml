@@ -14,9 +14,9 @@
     <string name="format_external_failed_title">%1$s 没能格式化这个文件</string>
     <string name="format_external_exit_code">退出码 %1$d，没有输出。</string>
     <string name="format_external_missing_title">安装 %1$s？</string>
-    <string name="format_external_missing_message">终端环境“%2$s”里找不到 %1$s。下面的命令会把它装到那里：</string>
+    <string name="format_external_missing_message">终端环境“%2$s”里找不到 %1$s。下载或软件源出错时，AIDE+ 会自动修复并重试一次，必要时临时换用另一个镜像。下面的命令会把它装到那里：</string>
     <string name="format_external_missing_no_steps">终端环境“%2$s”里找不到 %1$s，这类环境也没有一键安装的步骤。请在终端里自行安装，再格式化。</string>
-    <string name="format_external_no_environment">%1$s 要在终端环境里运行。请先在终端里装好 Termux 或 Linux 环境，再格式化。</string>
+    <string name="format_external_no_environment">%1$s 要在终端环境里运行。请先在终端里装好 Linux 环境，再格式化。</string>
     <string name="editor_lsp_no_implementation">这个语言服务器不支持查找实现</string>
     <string name="editor_lsp_no_documentation">这个语言服务器不提供文档</string>
     <string name="editor_lsp_documentation_empty">这里没有文档</string>

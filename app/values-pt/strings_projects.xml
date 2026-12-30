@@ -2,6 +2,7 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="pj_details">Detalhes</string>
     <string name="pj_info_path">Caminho</string>
+    <string name="pj_info_name">Nome no script de build</string>
     <string name="pj_info_modules">Módulos</string>
     <string name="pj_info_package">Pacote</string>
     <string name="pj_info_modified">Última modificação</string>
@@ -57,5 +58,9 @@
     <plurals name="pj_remove_missing_message">
         <item quantity="one">Remover %d projeto cuja pasta já não existe? Nenhum ficheiro é eliminado.</item>
         <item quantity="other">Remover %d projetos cujas pastas já não existem? Nenhum ficheiro é eliminado.</item>
+    </plurals>
+    <plurals name="pj_share_unsaved">
+        <item quantity="one">%1$d arquivo tem alterações não salvas que não entram no zip. Para incluí-las, abra o projeto e salve antes.</item>
+        <item quantity="other">%1$d arquivos têm alterações não salvas que não entram no zip. Para incluí-las, abra o projeto e salve antes.</item>
     </plurals>
 </resources>

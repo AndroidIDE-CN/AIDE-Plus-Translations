@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="fpp_title">Instalar o plugin %1$s?</string>
+    <string name="fpp_title_enable">Ativar o plugin %1$s?</string>
+    <string name="fpp_message">O plugin %1$s oferece suporte a este tipo de arquivo, como autocompletar e diagnósticos. Você pode desativar essas sugestões nas configurações (“Sugerir plugins”).</string>
+    <string name="fpp_never">Não perguntar mais sobre este plugin</string>
+    <string name="fpp_banner">O plugin %1$s oferece autocompletar e diagnósticos para este arquivo</string>
+    <string name="fpp_banner_disabled">O plugin %1$s está desativado, por isso este arquivo não tem suporte de linguagem</string>
+</resources>

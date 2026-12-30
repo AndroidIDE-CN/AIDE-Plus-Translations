@@ -4,4 +4,5 @@
     <string name="designer_view_failed">Não foi possível criar: %1$s</string>
     <string name="designer_view_timeout">A criação demorou mais de %1$d s (possível ciclo infinito); ignorado</string>
     <string name="designer_view_callback_fault">%1$s gerou um erro num callback e a pré-visualização foi parada: %2$s</string>
+    <string name="designer_child_not_shown">%1$s não pode conter views filhas diretamente. Ficam guardadas no arquivo, mas não aparecem na tela de desenho.</string>
 </resources>

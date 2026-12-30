@@ -8,11 +8,10 @@
     <string name="plh_banner_install">安装</string>
     <string name="plh_banner_enable">启用</string>
     <string name="plh_banner_downloading">正在下载 %1$s 插件…</string>
-    <string name="plh_catalog_loading">正在获取官方插件目录，请稍后再试</string>
     <string name="plh_plugin_enabled_toast">已启用 %1$s 插件</string>
     <string name="plh_settings_group">语言插件</string>
-    <string name="plh_settings_hints_title">提示安装语言插件</string>
-    <string name="plh_settings_hints_summary">在项目列表中标出需要语言插件的项目，打开其文件时提示安装</string>
+    <string name="plh_settings_hints_title">提示安装插件</string>
+    <string name="plh_settings_hints_summary">在项目列表中标出需要插件的项目；打开项目或文件时，按类型询问是否安装对应的插件</string>
     <string name="plh_templates_provided">插件提供</string>
     <string name="plh_template_source">%1$s 插件</string>
     <string name="plh_uninstall_title">卸载 %1$s？</string>
@@ -49,4 +48,6 @@
     <string name="plh_tool_forget">删除记录</string>
     <string name="plh_tool_remove_run">移除</string>
     <string name="plh_tool_env_missing">终端环境 %1$s 已不存在</string>
+    <string name="plh_compiling">正在编译插件，可能要几秒…</string>
+    <string name="plh_compile_failed">插件的代码没有编译成功：%1$s</string>
 </resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="website_cast_menu">Compartilhar na rede local</string>
+    <string name="website_cast_intro_title">Compartilhar este site na rede local?</string>
+    <plurals name="website_cast_intro_message">
+        <item quantity="one">Outros dispositivos na mesma rede Wi-Fi ou Ethernet, ou conectados ao ponto de acesso Wi-Fi deste celular, podem abrir este site em um navegador pelo endereço exibido na parte inferior da página. Qualquer pessoa nessa rede pode ler os arquivos web desta pasta do projeto. Keystores de assinatura, arquivos de senhas (como local.properties) e arquivos ocultos (como .git e .env) nunca são disponibilizados, e os dados móveis não são usados.\n\nA tela permanece ligada durante o compartilhamento, que para quando você sai desta página ou após %1$d minuto em segundo plano.</item>
+        <item quantity="other">Outros dispositivos na mesma rede Wi-Fi ou Ethernet, ou conectados ao ponto de acesso Wi-Fi deste celular, podem abrir este site em um navegador pelo endereço exibido na parte inferior da página. Qualquer pessoa nessa rede pode ler os arquivos web desta pasta do projeto. Keystores de assinatura, arquivos de senhas (como local.properties) e arquivos ocultos (como .git e .env) nunca são disponibilizados, e os dados móveis não são usados.\n\nA tela permanece ligada durante o compartilhamento, que para quando você sai desta página ou após %1$d minutos em segundo plano.</item>
+    </plurals>
+    <string name="website_cast_intro_start">Começar a compartilhar</string>
+    <string name="website_cast_no_network_message">Conecte-se a uma rede Wi-Fi ou Ethernet, ou ative o ponto de acesso Wi-Fi deste celular, e tente novamente. O compartilhamento nunca usa dados móveis.</string>
+    <string name="website_cast_network_settings">Configurações de rede</string>
+    <string name="website_cast_status">Compartilhando na rede local</string>
+    <string name="website_cast_share">Compartilhar endereço</string>
+    <string name="website_cast_stop">Parar de compartilhar</string>
+    <string name="website_cast_failed">Não foi possível começar a compartilhar: %1$s</string>
+    <string name="website_cast_project_changed">O compartilhamento parou porque outro projeto foi aberto.</string>
+</resources>

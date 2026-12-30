@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="main_no_handler_for_type">Nenhum app consegue abrir arquivos do tipo %1$s</string>
+    <string name="main_open_files_title">Arquivos abertos</string>
+</resources>

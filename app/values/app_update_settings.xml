@@ -9,6 +9,7 @@
     <string name="app_update_none">You are using the latest version.</string>
     <string name="app_update_no_notes">No release notes were published for this version.</string>
     <string name="app_update_ignore_hint">Skipping only hides this version. New versions will still be checked.</string>
+    <string name="app_update_check_failed">Couldn\'t check for updates. Check your network connection and try again.</string>
     <string name="app_update_open_failed">No app is available to open the update link.</string>
     <string name="app_update_versions_size">%1$s → %2$s · %3$s</string>
     <string name="app_update_download_title">Update to AIDE+ %1$s</string>

@@ -61,9 +61,21 @@
     <plurals name="logcat_ui_copied">
         <item quantity="other">已复制 %1$d 行</item>
     </plurals>
-    <!-- 工具菜单“注入日志”：改由 ADRT 送回日志，旧版加进工程的 liblog 可以移除 -->
+    <!-- 工具菜单“注入日志”：往工程里加日志工具（liblog），或由 ADRT 送回日志 -->
+    <string name="project_logging_inject">往工程里加日志工具</string>
+    <string name="project_logging_inject_summary">适合发给别人用的应用：应用自己记录日志，使用的人可以把日志作为文件分享给你。debug 和 release 都有效。</string>
+    <string name="project_logging_update">更新工程里的日志工具</string>
+    <string name="project_logging_update_summary">这个工程里的 liblog 模块是旧版或不完整。你改过的文件会保留。</string>
+    <string name="project_logging_current">工程里已有日志工具</string>
+    <string name="project_logging_current_summary">点按查看用户怎样分享日志。</string>
+    <string name="project_logging_occupied">这个工程里已有你自己的 liblog 模块，不能再加日志工具。</string>
+    <string name="project_logging_unsupported">只能加到 Gradle 工程的 Android 模块里（要有 settings.gradle，build.gradle 里有 android 块）。</string>
+    <string name="project_logging_inject_message">将新增或改动：\n%1$s\n\n之后应用会在设备上记录日志与崩溃。用户自己分享文件之前，什么都不会发送出去。随时可以在这里移除。</string>
+    <string name="project_logging_usage">重新构建并运行应用。使用的人可以这样把日志作为文本文件分享给你：\n\n• 应用崩溃后，在崩溃页点“分享日志文件”。\n• 长按桌面图标，选“分享日志”（Android 7.1 起）。\n• 你自己放一个按钮，调用 io.github.zeroaicy.util.Log.share(context)</string>
+    <string name="project_logging_update_kept">这些文件你改过，没有更新：\n%1$s</string>
+    <string name="project_logging_inject_failed">加日志工具失败：%1$s</string>
     <string name="project_logging_message">从 AIDE+ 调试运行的应用会通过 ADRT 把日志送到 LogCat，不往工程里加任何东西，release 构建不受影响。开启后重新构建运行即可。</string>
-    <string name="project_logging_old">这个工程里还有旧版“注入日志”加入的 liblog 模块。它仍能照常使用，也可以移除。</string>
+    <string name="project_logging_old">去掉 liblog 模块和它的引用。你改过或自己添加的文件会保留。</string>
     <string name="project_logging_enable">开启并打开 LogCat</string>
     <string name="project_logging_open">打开 LogCat</string>
     <string name="project_logging_remove">移除 liblog</string>

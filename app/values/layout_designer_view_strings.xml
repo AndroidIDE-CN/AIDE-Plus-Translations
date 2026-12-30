@@ -6,4 +6,21 @@
     <string name="designer_view_callback_fault">%1$s threw in a callback and its preview was stopped: %2$s</string>
     <string name="designer_side_layout">Layout</string>
     <string name="designer_side_attributes">Attributes</string>
+    <string name="designer_bool_title">Switch</string>
+    <string name="designer_bool_enabled">Enabled</string>
+    <string name="designer_resource_search">Search resources</string>
+    <string name="designer_resource_missing">Resource not found</string>
+    <string name="designer_state_selected">Selected</string>
+    <string name="designer_state_not_selected">Not selected</string>
+    <string name="designer_include_too_deep">include (nested too deeply)</string>
+    <string name="designer_child_not_shown">%1$s cannot hold child views directly. They are kept in the file but not shown on the canvas.</string>
+    <string name="designer_type_string">Text</string>
+    <string name="designer_type_color">Color</string>
+    <string name="designer_type_dimen">Dimension</string>
+    <string name="designer_type_drawable">Image</string>
+    <string name="designer_type_mipmap">Icon</string>
+    <string name="designer_type_style">Style</string>
+    <string name="designer_type_attr">Attribute</string>
+    <string name="designer_type_integer">Integer</string>
+    <string name="designer_type_bool">Boolean</string>
 </resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="fpp_title">Plugin %1$s installieren?</string>
+    <string name="fpp_title_enable">Plugin %1$s aktivieren?</string>
+    <string name="fpp_message">Das Plugin %1$s unterstützt diesen Dateityp, etwa mit Vervollständigung und Diagnosen. Diese Vorschläge lassen sich in den Einstellungen abschalten („Plugins vorschlagen“).</string>
+    <string name="fpp_never">Nicht mehr nach diesem Plugin fragen</string>
+    <string name="fpp_banner">Das Plugin %1$s bietet Vervollständigung und Diagnosen für diese Datei</string>
+    <string name="fpp_banner_disabled">Das Plugin %1$s ist deaktiviert, daher hat diese Datei keine Sprachunterstützung</string>
+</resources>

@@ -18,6 +18,7 @@
     <string name="hp_search_directories">搜索当前目录中的文件夹</string>
     <string name="hp_loading">正在加载目录…</string>
     <string name="hp_open">打开</string>
+    <string name="hp_other_location">其他位置</string>
     <string name="hp_project_directory">项目目录 · 可以打开</string>
     <string name="hp_not_project">不是项目目录</string>
     <string name="hp_directory_error">无法读取此目录，请检查存储权限或选择其他目录。</string>
@@ -64,6 +65,8 @@
     <string name="hp_ext_table_desc">以表格预览 CSV 和 TSV。</string>
     <string name="hp_ext_data_tree">结构化数据</string>
     <string name="hp_ext_data_tree_desc">以树形浏览 JSON、YAML、TOML 和 properties。</string>
+    <string name="hp_ext_proguard">混淆规则</string>
+    <string name="hp_ext_proguard_desc">以列表查看和修改 ProGuard、R8 规则。</string>
     <string name="hp_ext_svg">SVG 图形</string>
     <string name="hp_ext_svg_desc">预览可缩放矢量图形。</string>
     <string name="hp_ext_plist">属性列表</string>

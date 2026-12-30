@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="build_menu_default">Compilação padrão</string>
+    <string name="build_menu_rebuild">Recompilar e executar</string>
+    <string name="run_without_build">Só os scripts mudaram: executando sem compilar</string>
     <string name="build_menu_gradle">Gradle</string>
     <string name="build_menu_custom_more">Comandos personalizados…</string>
     <string name="build_menu_edit_commands">Editar comandos de compilação…</string>
@@ -18,7 +20,7 @@
     <string name="build_no_project">Nenhum projeto aberto</string>
     <string name="pref_build_commands_summary">Comandos sh listados no painel de compilação</string>
     <string name="build_gradle_command_title">Compilação por comando Gradle</string>
-    <string name="build_gradle_command_summary">O painel de compilação (Compilar na barra de ferramentas rápida ou toque longo em Executar) lista tarefas Gradle e comandos sh personalizados, iniciados no contentor escolhido (bootstrap do Termux, distribuição Linux ou shell do sistema)</string>
+    <string name="build_gradle_command_summary">O painel de compilação (Compilar na barra de ferramentas rápida ou toque longo em Executar) lista tarefas Gradle e comandos sh personalizados, iniciados no contentor escolhido (distribuição Linux ou shell do sistema)</string>
     <string name="build_variables_title">Variáveis de ambiente</string>
     <string name="build_variables_message">Exportadas antes de cada comando de compilação, uma linha KEY=VALUE por variável (por exemplo JAVA_HOME, ANDROID_HOME, GRADLE_OPTS). Os valores podem usar variáveis existentes como $PATH.</string>
     <string name="build_variables_hint">JAVA_HOME=/usr/lib/jvm/java-17\nPATH=$JAVA_HOME/bin:$PATH</string>

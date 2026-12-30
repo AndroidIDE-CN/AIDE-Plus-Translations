@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="feature_tips_title">Tipps</string>
+    <string name="feature_tips_summary">Gesten und Kurzbefehle, die man leicht übersieht</string>
+    <string name="feature_tips_enabled">Tipps anzeigen</string>
+    <string name="feature_tips_enabled_summary">Ein kurzer Tipp erscheint einmal, wenn du eine Funktion zum ersten Mal nutzt</string>
+    <string name="feature_tips_all">Alle Tipps</string>
+    <string name="feature_tips_again">Alle Tipps erneut zeigen</string>
+    <string name="feature_tips_again_done">Die Tipps erscheinen wieder, sobald du die Funktionen nutzt</string>
+    <string name="feature_tips_got_it">Verstanden</string>
+    <string name="feature_tips_turn_off">Tipps ausschalten</string>
+    <string name="feature_tips_turned_off">Tipps sind aus. Du findest sie jederzeit unter Einstellungen › Info › Tipps.</string>
+    <string name="feature_tip_quick_bar_title">Schnellleiste anpassen</string>
+    <string name="feature_tip_quick_bar_text">Tippe in der Leiste auf das Reglersymbol, um Aktionen und Reihenfolge festzulegen. Der Pfeil daneben blendet die Leiste aus, wenn du mehr Platz brauchst.</string>
+    <string name="feature_tip_build_panel_title">Ausführen gedrückt halten</string>
+    <string name="feature_tip_build_panel_text">Tippen startet die App. Gedrückt halten öffnet das Build-Panel mit Gradle-Aufgaben, eigenen Befehlen und Plugin-Aktionen.</string>
+    <string name="feature_tip_preview_title">Dateien in der Vorschau sehen</string>
+    <string name="feature_tip_preview_text">Das Auge zeigt die Vorschau, die spitzen Klammern führen zurück zum Code. Das geht mit Layouts, Compose, Markdown, HTML und mehr. Auf großen Bildschirmen auch nebeneinander.</string>
+    <string name="feature_tip_arrow_slide_title">Cursor durch Wischen bewegen</string>
+    <string name="feature_tip_arrow_slide_text">Eine Pfeiltaste der Symbolleiste halten und den Finger bewegen: Der Cursor folgt wie auf einem Touchpad. Ganze Zeilen auswählen: eine Zeilennummer halten und nach oben oder unten ziehen.</string>
+    <string name="feature_tip_files_title">Mehr in der Dateiliste</string>
+    <string name="feature_tip_files_text">Halte eine Datei gedrückt, um weitere Aktionen zu sehen. Tippe im Pfad auf einen Ordner, um dorthin zu springen. Das Menü oben rechts führt direkt zum Modul-Stammordner.</string>
+    <string name="feature_tip_terminal_title">Terminalsitzungen verwalten</string>
+    <string name="feature_tip_terminal_text">Der kleine Pfeil neben + wählt die Umgebung für eine neue Sitzung. Doppeltippe auf einen Tab, um ihn umzubenennen, oder halte und ziehe ihn, um die Reihenfolge zu ändern.</string>
+    <string name="feature_tip_ai_handle_title">KI-Schaltfläche im Weg?</string>
+    <string name="feature_tip_ai_handle_text">Ziehe sie nach oben oder unten. Unter Einstellungen › KI-Assistent kannst du sie ausblenden und den Assistenten über das Menü öffnen.</string>
+</resources>

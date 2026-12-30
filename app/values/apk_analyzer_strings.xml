@@ -23,6 +23,18 @@
     <string name="aa_by_abi">Native libraries by ABI</string>
     <string name="aa_abi_note">The package carries more than one ABI. Shipping a single ABI, or splitting per ABI, removes the others\' bytes.</string>
     <string name="aa_largest">Largest entries</string>
+    <string name="aa_pages">16 KB memory pages</string>
+    <string name="aa_pages_ok">Libraries support 16 KB pages</string>
+    <string name="aa_pages_bad">Some libraries lack 16 KB support</string>
+    <string name="aa_pages_count">%1$d of %2$d 64-bit libraries are ready</string>
+    <string name="aa_pages_none">No 64-bit native libraries, so there is nothing to check here.</string>
+    <string name="aa_pages_failed">The alignment of the native libraries could not be read.</string>
+    <string name="aa_pages_load">Must be recompiled: segments aligned to %1$s only</string>
+    <string name="aa_pages_relro">Must be recompiled: GNU_RELRO end is not 16 KB aligned</string>
+    <string name="aa_pages_zip">Not 16 KB aligned in the APK: repackage it</string>
+    <string name="aa_pages_unreadable">Not a readable 64-bit ELF file</string>
+    <string name="aa_pages_recompile_note">Packaging cannot change the alignment inside a library. Recompile it with NDK r28 or later, or with an older NDK add the linker flags -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384. For a third-party library, use a version that supports 16 KB pages.</string>
+    <string name="aa_pages_repack_note">Building the APK again with AIDE+, or re-signing it there, aligns uncompressed libraries to 16 KB.</string>
     <string name="aa_dex">DEX</string>
     <string name="aa_dex_note">The 64K cap applies to method and field REFERENCES in each DEX file separately, not to the methods you wrote: calls into libraries use the same budget. The per-package figures further down are DEFINITIONS and cannot be compared with this.</string>
     <string name="aa_dex_counts">%1$d method refs · %2$d field refs · %3$d classes</string>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="fa_copy">复制</string>
+    <string name="fa_move">移动</string>
+    <string name="fa_paste">粘贴</string>
+    <string name="fa_duplicate">创建副本…</string>
+    <string name="fa_duplicate_title">创建副本</string>
+    <string name="fa_select">多选</string>
+    <string name="fa_select_all">全选</string>
+    <string name="fa_copy_here">粘贴到这里</string>
+    <string name="fa_move_here">移动到这里</string>
+    <string name="fa_paste_hint">打开目标文件夹的菜单，点“粘贴”</string>
+    <string name="fa_nothing_to_paste">要粘贴的文件已经不在了</string>
+    <string name="fa_into_itself">不能把 %1$s 放进它自己里面</string>
+    <string name="fa_move_project">%1$s 是正打开的项目，不能在这里移动</string>
+    <string name="fa_already_here">已经在这个文件夹里了</string>
+    <string name="fa_move_source_note">Java、Kotlin 文件里的包名和引用不会自动修改。</string>
+    <string name="fa_keep_both">两份都保留</string>
+    <string name="fa_replace">替换</string>
+    <string name="fa_replace_kept">被替换的 %1$d 天内可以在“最近删除”里找回。</string>
+    <string name="fa_replace_not_kept">替换会永久删除原来的，不能恢复。</string>
+    <string name="fa_replace_folder">文件夹会整个换掉，里面的内容不会合并。</string>
+    <string name="fa_moving">正在移动…</string>
+    <string name="fa_copying">正在复制…</string>
+    <string name="fa_moved_one">已把 %1$s 移动到 %2$s</string>
+    <string name="fa_copied_one">已把 %1$s 复制到 %2$s</string>
+    <string name="fa_duplicate_message">副本的名字。Java、Kotlin 文件里的类名会跟着改。</string>
+    <string name="fa_bad_name">名字不能为空，也不能含有“/”</string>
+    <string name="fa_duplicated">已创建 %1$s</string>
+    <string name="fa_delete_forever">彻底删除</string>
+    <string name="fa_delete_kept">%1$d 天内可以在“最近删除”里找回。</string>
+    <string name="fa_delete_not_kept">删除后不能恢复。</string>
+    <string name="fa_project_delete">%1$s（%2$s）会移到“最近删除”，%3$d 天内可以找回。</string>
+    <string name="fa_deleted_one">已删除 %1$s</string>
+    <string name="fa_undo">撤销</string>
+    <string name="fa_restore_failed">没有找回：%1$s</string>
+    <string name="fa_restored_as">原来的名字已被占用，找回后叫 %1$s</string>
+    <string name="fa_trash_title">最近删除</string>
+    <string name="fa_trash_empty">清空</string>
+    <string name="fa_trash_note">删掉的文件和项目保留 %1$d 天，之后彻底删除。</string>
+    <string name="fa_trash_none">这里是空的。删掉的文件和项目会保留 %1$d 天。</string>
+    <string name="fa_trash_off">这里是空的。“删除后保留 %1$d 天”在编辑器设置里关掉了。</string>
+    <string name="fa_trash_restore">放回原处</string>
+    <string name="fa_trash_project">项目 · %1$s</string>
+    <string name="fa_trash_remove_one">将彻底删除 %1$s，不能恢复。</string>
+    <string name="fa_trash_setting">删除后保留 7 天</string>
+    <string name="fa_trash_setting_summary">在文件列表和首页删掉的文件、项目先放进“最近删除”，可以撤销。关闭后直接删除。</string>
+    <plurals name="fa_picked">
+        <item quantity="other">已选 %1$d 项</item>
+    </plurals>
+    <plurals name="fa_items">
+        <item quantity="other">%1$d 项</item>
+    </plurals>
+    <plurals name="fa_delete_many">
+        <item quantity="other">删除这 %1$d 项？</item>
+    </plurals>
+    <plurals name="fa_delete_partly_kept">
+        <item quantity="other">其中 %1$d 项会直接删除、不能恢复，其余的 %2$d 天内可以在“最近删除”里找回。</item>
+    </plurals>
+    <plurals name="fa_deleted_many">
+        <item quantity="other">已删除 %1$d 项</item>
+    </plurals>
+    <plurals name="fa_conflicts">
+        <item quantity="other">这里已经有 %1$d 个同名的：</item>
+    </plurals>
+    <plurals name="fa_moved_many">
+        <item quantity="other">已把 %1$d 项移动到 %2$s</item>
+    </plurals>
+    <plurals name="fa_copied_many">
+        <item quantity="other">已把 %1$d 项复制到 %2$s</item>
+    </plurals>
+    <plurals name="fa_trash_remove_many">
+        <item quantity="other">将彻底删除 %1$d 项，不能恢复。</item>
+    </plurals>
+</resources>

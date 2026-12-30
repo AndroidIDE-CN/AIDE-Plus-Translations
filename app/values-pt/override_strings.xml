@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="override_command">Substituir métodos…</string>
+    <string name="override_title_in">Substituir em %1$s</string>
+    <string name="override_filter">Filtrar</string>
+    <string name="override_write">Inserir</string>
+    <string name="override_none">Nada para substituir aqui, ou o projeto ainda está a ser analisado</string>
+    <string name="override_none_java">Nada para substituir. Coloque o cursor numa linha vazia dentro da classe, fora dos métodos.</string>
+    <string name="override_no_class">Coloque o cursor dentro da classe cujos métodos quer substituir</string>
+    <string name="override_unfinished">Esta classe está incompleta. Acrescente primeiro as chavetas em falta.</string>
+    <string name="override_changed">O código mudou. Tente novamente.</string>
+</resources>

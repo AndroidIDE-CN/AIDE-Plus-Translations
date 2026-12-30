@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="ppro_title">Shrinking rules</string>
+    <string name="ppro_empty">No rules yet</string>
+    <string name="ppro_empty_hint">Use the add button above to start from a common rule.</string>
+    <string name="ppro_error">Line %1$d is not a valid rule. Tap to fix it in the source.</string>
+    <string name="ppro_add">Add rule</string>
+    <string name="ppro_edit">Edit rule</string>
+    <string name="ppro_delete">Delete rule</string>
+    <string name="ppro_kind">What to do</string>
+    <string name="ppro_class">Class</string>
+    <string name="ppro_value">Value</string>
+    <string name="ppro_members">Members, one per line</string>
+    <string name="ppro_allow_rename">Allow renaming</string>
+    <string name="ppro_allow_remove">Allow removing when unused</string>
+    <string name="ppro_wrong">This is not a valid value.</string>
+    <string name="ppro_wrong_class">Write class, interface or enum followed by a name.</string>
+    <string name="ppro_group_keep">Keep</string>
+    <string name="ppro_group_assume">Assume</string>
+    <string name="ppro_group_warning">Warnings</string>
+    <string name="ppro_group_attribute">Attributes</string>
+    <string name="ppro_group_option">Options</string>
+    <string name="ppro_keep">Keep classes and members</string>
+    <string name="ppro_keep_members">Keep only the members</string>
+    <string name="ppro_keep_with_members">Keep classes that have these members</string>
+    <string name="ppro_keep_names">Keep names if used</string>
+    <string name="ppro_keep_member_names">Keep member names if used</string>
+    <string name="ppro_keep_with_member_names">Keep names of classes with these members if used</string>
+    <string name="ppro_remove_calls">Remove these calls</string>
+    <string name="ppro_dontwarn">Hide warnings</string>
+    <string name="ppro_dontnote">Hide notes</string>
+    <string name="ppro_keep_attributes">Keep attributes</string>
+    <string name="ppro_dontobfuscate">Do not rename anything</string>
+    <string name="ppro_dontshrink">Do not remove unused code</string>
+    <string name="ppro_dontoptimize">Do not optimize</string>
+    <string name="ppro_template_class">Keep one class</string>
+    <string name="ppro_template_package">Keep a package</string>
+    <string name="ppro_template_members">Keep the fields of a class</string>
+    <string name="ppro_template_annotated">Keep classes marked @Keep</string>
+    <string name="ppro_template_native">Keep native method names</string>
+    <string name="ppro_template_enum">Keep enum values</string>
+    <string name="ppro_template_parcelable">Keep Parcelable CREATOR</string>
+    <string name="ppro_template_javascript">Keep methods called from JavaScript</string>
+    <string name="ppro_template_remove_log">Remove Log.v and Log.d</string>
+    <string name="ppro_template_line_numbers">Keep line numbers in stack traces</string>
+    <string name="ppro_template_annotations">Keep annotations and generic types</string>
+    <string name="ppro_template_dontwarn">Hide warnings about a package</string>
+    <plurals name="ppro_status">
+        <item quantity="one">%d rule</item>
+        <item quantity="other">%d rules</item>
+    </plurals>
+</resources>

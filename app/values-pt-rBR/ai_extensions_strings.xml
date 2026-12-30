@@ -186,4 +186,7 @@
     <string name="ai_ext_effective_policy">Política efetiva: %1$s</string>
     <string name="ai_ext_policy_pending">Salve na página Segurança para aplicar estas escolhas à próxima mensagem. O modo somente leitura tem prioridade sobre configurações individuais.</string>
     <string name="ai_ext_policy_applied">As alterações da política são salvas imediatamente e aplicadas à próxima mensagem. O modo somente leitura tem prioridade sobre configurações individuais.</string>
+    <string name="ai_ext_batch_delete">Excluir seleção</string>
+    <string name="ai_ext_batch_auto_confirm">Ferramentas selecionadas que normalmente perguntam primeiro: %1$d. Podem alterar arquivos, executar comandos ou acessar serviços externos e passam a ser executadas sem perguntar.</string>
+    <string name="ai_ext_batch_delete_servers">Excluir os servidores selecionados (%1$d)?</string>
 </resources>

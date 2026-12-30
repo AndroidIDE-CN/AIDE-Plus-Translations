@@ -31,4 +31,8 @@
     <string name="toolchain_command_timeout">O comando excedeu o tempo limite: %1$s</string>
     <string name="toolchain_check_failed">A verificação da ferramenta falhou (saída %1$d): %2$s</string>
     <string name="toolchain_unknown_version">Versão desconhecida da ferramenta.</string>
+    <string name="toolchain_mirror_note">As transferências do NDK, do CMake, dos servidores de linguagem e das ferramentas de IA usam esta origem. O NDK e o CMake continuam a ser verificados pelo tamanho e pelo SHA-256 registrados no aplicativo. A lista de versões dos outros componentes é lida primeiro do GitHub; se só for possível lê-la por esta origem, isso é indicado antes da instalação. Os espelhos públicos podem limitar a velocidade, mudar de domínio ou encerrar; se um falhar, a instalação continua pela conexão direta.</string>
+    <string name="toolchain_local_boundary">O aplicativo principal e este aplicativo compartilham um ambiente de execução. As versões do projeto têm preferência; as versões ausentes são substituídas pelas versões predefinidas mais recentes disponíveis neste ambiente.</string>
+    <string name="toolchain_provider_boundary">As ferramentas são detectadas e executadas pela API do fornecedor Shell; o fornecedor define a conexão. NDK, CMake e Ninja permanecem neste ambiente. As versões do projeto têm preferência; as versões ausentes usam a escolhida para este ambiente em Versões predefinidas e, depois, a mais recente disponível. O projeto e os resultados têm de ser compartilhados; o mapeamento de caminhos não sincroniza arquivos.</string>
+    <string name="toolchain_provider_pending">Ainda não detectado</string>
 </resources>

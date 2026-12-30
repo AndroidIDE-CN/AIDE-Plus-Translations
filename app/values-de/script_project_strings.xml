@@ -21,7 +21,7 @@
     <string name="script_project_kind_lua_plugin">AIDE+-Plugin (Lua)</string>
     <string name="script_project_runs_plugin">„Ausführen“ verpackt das Plugin und fragt, ob es importiert werden soll.</string>
     <string name="script_project_runs">Ausführen startet: %1$s</string>
-    <string name="script_project_tools_hint">Ausführen, Abhängigkeiten installieren und die anderen Projektaktionen laufen in einer Terminalumgebung; wechseln Sie sie im Build-Bereich (Build in der Schnellleiste) unter „Container“. Installieren Sie node, dart, flutter, php, python3, go, cargo oder lua zuerst in dieser Umgebung (zum Beispiel in einer Termux- oder Linux-Umgebung).</string>
+    <string name="script_project_tools_hint">Ausführen, Abhängigkeiten installieren und die anderen Projektaktionen laufen in einer Terminalumgebung; wechseln Sie sie im Build-Bereich (Build in der Schnellleiste) unter „Container“. Installieren Sie node, dart, flutter, php, python3, go, cargo oder lua zuerst in dieser Umgebung (zum Beispiel in einer Linux-Umgebung).</string>
     <string name="script_project_started">Im Terminal gestartet: %1$s</string>
     <string name="script_project_install_started">Wird im Hintergrund installiert: %1$s</string>
     <string name="script_project_tool_missing">%1$s wurde in %2$s nicht gefunden. Installieren Sie es zuerst dort oder wählen Sie im Build-Bereich unter „Container“ eine andere Umgebung.</string>
@@ -66,9 +66,9 @@
     <string name="runtime_environment_auto">Automatisch (die mit den benötigten Programmen)</string>
     <string name="runtime_none">Dieses Projekt benötigt keine weiteren Programme</string>
     <string name="runtime_plugin_runs">„%1$s“ führt dieses Projekt über das Plug-in aus; die folgenden Programme werden nur im Terminal benötigt.</string>
-    <string name="runtime_no_environment">In der System-Shell lassen sich diese Programme nicht installieren. Installiere zuerst eine Linux- oder Termux-Umgebung.</string>
+    <string name="runtime_no_environment">In der System-Shell lassen sich diese Programme nicht installieren. Installiere zuerst eine Linux-Umgebung.</string>
     <string name="runtime_install_title">%1$s installieren</string>
-    <string name="runtime_install_message">Diese Befehle werden in „%1$s“ ausgeführt:</string>
+    <string name="runtime_install_message">Schlägt ein Download oder eine Paketquelle fehl, repariert AIDE+ das und versucht es noch einmal, bei Bedarf vorübergehend über einen anderen Spiegelserver. Diese Befehle werden in „%1$s“ ausgeführt:</string>
     <string name="runtime_install_run">Im Terminal ausführen</string>
     <string name="runtime_install_started">Installation läuft im Terminal. Führe das Projekt danach erneut aus.</string>
     <string name="runtime_install_failed">Installation konnte nicht gestartet werden: %1$s</string>

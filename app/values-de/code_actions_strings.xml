@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="code_actions_command">Schnellkorrekturen und Refactoring…</string>
+    <string name="code_actions_title">Schnellkorrekturen und Refactoring</string>
+    <string name="code_actions_none">Hier gibt es nichts zu korrigieren oder umzubauen</string>
+    <string name="code_actions_no_imports">Keine Importe zu ordnen, oder dieser Sprachserver kann es nicht</string>
+    <string name="code_actions_no_edit">Der Sprachserver hat keine Änderungen geliefert</string>
+    <string name="code_actions_unsupported">Diese Aktion erstellt, benennt oder löscht Dateien, was hier nicht möglich ist</string>
+    <string name="code_actions_show_fixes">Korrekturen anzeigen</string>
+    <string name="code_actions_no_fixes">Für dieses Problem gibt es keine Schnellkorrektur</string>
+    <string name="surround_command">Umschließen mit…</string>
+</resources>

@@ -9,6 +9,9 @@
     <string name="home_copy_path">Copy path</string>
     <string name="home_path_copied">Path copied</string>
     <string name="hm_plugin_import">Import plugin</string>
+    <string name="hm_plugin_open_with">Import AIDE+ plugin</string>
+    <string name="hm_file_open_copy">Opened a copy: %1$s. Changes are not written back to the original file.</string>
+    <string name="hm_file_open_failed">Cannot open this file: %1$s</string>
     <string name="hm_plugins_installed">Installed plugins</string>
     <string name="hm_plugins_empty_title">No third-party plugins yet</string>
     <string name="hm_plugins_empty_message">Import an .aplug package to add previews, Markdown extensions, decompilers and more.</string>
@@ -92,7 +95,6 @@
     <string name="hm_detail_info">Information</string>
     <string name="hm_detail_source">Source</string>
     <string name="hm_source_builtin">Built into AIDE+ %1$s</string>
-    <string name="hm_source_plugin">Plugin file %1$s</string>
     <string name="hm_components_enabled">%1$d of %2$d on</string>
     <string name="hm_plugins_builtin">Built-in features</string>
     <string name="hm_list_separator">,\u0020</string>
@@ -105,11 +107,11 @@
     <string name="hm_lsp_given_up">Failed to start, gave up</string>
     <string name="hm_lsp_install">Install language server</string>
     <string name="hm_lsp_install_title">Install %1$s</string>
-    <string name="hm_lsp_install_message">These commands run in a new terminal session in “%1$s”. Once they finish, the language server starts the next time you open a matching file, no restart needed.</string>
+    <string name="hm_lsp_install_message">These commands run in a new terminal session in “%1$s”. Once they finish, the language server starts the next time you open a matching file, no restart needed. If a download or package source fails, AIDE+ repairs it and tries once more, temporarily through another mirror if needed.</string>
     <string name="hm_lsp_install_third_party">The commands come from the plugin “%1$s”. Read them before installing.</string>
     <string name="hm_lsp_install_run">Install</string>
     <string name="hm_lsp_install_started">Installing in the terminal…</string>
-    <string name="hm_lsp_install_no_package_manager">The language server runs in “%1$s”, which has no package manager. Choose a Termux or Linux environment as the build container in the build panel, then install again.</string>
+    <string name="hm_lsp_install_no_package_manager">The language server runs in “%1$s”, which has no package manager. Choose a Linux environment as the build container in the build panel, then install again.</string>
     <string name="hm_lsp_install_no_steps">This plugin has no install commands for “%1$s”. Install the server yourself as the plugin\'s README describes.</string>
     <string name="hm_lsp_install_failed">Could not open the terminal: %1$s</string>
     <string name="hm_lsp_details">Language server details</string>
@@ -135,6 +137,8 @@
     <string name="hm_official_install_action">Install %1$s</string>
     <string name="hm_official_update_action">Update %1$s</string>
     <string name="hm_official_install_failed">Could not install %1$s</string>
+    <string name="hm_catalog_network">The plugin list could not be downloaded. This is a problem with your network connection: check Wi-Fi, mobile data, VPN or proxy.</string>
+    <string name="hm_official_network">Neither the official source nor the built-in mirrors could be reached. This is a problem with your network connection: check Wi-Fi, mobile data, VPN or proxy, then try again.</string>
     <string name="hm_official_mismatch">The downloaded file does not match the plugin list, so it was discarded. If you use a GitHub mirror, it may have returned something else.</string>
     <string name="hm_source_official">AIDE+ official plugins (SHA-256 verified)</string>
     <string name="hm_official_update_title">Version %1$s is available</string>

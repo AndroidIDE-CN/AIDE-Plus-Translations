@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="progress_opening_project">Opening project…</string>
+    <string name="progress_reloading_project">Reloading project…</string>
+    <string name="progress_creating_flavor">Creating flavor…</string>
+    <string name="progress_deleting">Deleting…</string>
+    <string name="icon_library_install_failed">The icons could not be downloaded or unpacked: %1$s</string>
+    <string name="icon_library_retry">Try again</string>
+</resources>

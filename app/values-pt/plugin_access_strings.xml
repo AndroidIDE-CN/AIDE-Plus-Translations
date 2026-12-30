@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pa_section">Interfaces usadas pelo código</string>
+    <string name="pa_note">Resultado da análise do pacote e das bibliotecas incluídas. Chamadas montadas durante a execução podem não aparecer. Um plugin tem sempre todas as permissões do AIDE+.</string>
+    <string name="pa_none">Nenhuma interface relevante encontrada</string>
+    <string name="pa_unreadable">Não foi possível ler o código</string>
+    <string name="pa_features">Recursos do AIDE+: %1$s</string>
+    <string name="pa_templates">Modelos de projeto</string>
+    <string name="pa_settings">Configurações</string>
+    <string name="pa_languages">Linguagens adicionadas pelo código</string>
+    <string name="pa_ai">Usar o modelo de IA configurado por você</string>
+    <string name="pa_network">Acessar a rede</string>
+    <string name="pa_process">Executar programas no dispositivo</string>
+    <string name="pa_server">Iniciar um servidor de linguagem</string>
+    <string name="pa_terminal">Usar o terminal ou o console</string>
+    <string name="pa_files">Gravar ou excluir arquivos (talvez só os próprios dados)</string>
+    <string name="pa_code">Carregar outro código ou bibliotecas nativas</string>
+    <string name="pa_reflection">Acessar interfaces internas por reflexão</string>
+    <string name="pa_clipboard">Usar a área de transferência</string>
+    <string name="pa_apps">Ver ou instalar aplicativos</string>
+    <string name="pa_edit">propor alterações em arquivos do projeto</string>
+    <string name="pa_project">ler a estrutura do projeto</string>
+    <string name="pa_build">participar da compilação</string>
+    <string name="pa_editor">ações, conclusão e realce no editor</string>
+    <string name="pa_preview">visualização de arquivos</string>
+    <string name="pa_actions">ações de menu e navegação</string>
+    <string name="pa_mcp">ferramentas para o assistente de IA e MCP</string>
+    <string name="pa_language">suporte a linguagens e descompiladores</string>
+    <string name="pa_content">modelos de projeto e cursos</string>
+    <string name="pa_unsafe">Aviso de segurança: %1$s</string>
+    <string name="pa_unsafe_row">Problema de segurança, toque para ver detalhes</string>
+    <string name="pa_unsafe_title">%1$s %2$s tem um problema de segurança</string>
+    <string name="pa_unsafe_fixed">A versão %1$s corrige isso. Atualize assim que possível.</string>
+    <string name="pa_unsafe_needs_host">A versão %1$s corrige isso, mas precisa de um AIDE+ mais novo. Atualize o AIDE+ primeiro ou desative o plugin por enquanto.</string>
+    <string name="pa_unsafe_no_fix">Ainda não há versão corrigida. Desative o plugin até ela sair.</string>
+    <string name="pa_unsafe_update">Atualizar</string>
+    <string name="pa_unsafe_disable">Desativar</string>
+    <string name="pa_unsafe_later">Depois</string>
+</resources>

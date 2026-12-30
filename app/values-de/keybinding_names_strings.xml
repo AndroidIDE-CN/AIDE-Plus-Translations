@@ -10,6 +10,7 @@
     <string name="kb_name_files_delete">Dateien - Löschen</string>
     <string name="kb_name_files_context_menu">Dateien - Kontextmenü öffnen</string>
     <string name="kb_name_files_rename">Dateien - Umbenennen</string>
+    <string name="kb_name_find_action">Aktion suchen</string>
     <string name="kb_name_find_extended_usages">Erweiterte Verwendungen suchen</string>
     <string name="kb_name_go_back">Zurück</string>
     <string name="kb_name_go_forward">Vorwärts</string>

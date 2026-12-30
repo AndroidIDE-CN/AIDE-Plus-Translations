@@ -25,6 +25,7 @@
     <string name="java_fix_remove_final">去掉 %1$s 的 final</string>
     <string name="java_fix_make_static">将 %1$s 改为 static</string>
     <string name="java_fix_remove_private">去掉 %1$s 的 private</string>
+    <string name="java_fix_widen_visibility">将 %1$s 改为 %2$s</string>
     <string name="java_fix_remove_cast">删除多余的类型转换</string>
     <string name="java_fix_add_cases">补全缺少的 case</string>
     <string name="java_fix_add_default">添加 default 分支</string>
@@ -36,4 +37,6 @@
     <string name="java_fix_remove_declaration">删除 %1$s</string>
     <string name="java_fix_remove_unreachable">删除无法执行到的代码</string>
     <string name="java_fix_add_serial_version">添加 serialVersionUID</string>
+    <string name="java_fix_add_permits">把 %1$s 加进 %2$s 的 permits</string>
+    <string name="java_fix_add_supertype">让 %1$s 继承 %2$s</string>
 </resources>

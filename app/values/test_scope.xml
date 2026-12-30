@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="scope_main">Main %1$d</string>
+    <string name="scope_unit">Tests %1$d</string>
+    <string name="scope_all">All %1$d</string>
+    <string name="scope_run">This run %1$d</string>
+    <string name="scope_modules">All modules</string>
+    <string name="scope_find_module">Find module</string>
+    <string name="scope_notify">Main %1$d · Tests %2$d</string>
+    <string name="scope_file">%1$s · %2$s</string>
+    <string name="scope_copy_all">Copy all modules and sources</string>
+    <string name="scope_module_test">Run tests in %1$s</string>
+    <string name="scope_module_failed">%1$s failed to compile</string>
+    <string name="scope_module_title">Module · %1$s</string>
+    <string name="scope_choose">Choose module or run all</string>
+    <string name="scope_summary">Modules: %1$d · Failed to prepare: %2$d · Failed tests: %3$d</string>
+    <string name="scope_prepare_error">%1$s could not run</string>
+    <string name="scope_test_file">%1$s / test · %2$s</string>
+</resources>

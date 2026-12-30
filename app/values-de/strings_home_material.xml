@@ -9,6 +9,9 @@
     <string name="home_copy_path">Pfad kopieren</string>
     <string name="home_path_copied">Pfad kopiert</string>
     <string name="hm_plugin_import">Plugin importieren</string>
+    <string name="hm_plugin_open_with">AIDE+-Plugin importieren</string>
+    <string name="hm_file_open_copy">Kopie geöffnet: %1$s. Änderungen werden nicht in die Originaldatei zurückgeschrieben.</string>
+    <string name="hm_file_open_failed">Diese Datei kann nicht geöffnet werden: %1$s</string>
     <string name="hm_plugins_installed">Installierte Plugins</string>
     <string name="hm_plugins_empty_title">Noch keine Plugins von Drittanbietern</string>
     <string name="hm_plugins_empty_message">Importieren Sie ein .aplug-Paket, um Vorschauen, Markdown-Erweiterungen, Decompiler und mehr hinzuzufügen.</string>
@@ -92,7 +95,6 @@
     <string name="hm_detail_info">Informationen</string>
     <string name="hm_detail_source">Herkunft</string>
     <string name="hm_source_builtin">In AIDE+ %1$s integriert</string>
-    <string name="hm_source_plugin">Plugin-Datei %1$s</string>
     <string name="hm_components_enabled">%1$d von %2$d an</string>
     <string name="hm_plugins_builtin">Integrierte Funktionen</string>
     <string name="hm_list_separator">,\u0020</string>
@@ -105,11 +107,11 @@
     <string name="hm_lsp_given_up">Start fehlgeschlagen, aufgegeben</string>
     <string name="hm_lsp_install">Sprachserver installieren</string>
     <string name="hm_lsp_install_title">%1$s installieren</string>
-    <string name="hm_lsp_install_message">Diese Befehle laufen in einer neuen Terminalsitzung in „%1$s“. Danach startet der Sprachserver beim nächsten Öffnen einer passenden Datei, ohne Neustart.</string>
+    <string name="hm_lsp_install_message">Diese Befehle laufen in einer neuen Terminalsitzung in „%1$s“. Danach startet der Sprachserver beim nächsten Öffnen einer passenden Datei, ohne Neustart. Schlägt ein Download oder eine Paketquelle fehl, repariert AIDE+ das und versucht es noch einmal, bei Bedarf vorübergehend über einen anderen Spiegelserver.</string>
     <string name="hm_lsp_install_third_party">Die Befehle stammen vom Plugin „%1$s“. Lies sie vor der Installation durch.</string>
     <string name="hm_lsp_install_run">Installieren</string>
     <string name="hm_lsp_install_started">Installation im Terminal gestartet…</string>
-    <string name="hm_lsp_install_no_package_manager">Der Sprachserver läuft in „%1$s“, das keinen Paketmanager hat. Wähle im Build-Bereich eine Termux- oder Linux-Umgebung als Build-Container und installiere dann erneut.</string>
+    <string name="hm_lsp_install_no_package_manager">Der Sprachserver läuft in „%1$s“, das keinen Paketmanager hat. Wähle im Build-Bereich eine Linux-Umgebung als Build-Container und installiere dann erneut.</string>
     <string name="hm_lsp_install_no_steps">Dieses Plugin hat keine Installationsbefehle für „%1$s“. Installiere den Server selbst, wie in der README des Plugins beschrieben.</string>
     <string name="hm_lsp_install_failed">Terminal konnte nicht geöffnet werden: %1$s</string>
     <string name="hm_lsp_details">Details zum Sprachserver</string>
@@ -135,6 +137,8 @@
     <string name="hm_official_install_action">%1$s installieren</string>
     <string name="hm_official_update_action">%1$s aktualisieren</string>
     <string name="hm_official_install_failed">%1$s konnte nicht installiert werden</string>
+    <string name="hm_catalog_network">Die Plugin-Liste konnte nicht geladen werden. Das liegt an deiner Netzwerkverbindung: Prüfe WLAN, mobile Daten, VPN oder Proxy.</string>
+    <string name="hm_official_network">Weder die offizielle Quelle noch die integrierten Spiegel sind erreichbar. Das liegt an deiner Netzwerkverbindung: Prüfe WLAN, mobile Daten, VPN oder Proxy und versuche es erneut.</string>
     <string name="hm_official_mismatch">Die heruntergeladene Datei passt nicht zur Plugin-Liste und wurde verworfen. Falls du einen GitHub-Spiegel nutzt, hat er womöglich etwas anderes geliefert.</string>
     <string name="hm_source_official">Offizielle AIDE+-Plugins (SHA-256 geprüft)</string>
     <string name="hm_official_update_title">Version %1$s ist verfügbar</string>

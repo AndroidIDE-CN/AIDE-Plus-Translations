@@ -3,6 +3,7 @@
     <string name="hw_saf_explanation">Importar uma cópia local da pasta. O compilador precisa de arquivos locais. A importação não altera a origem; as edições não são sincronizadas automaticamente: use “Gravar alterações de volta” nas informações do projeto. Até 100.000 itens / 2 GiB.</string>
     <string name="hw_import">Importar cópia local</string>
     <string name="hw_importing">Importando projeto</string>
+    <string name="hw_import_progress">%1$d arquivos copiados</string>
     <string name="hw_already_imported">Já importado: %1$s. A cópia local foi mantida.</string>
     <string name="hw_complete">Projeto adicionado: %1$s. Toque nele na lista para editar.</string>
     <string name="hw_busy">Uma operação de projeto já está em andamento.</string>

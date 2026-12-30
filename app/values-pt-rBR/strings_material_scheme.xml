@@ -49,4 +49,8 @@ Depois, referencie as cores no tema da app, por exemplo colorPrimary → @color/
     <string name="material_scheme_new_project_dynamic">Manter as cores do papel de parede no Android 12+ (cor dinâmica)</string>
     <string name="material_scheme_new_project_failed">O projeto foi criado, mas o esquema de cores não foi gravado: %1$s</string>
     <string name="material_scheme_new_project_no_theme">não foi encontrado nenhum tema Material chamado %1$s no módulo</string>
+    <string name="material_scheme_export">Exportar arquivo</string>
+    <string name="material_scheme_preview_selection">Controles de seleção</string>
+    <string name="material_scheme_package_required">Insira o nome do pacote Kotlin deste projeto.</string>
+    <string name="material_scheme_package_invalid">Insira um nome de pacote Kotlin válido, p. ex. com.example.app.theme.</string>
 </resources>

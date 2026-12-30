@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="ai_mcp_enable_title">Local MCP server</string>
-    <string name="ai_mcp_enable_summary">Serve MCP on 127.0.0.1 so AI clients such as Claude Code or Codex in Termux can inspect the open project, read files and get AIDE+ code errors</string>
+    <string name="ai_mcp_enable_summary">Serve MCP on 127.0.0.1 so AI clients such as Claude Code or Codex in the terminal can inspect the open project, read files and get AIDE+ code errors</string>
     <string name="ai_mcp_writes_title">Allow file changes</string>
     <string name="ai_mcp_writes_summary">Let MCP clients call edit_file and write_file to modify project files</string>
     <string name="ai_mcp_port_title">Port</string>

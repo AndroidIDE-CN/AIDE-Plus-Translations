@@ -57,4 +57,5 @@
     <string name="semantic_highlight_changed_rows_summary">Bei neuer semantischer Hervorhebung nur die Zeilen neu zeichnen, deren Farben sich geändert haben, und gar nichts, wenn sie gleich bleiben. Ausschalten, um wie bisher jedes Mal die ganze Datei neu zu zeichnen.</string>
     <string name="textmate_js_html_title">JavaScript und HTML mit TextMate hervorheben</string>
     <string name="textmate_js_html_summary">.js- und .html-Dateien normaler Projekte mit der TextMate-Syntaxhervorhebung färben: modernes JavaScript sowie in HTML eingebettete Skripte und Stile. In Skriptprojekten bleibt es wie bisher. Ist TextMate aus, schlägt fehl oder läuft in eine Zeitüberschreitung, färbt die ursprüngliche Hervorhebung die Datei wie zuvor. Nach Änderung dieser Option die Datei erneut öffnen.</string>
+    <string name="format_xml_invalid">XML-Fehler in der Nähe von Zeile %1$d. Die Datei wurde nicht geändert.</string>
 </resources>

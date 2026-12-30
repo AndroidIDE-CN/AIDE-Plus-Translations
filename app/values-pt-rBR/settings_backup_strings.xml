@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_page_backup_summary">Exportar configurações, atalhos, snippets e configuração de IA</string>
+    <string name="settings_backup_category_file">Arquivo de backup</string>
+    <string name="settings_backup_export">Exportar configurações</string>
+    <string name="settings_backup_export_summary">Salvar em um arquivo, para reinstalar ou mudar de dispositivo</string>
+    <string name="settings_backup_restore">Restaurar de um arquivo</string>
+    <string name="settings_backup_restore_summary">As configurações atuais são salvas para que você possa desfazer</string>
+    <string name="settings_backup_undo_summary">Voltar às configurações anteriores</string>
+    <string name="settings_backup_undo_message">As configurações alteradas desde então também serão substituídas. Os perfis de IA e servidores MCP adicionados são mantidos.</string>
+    <string name="settings_backup_excluded_summary">Chaves, tokens e senhas de assinatura</string>
+    <string name="settings_backup_excluded_message">• Chaves de API, cabeçalhos, tokens de acesso e senhas Git guardadas\n• Keystore e senhas de assinatura\n• Permissões de root, instalação, controle do dispositivo e acesso MCP, e aprovações de ferramentas de IA\n• Variáveis e comandos de compilação no terminal\n• Projetos, plugins, toolchains, ambientes de terminal e conversas de IA\n\nO arquivo contém o seu nome e email do Git. Em outro dispositivo, será preciso inserir as chaves novamente.</string>
+    <string name="settings_backup_section_settings">Configurações do editor, linguagens e compilação</string>
+    <string name="settings_backup_exported">Configurações exportadas</string>
+    <string name="settings_backup_export_failed">Não foi possível escrever o arquivo de backup</string>
+    <string name="settings_backup_invalid">Isto não é um backup de configurações do AIDE+ ou o arquivo está danificado. Nada foi alterado.</string>
+    <string name="settings_backup_restore_failed">Não foi possível salvar as configurações atuais, por isso nada foi alterado.</string>
+    <string name="settings_backup_undo_failed">Não foi possível ler as configurações anteriores.</string>
+    <string name="settings_backup_result_credentials">Insira novamente as chaves dos serviços de IA, tradução ou MCP.</string>
+    <string name="settings_backup_result_restart">Algumas configurações só têm efeito após reiniciar o AIDE+.</string>
+</resources>

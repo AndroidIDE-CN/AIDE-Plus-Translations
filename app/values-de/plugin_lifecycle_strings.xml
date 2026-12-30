@@ -8,11 +8,10 @@
     <string name="plh_banner_install">Installieren</string>
     <string name="plh_banner_enable">Aktivieren</string>
     <string name="plh_banner_downloading">Plugin %1$s wird heruntergeladen…</string>
-    <string name="plh_catalog_loading">Die offizielle Plugin-Liste wird geladen. Bitte gleich noch einmal versuchen.</string>
     <string name="plh_plugin_enabled_toast">Plugin %1$s aktiviert</string>
     <string name="plh_settings_group">Sprach-Plugins</string>
-    <string name="plh_settings_hints_title">Sprach-Plugins vorschlagen</string>
-    <string name="plh_settings_hints_summary">Projekte, die ein Sprach-Plugin benötigen, in der Projektliste kennzeichnen und beim Öffnen ihrer Dateien die Installation anbieten</string>
+    <string name="plh_settings_hints_title">Plugins vorschlagen</string>
+    <string name="plh_settings_hints_summary">Projekte, die ein Plugin benötigen, in der Projektliste kennzeichnen und beim Öffnen eines passenden Projekts oder einer Datei die Installation anbieten</string>
     <string name="plh_templates_provided">Aus Plugins</string>
     <string name="plh_template_source">Plugin %1$s</string>
     <string name="plh_uninstall_title">%1$s deinstallieren?</string>
@@ -49,4 +48,6 @@
     <string name="plh_tool_forget">Eintrag löschen</string>
     <string name="plh_tool_remove_run">Entfernen</string>
     <string name="plh_tool_env_missing">Die Terminal-Umgebung %1$s existiert nicht mehr</string>
+    <string name="plh_compiling">Plugin wird kompiliert, das kann einige Sekunden dauern…</string>
+    <string name="plh_compile_failed">Der Code des Plugins konnte nicht kompiliert werden: %1$s</string>
 </resources>

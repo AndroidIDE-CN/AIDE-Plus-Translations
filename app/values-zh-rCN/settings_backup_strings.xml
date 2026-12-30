@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_page_backup">备份与恢复</string>
+    <string name="settings_page_backup_summary">导出设置、快捷键、代码片段与 AI 配置</string>
+    <string name="settings_backup_category_file">备份文件</string>
+    <string name="settings_backup_category_privacy">隐私</string>
+    <string name="settings_backup_export">导出设置</string>
+    <string name="settings_backup_export_summary">保存成一个文件，重装或换设备时用</string>
+    <string name="settings_backup_restore">从文件恢复</string>
+    <string name="settings_backup_restore_summary">恢复前会留一份当前设置，可以撤销</string>
+    <string name="settings_backup_undo">撤销上次恢复</string>
+    <string name="settings_backup_undo_summary">回到恢复之前的设置</string>
+    <string name="settings_backup_undo_message">恢复之后改过的设置也会一起退回。恢复时加进来的 AI 配置与 MCP 服务会留着。</string>
+    <string name="settings_backup_undo_action">撤销</string>
+    <string name="settings_backup_excluded">不会导出的内容</string>
+    <string name="settings_backup_excluded_summary">密钥、令牌与签名口令等</string>
+    <string name="settings_backup_excluded_message">• API Key、请求头、访问令牌、保存的 Git 密码\n• 签名密钥库与口令\n• Root、安装方式、操控手机、MCP 访问等授权，以及 AI 工具的自动允许\n• 终端构建的变量与命令\n• 项目、插件、工具链、终端环境与 AI 对话\n\n文件里有你的 Git 姓名与邮箱。换设备恢复后，密钥需要重新填写。</string>
+    <string name="settings_backup_section_settings">编辑器、语言与构建设置</string>
+    <string name="settings_backup_section_appearance">主题与高亮颜色</string>
+    <string name="settings_backup_section_keys">快捷键、符号栏与工具栏</string>
+    <string name="settings_backup_section_snippets">代码片段</string>
+    <string name="settings_backup_section_ai">AI 与翻译</string>
+    <string name="settings_backup_export_action">导出</string>
+    <string name="settings_backup_restore_action">恢复</string>
+    <string name="settings_backup_exported">设置已导出</string>
+    <string name="settings_backup_exported_partly">已导出，这些读不出来没有导出：%1$s</string>
+    <string name="settings_backup_export_failed">备份文件写入失败</string>
+    <string name="settings_backup_invalid">这不是 AIDE+ 的设置备份，或者文件已损坏。没有改动任何设置。</string>
+    <string name="settings_backup_newer">这份备份由更新版本的 AIDE+ 导出，请先更新应用。</string>
+    <string name="settings_backup_restore_failed">当前设置没能存下来，所以没有恢复。</string>
+    <string name="settings_backup_undo_failed">读不出恢复之前的设置。</string>
+    <string name="settings_backup_result_restored">已恢复：%1$s</string>
+    <string name="settings_backup_result_failed">没能恢复：%1$s</string>
+    <string name="settings_backup_result_skipped">有些项在这台设备上不能用，已跳过：%1$d 项</string>
+    <string name="settings_backup_result_credentials">AI、翻译或 MCP 服务的密钥需要重新填写。</string>
+    <string name="settings_backup_result_undo_profile">如果撤销这次恢复，之后请在 AI 配置里选“%1$s”，才会用回原来的密钥。</string>
+    <string name="settings_backup_result_restart">部分设置重启 AIDE+ 后生效。</string>
+    <string name="settings_backup_kept_profile">恢复前的配置</string>
+</resources>

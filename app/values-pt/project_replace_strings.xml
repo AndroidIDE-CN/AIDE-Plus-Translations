@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="rp_title">Substituir no projeto</string>
+    <string name="rp_find">Localizar</string>
+    <string name="rp_with">Substituir por</string>
+    <string name="rp_files">Filtro de arquivos</string>
+    <string name="rp_files_help">Por exemplo: *.java, app/src/**, !*Test.java</string>
+    <string name="rp_match_case">Diferenciar maiúsculas</string>
+    <string name="rp_whole_word">Palavras inteiras</string>
+    <string name="rp_regex">Regex</string>
+    <string name="rp_preview">Visualizar</string>
+    <string name="rp_replace">Substituir</string>
+    <string name="rp_undo">Desfazer</string>
+    <string name="rp_idle_title">Visualize primeiro</string>
+    <string name="rp_idle_message">Nada é gravado até você confirmar. Os arquivos não salvos são salvos ao visualizar.</string>
+    <string name="rp_none_title">Nenhuma ocorrência</string>
+    <string name="rp_none_message">Verifique as opções e o filtro de arquivos. Saídas de compilação e arquivos binários não são pesquisados.</string>
+    <string name="rp_searching">Pesquisando…</string>
+    <string name="rp_writing">Substituindo…</string>
+    <string name="rp_summary">%1$s em %2$s</string>
+    <string name="rp_truncated">Ocorrências demais. Só as primeiras são listadas; restrinja a pesquisa para ver as demais.</string>
+    <string name="rp_too_large">Não pesquisados por causa do tamanho: %1$s</string>
+    <string name="rp_undecodable">Estes arquivos contêm ocorrências, mas não são alterados porque a codificação do texto é desconhecida: %1$s</string>
+    <string name="rp_confirm_title">Substituir as ocorrências selecionadas?</string>
+    <string name="rp_confirm_message">Isso altera %1$s. O conteúdo atual é guardado antes no histórico local.</string>
+    <string name="rp_confirm_message_no_history">Isso altera %1$s. O histórico local está desativado nas Configurações, portanto o conteúdo atual não é guardado nele.</string>
+    <string name="rp_done_title">Substituição concluída: %1$s</string>
+    <string name="rp_done_message">O conteúdo anterior está guardado no histórico local.</string>
+    <string name="rp_undone_title">Restaurado: %1$s</string>
+    <string name="rp_skipped_changed">Não alterado porque o arquivo foi modificado nesse meio-tempo: %1$s</string>
+    <string name="rp_skipped_failed">Não foi possível gravar %1$s: %2$s</string>
+    <string name="rp_select_file">Selecionar todas as ocorrências em %1$s</string>
+    <string name="rp_select_line">Substituir na linha %1$d</string>
+    <string name="rp_line_deleted">(linha removida)</string>
+    <plurals name="rp_matches">
+        <item quantity="one">%1$d ocorrência</item>
+        <item quantity="other">%1$d ocorrências</item>
+    </plurals>
+    <plurals name="rp_file_count">
+        <item quantity="one">%1$d arquivo</item>
+        <item quantity="other">%1$d arquivos</item>
+    </plurals>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="editor_paste_recent">Paste recent copy…</string>
+    <string name="editor_paste_recent_empty">Nothing copied in the editor yet. Text you copy or cut there is listed here until the app closes.</string>
+    <string name="editor_paste_recent_blank">(blank)</string>
+    <string name="editor_toggle_case">Toggle upper/lower case</string>
+    <string name="editor_complete_line">Complete this line</string>
+    <string name="editor_new_line_below">New line below</string>
+    <string name="editor_next_same_word">Next same word</string>
+    <string name="editor_previous_same_word">Previous same word</string>
+    <string name="editor_last_edit">Go to last edit</string>
+    <string name="editor_previous_file">Switch to previous file</string>
+    <string name="editor_last_edit_none">No earlier edit</string>
+    <string name="editor_previous_file_none">No other open file</string>
+    <string name="editor_lines">Lines</string>
+    <string name="editor_join_lines">Join lines</string>
+    <string name="editor_sort_lines">Sort lines</string>
+    <string name="editor_sort_lines_select">Select at least two lines to sort</string>
+    <string name="editor_shrink_selection">Shrink selection</string>
+    <string name="editor_shrink_selection_none">No smaller selection to go back to</string>
+    <string name="editor_reopen_closed">Reopen closed file</string>
+    <string name="editor_reopen_none">No recently closed file</string>
+    <string name="same_words_command">Edit same words together</string>
+    <string name="same_words_started">Editing %1$d places together. Move the cursor away to stop.</string>
+    <string name="same_words_only_one">It appears only once in this file</string>
+    <string name="same_words_no_word">Put the cursor on a word, or select text within one line</string>
+    <string name="same_words_too_many">Too many places to edit together. Use Replace instead.</string>
+    <string name="compare_command">Compare…</string>
+    <string name="compare_title">Compare</string>
+    <string name="compare_with">Compare %1$s with</string>
+    <string name="compare_with_current">Compare with file being edited</string>
+    <string name="compare_clipboard">Clipboard</string>
+    <string name="compare_selection">%1$s (selection)</string>
+    <string name="compare_clipboard_empty">There is no text on the clipboard</string>
+    <string name="compare_too_large">Too large to compare</string>
+    <string name="compare_not_text">This file is not text or cannot be read</string>
+    <plurals name="editor_paste_recent_lines">
+        <item quantity="one">%d line</item>
+        <item quantity="other">%d lines</item>
+    </plurals>
+</resources>

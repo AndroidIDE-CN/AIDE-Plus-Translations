@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="find_next">Nächster Treffer</string>
+    <string name="find_previous">Vorheriger Treffer</string>
+    <string name="find_close">Suche schließen</string>
+    <string name="find_in_lines">Ausgewählte Zeilen</string>
+    <string name="find_show_replace">Ersetzen anzeigen</string>
+    <string name="find_hide_replace">Ersetzen ausblenden</string>
+    <string name="find_replace_all">Alle ersetzen</string>
+    <string name="find_none">Keine Treffer</string>
+    <string name="find_bad_regex">Regex ungültig</string>
+    <string name="find_passed_start">Anfang erreicht, weiter vom Ende</string>
+    <string name="find_read_only">Diese Datei kann gerade nicht bearbeitet werden</string>
+    <string name="find_next_result">Nächstes Suchergebnis</string>
+    <string name="find_previous_result">Vorheriges Suchergebnis</string>
+    <string name="find_close_results">Suchergebnisse schließen</string>
+    <string name="find_result_list">Alle Ergebnisse anzeigen</string>
+    <string name="find_result_position">%1$d von %2$d · %3$s</string>
+    <string name="find_recent">Letzte Suchen</string>
+    <plurals name="find_count">
+        <item quantity="one">%1$s Treffer</item>
+        <item quantity="other">%1$s Treffer</item>
+    </plurals>
+    <plurals name="find_replaced">
+        <item quantity="one">%1$d Treffer ersetzt</item>
+        <item quantity="other">%1$d Treffer ersetzt</item>
+    </plurals>
+    <string name="error_bar_list">Alle Fehler anzeigen</string>
+    <string name="error_bar_close">Fehlerleiste schließen</string>
+    <string name="error_bar_fixed">Dieser Fehler ist behoben</string>
+    <string name="error_bar_none">Keine Fehler mehr</string>
+    <string name="error_bar_no_fix">Für diesen Fehler gibt es keine Korrektur</string>
+    <plurals name="error_bar_left">
+        <item quantity="one">Noch %1$d Fehler</item>
+        <item quantity="other">Noch %1$d Fehler</item>
+    </plurals>
+</resources>

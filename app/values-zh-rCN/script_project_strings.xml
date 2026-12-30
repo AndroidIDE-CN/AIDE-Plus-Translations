@@ -21,7 +21,7 @@
     <string name="script_project_kind_lua_plugin">AIDE+ 插件（Lua）</string>
     <string name="script_project_runs_plugin">运行会打包插件，然后询问是否导入。</string>
     <string name="script_project_runs">运行时执行：%1$s</string>
-    <string name="script_project_tools_hint">运行、安装依赖等工程动作在终端环境中执行（快捷工具栏“构建”面板里的“容器”可以切换），需要先在该环境里装好 node、dart、flutter、php、python3、go、cargo 或 lua（例如 Termux 或 Linux 环境）。</string>
+    <string name="script_project_tools_hint">运行、安装依赖等工程动作在终端环境中执行（快捷工具栏“构建”面板里的“容器”可以切换），需要先在该环境里装好 node、dart、flutter、php、python3、go、cargo 或 lua（例如 Linux 环境）。</string>
     <string name="script_project_started">已在终端里执行：%1$s</string>
     <string name="script_project_install_started">正在后台安装：%1$s</string>
     <string name="script_project_tool_missing">%2$s 里没有 %1$s。请先在里面安装，或在“构建”面板的“容器”里换一个环境。</string>
@@ -66,9 +66,9 @@
     <string name="runtime_environment_auto">自动（选装了所需程序的那个）</string>
     <string name="runtime_none">这个项目不需要额外的程序</string>
     <string name="runtime_plugin_runs">“%1$s”由插件自己运行这个项目，下面的程序只在终端里用得到。</string>
-    <string name="runtime_no_environment">系统 shell 里装不了这些程序，请先安装一个 Linux 或 Termux 环境。</string>
+    <string name="runtime_no_environment">系统 shell 里装不了这些程序，请先安装一个 Linux 环境。</string>
     <string name="runtime_install_title">安装 %1$s</string>
-    <string name="runtime_install_message">将在“%1$s”中运行下面的命令：</string>
+    <string name="runtime_install_message">下载或软件源出错时，AIDE+ 会自动修复并重试一次，必要时临时换用另一个镜像。将在“%1$s”中运行下面的命令：</string>
     <string name="runtime_install_run">在终端中运行</string>
     <string name="runtime_install_started">正在终端中安装，完成后重新运行项目即可。</string>
     <string name="runtime_install_failed">无法开始安装：%1$s</string>

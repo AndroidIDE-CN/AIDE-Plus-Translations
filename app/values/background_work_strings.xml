@@ -20,4 +20,10 @@
     <string name="background_agent_waiting_title">AI assistant needs you</string>
     <string name="background_agent_done_title">AI assistant finished</string>
     <string name="background_agent_failed_title">AI assistant stopped with an error</string>
+    <string name="background_install_title">AIDE+ stays open while you install and try the app</string>
+    <string name="background_stop_install">Stop keeping it open</string>
+    <string name="background_clone_title">Cloning %1$s</string>
+    <string name="background_clone_done">Clone finished: %1$s</string>
+    <string name="background_clone_failed">Clone failed: %1$s</string>
+    <string name="background_stop_clone">Stop cloning</string>
 </resources>

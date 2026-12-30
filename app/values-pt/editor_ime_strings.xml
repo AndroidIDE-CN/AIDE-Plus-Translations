@@ -2,4 +2,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="editor_ime_text_access_title">Partilhar texto e seleção com o teclado</string>
     <string name="editor_ime_text_access_summary">Permite que os teclados movam o cursor, selecionem texto e usem os botões selecionar tudo, cortar, copiar e colar. Desative se algum teclado se comportar mal no editor.</string>
+    <string name="editor_ime_no_suggestions_title">Desativar sugestões e correção automática do teclado</string>
+    <string name="editor_ime_no_suggestions_summary">Ative se as letras se repetirem ou as palavras mudarem ao escrever código. Alguns teclados passam então, no editor, a um esquema seguro ou apenas latino, sem área de transferência.</string>
 </resources>

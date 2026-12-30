@@ -62,9 +62,21 @@
         <item quantity="one">%1$d line copied</item>
         <item quantity="other">%1$d lines copied</item>
     </plurals>
-    <!-- 工具菜单“注入日志”：改由 ADRT 送回日志，旧版加进工程的 liblog 可以移除 -->
+    <!-- Tools menu “Inject logging”: adds the log tool (liblog) to the project, or sends the log back through ADRT -->
+    <string name="project_logging_inject">Add the log tool to the project</string>
+    <string name="project_logging_inject_summary">For apps you give to other people: the app records its own log, and its users can share it as a file. Works in debug and release builds.</string>
+    <string name="project_logging_update">Update the log tool in the project</string>
+    <string name="project_logging_update_summary">The liblog module in this project is from an earlier version or is incomplete. Files you changed are kept.</string>
+    <string name="project_logging_current">The log tool is already in the project</string>
+    <string name="project_logging_current_summary">Tap to see how your users share the log.</string>
+    <string name="project_logging_occupied">This project already has its own module named liblog, so the log tool cannot be added.</string>
+    <string name="project_logging_unsupported">The log tool can only be added to an Android module of a Gradle project (settings.gradle and build.gradle with an android block).</string>
+    <string name="project_logging_inject_message">These will be added or changed:\n%1$s\n\nThe app then records its log and crashes on the device. Nothing is sent anywhere until the user shares the file. You can remove it here at any time.</string>
+    <string name="project_logging_usage">Build and run the app again. Its users can share the log as a text file in these ways:\n\n• After a crash, tap “Share log file” on the crash page.\n• Long-press the app icon and choose “Share log” (Android 7.1 or later).\n• From your own button: io.github.zeroaicy.util.Log.share(context)</string>
+    <string name="project_logging_update_kept">These files were changed by you and were not updated:\n%1$s</string>
+    <string name="project_logging_inject_failed">Unable to add the log tool: %1$s</string>
     <string name="project_logging_message">Debug builds run from AIDE+ send their log to LogCat through ADRT. Nothing is added to the project, and release builds are not affected. Build and run again after turning it on.</string>
-    <string name="project_logging_old">This project still contains the liblog module added by an earlier version of this command. It keeps working; you can also remove it.</string>
+    <string name="project_logging_old">Removes the liblog module and its references. Files you changed or added are kept.</string>
     <string name="project_logging_enable">Enable and open LogCat</string>
     <string name="project_logging_open">Open LogCat</string>
     <string name="project_logging_remove">Remove liblog</string>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_icon_title">Ícone do aplicativo</string>
+    <string name="app_icon_old">Antigo</string>
+    <string name="app_icon_new">Novo</string>
+    <string name="app_icon_summary">Atual: %1$s</string>
+    <string name="app_icon_hint">Alguns launchers podem levar alguns segundos para atualizar o ícone, e a posição dele na tela inicial pode mudar.</string>
+    <string name="app_icon_switch_failed">Não foi possível trocar o ícone do aplicativo; ele foi mantido como estava.</string>
+    <string name="app_icon_reopen_title">Reabrir o AIDE+ para trocar o ícone?</string>
+    <string name="app_icon_reopen_message">O Android fecha as páginas abertas do aplicativo quando o ícone muda. Salve seus arquivos antes, ou deixe a troca para a próxima vez que iniciar o AIDE+.</string>
+    <string name="app_icon_reopen">Reabrir</string>
+    <string name="app_icon_later">Na próxima vez</string>
+</resources>

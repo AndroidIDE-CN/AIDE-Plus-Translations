@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="override_command">Methoden überschreiben…</string>
+    <string name="override_title_in">In %1$s überschreiben</string>
+    <string name="override_filter">Filtern</string>
+    <string name="override_write">Einfügen</string>
+    <string name="override_none">Hier gibt es nichts zu überschreiben, oder das Projekt wird noch analysiert</string>
+    <string name="override_none_java">Nichts zu überschreiben. Setze den Cursor auf eine leere Zeile in der Klasse, außerhalb der Methoden.</string>
+    <string name="override_no_class">Setze den Cursor in die Klasse, deren Methoden du überschreiben möchtest</string>
+    <string name="override_unfinished">Diese Klasse ist unvollständig. Ergänze zuerst die fehlenden Klammern.</string>
+    <string name="override_changed">Der Code hat sich geändert. Versuche es noch einmal.</string>
+</resources>

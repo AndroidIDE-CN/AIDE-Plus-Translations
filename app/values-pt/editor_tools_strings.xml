@@ -53,6 +53,7 @@
     <string name="et_lh_reason_delete">Antes da exclusão</string>
     <string name="et_lh_reason_restore">Restaurado</string>
     <string name="et_lh_reason_agent">Assistente de IA</string>
+    <string name="et_lh_reason_unsaved">Alterações não salvas</string>
     <string name="et_lh_today">Hoje</string>
     <string name="et_lh_yesterday">Ontem</string>
     <string name="et_lh_empty_title">Nenhuma versão ainda</string>
@@ -67,6 +68,7 @@
     <string name="et_lh_restored">Versão restaurada</string>
     <string name="et_lh_restore_failed">Não foi possível restaurar: %1$s</string>
     <string name="et_lh_read_failed">Esta versão está danificada ou foi removida.</string>
+    <string name="et_lh_not_backed_up">O arquivo não foi alterado: não foi possível salvar antes o conteúdo atual no histórico local. Libere espaço e tente novamente.</string>
     <string name="et_lh_identical">Igual ao arquivo atual</string>
     <string name="et_lh_diff_header">Versão de %1$s → arquivo atual</string>
     <string name="et_lh_diff_header_deleted">Versão de %1$s (o arquivo foi excluído)</string>

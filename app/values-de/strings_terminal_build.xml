@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="build_menu_default">Standard-Build</string>
+    <string name="build_menu_rebuild">Neu bauen und ausführen</string>
+    <string name="run_without_build">Nur Skripte geändert: Start ohne Build</string>
     <string name="build_menu_gradle">Gradle</string>
     <string name="build_menu_custom_more">Eigene Befehle…</string>
     <string name="build_menu_edit_commands">Build-Befehle bearbeiten…</string>
@@ -18,7 +20,7 @@
     <string name="build_no_project">Kein Projekt geöffnet</string>
     <string name="pref_build_commands_summary">sh-Befehle im Build-Bereich</string>
     <string name="build_gradle_command_title">Build per Gradle-Befehl</string>
-    <string name="build_gradle_command_summary">Der Build-Bereich (Build in der Schnellleiste oder lange auf Ausführen drücken) listet Gradle-Aufgaben und eigene sh-Befehle auf, gestartet im gewählten Container (Termux-Bootstrap, Linux-Distribution oder System-Shell)</string>
+    <string name="build_gradle_command_summary">Der Build-Bereich (Build in der Schnellleiste oder lange auf Ausführen drücken) listet Gradle-Aufgaben und eigene sh-Befehle auf, gestartet im gewählten Container (Linux-Distribution oder System-Shell)</string>
     <string name="build_variables_title">Umgebungsvariablen</string>
     <string name="build_variables_message">Werden vor jedem Build-Befehl exportiert, eine KEY=VALUE-Zeile pro Variable (z. B. JAVA_HOME, ANDROID_HOME, GRADLE_OPTS). Werte dürfen vorhandene Variablen wie $PATH verwenden.</string>
     <string name="build_variables_hint">JAVA_HOME=/usr/lib/jvm/java-17\nPATH=$JAVA_HOME/bin:$PATH</string>

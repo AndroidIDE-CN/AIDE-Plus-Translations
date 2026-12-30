@@ -39,7 +39,7 @@
     <string name="sn_discarded">Trecho incompleto descartado</string>
     <string name="sn_kept_last_valid">As alterações inválidas não foram guardadas</string>
     <string name="sn_help">Como funcionam os trechos</string>
-    <string name="sn_help_message">Escreva o atalho de um trecho no editor e escolha-o na lista de conclusão.\n\nNo código:\n$0 — onde o cursor fica no fim\n${1:nome} — insere “nome” e seleciona-o para o substituir\n$1 — um marcador vazio; o mesmo número repete o mesmo texto\n\\$ — um cifrão literal\n\nUm tabulador no início da linha é um nível de indentação (espaços se o editor indentar com espaços). As linhas a seguir à primeira mantêm a indentação da linha onde escreveu o atalho.</string>
+    <string name="sn_help_message">Escreva o atalho de um trecho no editor e escolha-o na lista de conclusão.\n\nNo código:\n$0 — onde o cursor fica no fim\n${1:nome} — insere “nome” e seleciona-o para o substituir\n$1 — um marcador vazio; o mesmo número repete o mesmo texto\n\\$ — um cifrão literal\n\nUm tabulador no início da linha é um nível de indentação (espaços se o editor indentar com espaços). As linhas a seguir à primeira mantêm a indentação da linha onde escreveu o atalho.\n\nReescrever depois de escrever (sufixos): a seguir a uma expressão, escreva um ponto e um sufixo e escolha-o. user.isActive().if passa a if (user.isActive()) { … }. Mais usados: if, else, for, fori, null, nn (não nulo), var, return, not, par. Em Java, Kotlin, JavaScript, TypeScript, Python, C/C++, Go, Rust, Lua e Dart.</string>
     <string name="sn_import">Importar JSON</string>
     <string name="sn_export">Exportar JSON</string>
     <string name="sn_reset">Restaurar predefinições</string>

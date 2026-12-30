@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pa_section">代码里用到的接口</string>
+    <string name="pa_note">由扫描插件包得出，包括它带的库；运行时才拼出的调用可能看不到。插件始终拥有 AIDE+ 的全部权限。</string>
+    <string name="pa_none">没有发现要说明的接口</string>
+    <string name="pa_unreadable">没能读出插件的代码</string>
+    <string name="pa_features">AIDE+ 功能：%1$s</string>
+    <string name="pa_templates">新建项目模板</string>
+    <string name="pa_settings">可以调整的设置</string>
+    <string name="pa_languages">由代码支持的语言</string>
+    <string name="pa_ai">调用你配置的 AI 模型</string>
+    <string name="pa_network">联网</string>
+    <string name="pa_process">在设备上运行程序</string>
+    <string name="pa_server">启动语言服务器程序</string>
+    <string name="pa_terminal">使用终端或控制台</string>
+    <string name="pa_files">写入或删除文件（可能只是它自己的数据）</string>
+    <string name="pa_code">加载其他代码或原生库</string>
+    <string name="pa_reflection">用反射访问内部接口</string>
+    <string name="pa_clipboard">使用剪贴板</string>
+    <string name="pa_apps">查看或安装应用</string>
+    <string name="pa_edit">提出对项目文件的修改</string>
+    <string name="pa_project">读取项目结构</string>
+    <string name="pa_build">参与构建</string>
+    <string name="pa_editor">编辑器操作、补全与高亮</string>
+    <string name="pa_preview">文件预览</string>
+    <string name="pa_actions">菜单操作与跳转</string>
+    <string name="pa_mcp">给 AI 助手与 MCP 用的工具</string>
+    <string name="pa_language">语言支持与反编译</string>
+    <string name="pa_content">项目模板与课程</string>
+    <string name="pa_unsafe">安全公告：%1$s</string>
+    <string name="pa_unsafe_row">有安全问题，点按查看</string>
+    <string name="pa_unsafe_title">“%1$s”%2$s 有安全问题</string>
+    <string name="pa_unsafe_fixed">%1$s 已经修复，请尽快更新。</string>
+    <string name="pa_unsafe_needs_host">%1$s 已经修复，但需要更新的 AIDE+。请先更新 AIDE+，或暂时停用这个插件。</string>
+    <string name="pa_unsafe_no_fix">还没有修好的版本，建议先停用这个插件。</string>
+    <string name="pa_unsafe_update">更新</string>
+    <string name="pa_unsafe_disable">停用</string>
+    <string name="pa_unsafe_later">稍后</string>
+</resources>

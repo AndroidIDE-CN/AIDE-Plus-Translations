@@ -18,6 +18,7 @@
     <string name="hp_search_directories">Pesquisar pastas neste diretório</string>
     <string name="hp_loading">A carregar pastas…</string>
     <string name="hp_open">Abrir</string>
+    <string name="hp_other_location">Outro local</string>
     <string name="hp_project_directory">Pasta de projeto · Pronta a abrir</string>
     <string name="hp_not_project">Não é uma pasta de projeto</string>
     <string name="hp_directory_error">Não foi possível ler esta pasta. Verifique o acesso ou escolha outra pasta.</string>
@@ -64,6 +65,8 @@
     <string name="hp_ext_table_desc">Pré-visualiza CSV e TSV como tabelas.</string>
     <string name="hp_ext_data_tree">Dados estruturados</string>
     <string name="hp_ext_data_tree_desc">Explora JSON, YAML, TOML e properties em árvore.</string>
+    <string name="hp_ext_proguard">Regras de redução</string>
+    <string name="hp_ext_proguard_desc">Ver e editar regras ProGuard e R8 em lista.</string>
     <string name="hp_ext_svg">Gráficos SVG</string>
     <string name="hp_ext_svg_desc">Pré-visualiza gráficos vetoriais escaláveis.</string>
     <string name="hp_ext_plist">Listas de propriedades</string>

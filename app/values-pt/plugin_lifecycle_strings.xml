@@ -8,11 +8,10 @@
     <string name="plh_banner_install">Instalar</string>
     <string name="plh_banner_enable">Ativar</string>
     <string name="plh_banner_downloading">Baixando o plugin %1$s…</string>
-    <string name="plh_catalog_loading">Carregando a lista oficial de plugins. Tente novamente daqui a pouco.</string>
     <string name="plh_plugin_enabled_toast">Plugin %1$s ativado</string>
     <string name="plh_settings_group">Plugins de linguagem</string>
-    <string name="plh_settings_hints_title">Sugerir plugins de linguagem</string>
-    <string name="plh_settings_hints_summary">Marcar na lista de projetos os que precisam de um plugin de linguagem e oferecer a instalação ao abrir um de seus arquivos</string>
+    <string name="plh_settings_hints_title">Sugerir plugins</string>
+    <string name="plh_settings_hints_summary">Marcar na lista de projetos os que precisam de um plugin e oferecer a instalação do plugin adequado ao abrir um projeto ou arquivo desse tipo</string>
     <string name="plh_templates_provided">De plugins</string>
     <string name="plh_template_source">Plugin %1$s</string>
     <string name="plh_uninstall_title">Desinstalar %1$s?</string>
@@ -49,4 +48,6 @@
     <string name="plh_tool_forget">Excluir registro</string>
     <string name="plh_tool_remove_run">Remover</string>
     <string name="plh_tool_env_missing">O ambiente de terminal %1$s não existe mais</string>
+    <string name="plh_compiling">Compilando o plugin, isso pode levar alguns segundos…</string>
+    <string name="plh_compile_failed">Não foi possível compilar o código do plugin: %1$s</string>
 </resources>

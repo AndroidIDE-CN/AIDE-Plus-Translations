@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="scope_main">Hauptcode %1$d</string>
+    <string name="scope_unit">Tests %1$d</string>
+    <string name="scope_all">Alle %1$d</string>
+    <string name="scope_run">Dieser Lauf %1$d</string>
+    <string name="scope_modules">Alle Module</string>
+    <string name="scope_find_module">Modul suchen</string>
+    <string name="scope_notify">Hauptcode %1$d · Tests %2$d</string>
+    <string name="scope_file">%1$s · %2$s</string>
+    <string name="scope_copy_all">Alle Module und Quellen kopieren</string>
+    <string name="scope_module_test">Tests in %1$s ausführen</string>
+    <string name="scope_module_failed">Kompilierung von %1$s fehlgeschlagen</string>
+    <string name="scope_module_title">Modul · %1$s</string>
+    <string name="scope_choose">Modul wählen oder alle ausführen</string>
+    <string name="scope_summary">Module: %1$d · Vorbereitung fehlgeschlagen: %2$d · Fehlgeschlagene Tests: %3$d</string>
+    <string name="scope_prepare_error">%1$s konnte nicht ausgeführt werden</string>
+    <string name="scope_test_file">%1$s / test · %2$s</string>
+</resources>

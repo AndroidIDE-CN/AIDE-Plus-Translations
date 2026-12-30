@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pa_section">Vom Code genutzte Schnittstellen</string>
+    <string name="pa_note">Durch Prüfen des Pakets samt seiner Bibliotheken ermittelt. Erst zur Laufzeit gebildete Aufrufe können fehlen. Ein Plugin hat immer alle Rechte von AIDE+.</string>
+    <string name="pa_none">Keine nennenswerten Schnittstellen gefunden</string>
+    <string name="pa_unreadable">Der Code konnte nicht gelesen werden</string>
+    <string name="pa_features">AIDE+-Funktionen: %1$s</string>
+    <string name="pa_templates">Projektvorlagen</string>
+    <string name="pa_settings">Einstellungen</string>
+    <string name="pa_languages">Vom Code unterstützte Sprachen</string>
+    <string name="pa_ai">Dein eingerichtetes KI-Modell nutzen</string>
+    <string name="pa_network">Auf das Netzwerk zugreifen</string>
+    <string name="pa_process">Programme auf dem Gerät ausführen</string>
+    <string name="pa_server">Einen Sprachserver starten</string>
+    <string name="pa_terminal">Terminal oder Konsole nutzen</string>
+    <string name="pa_files">Dateien schreiben oder löschen (evtl. nur eigene Daten)</string>
+    <string name="pa_code">Weiteren Code oder native Bibliotheken laden</string>
+    <string name="pa_reflection">Interne Schnittstellen per Reflection nutzen</string>
+    <string name="pa_clipboard">Zwischenablage nutzen</string>
+    <string name="pa_apps">Apps anzeigen oder installieren</string>
+    <string name="pa_edit">Änderungen an Projektdateien vorschlagen</string>
+    <string name="pa_project">Projektstruktur lesen</string>
+    <string name="pa_build">am Build mitwirken</string>
+    <string name="pa_editor">Editoraktionen, Vervollständigung und Hervorhebung</string>
+    <string name="pa_preview">Dateivorschau</string>
+    <string name="pa_actions">Menüaktionen und Navigation</string>
+    <string name="pa_mcp">Werkzeuge für KI-Assistent und MCP</string>
+    <string name="pa_language">Sprachunterstützung und Decompiler</string>
+    <string name="pa_content">Projektvorlagen und Kurse</string>
+    <string name="pa_unsafe">Sicherheitshinweis: %1$s</string>
+    <string name="pa_unsafe_row">Sicherheitsproblem, für Details tippen</string>
+    <string name="pa_unsafe_title">%1$s %2$s hat ein Sicherheitsproblem</string>
+    <string name="pa_unsafe_fixed">Version %1$s behebt das. Bitte bald aktualisieren.</string>
+    <string name="pa_unsafe_needs_host">Version %1$s behebt das, braucht aber ein neueres AIDE+. Aktualisiere zuerst AIDE+ oder deaktiviere das Plugin vorerst.</string>
+    <string name="pa_unsafe_no_fix">Es gibt noch keine korrigierte Version. Deaktiviere das Plugin bis dahin.</string>
+    <string name="pa_unsafe_update">Aktualisieren</string>
+    <string name="pa_unsafe_disable">Deaktivieren</string>
+    <string name="pa_unsafe_later">Später</string>
+</resources>

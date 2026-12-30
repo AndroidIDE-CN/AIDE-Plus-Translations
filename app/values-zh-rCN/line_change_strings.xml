@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="line_change_command">改过的地方…</string>
+    <string name="line_change_title">改动 %1$d / %2$d</string>
+    <string name="line_change_added">这几行是新加的。</string>
+    <string name="line_change_none">这个文件没有改动</string>
+    <string name="line_change_unavailable">取不到原来的内容</string>
+    <string name="line_change_revert">还原</string>
+    <string name="line_change_next">下一处改动</string>
+    <string name="line_change_previous">上一处改动</string>
+</resources>

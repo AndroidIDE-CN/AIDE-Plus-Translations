@@ -18,6 +18,7 @@
     <string name="hp_search_directories">Ordner hier suchen</string>
     <string name="hp_loading">Ordner werden geladen…</string>
     <string name="hp_open">Öffnen</string>
+    <string name="hp_other_location">Anderer Ort</string>
     <string name="hp_project_directory">Projektordner · Bereit zum Öffnen</string>
     <string name="hp_not_project">Kein Projektordner</string>
     <string name="hp_directory_error">Ordner nicht lesbar. Speicherzugriff prüfen oder anderen Ordner wählen.</string>
@@ -64,6 +65,8 @@
     <string name="hp_ext_table_desc">CSV und TSV als Tabellen anzeigen.</string>
     <string name="hp_ext_data_tree">Strukturierte Daten</string>
     <string name="hp_ext_data_tree_desc">JSON, YAML, TOML und properties als Baum durchsuchen.</string>
+    <string name="hp_ext_proguard">Shrinker-Regeln</string>
+    <string name="hp_ext_proguard_desc">ProGuard- und R8-Regeln als Liste ansehen und bearbeiten.</string>
     <string name="hp_ext_svg">SVG-Grafiken</string>
     <string name="hp_ext_svg_desc">Skalierbare Vektorgrafiken anzeigen.</string>
     <string name="hp_ext_plist">Eigenschaftslisten</string>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="lsp_status_flutter_sdk_missing">O Flutter ainda não baixou o seu próprio SDK do Dart, por isso o servidor de linguagem do Dart não inicia. Execute uma vez flutter --version no terminal e depois reinicie o servidor de linguagem.</string>
+    <string name="lsp_rename_unsupported">O servidor de linguagem deste arquivo não consegue mudar o nome de símbolos.</string>
+</resources>

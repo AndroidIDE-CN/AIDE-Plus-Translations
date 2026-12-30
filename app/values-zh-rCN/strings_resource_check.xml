@@ -33,4 +33,7 @@
     <string name="rc_invalid_public_id">资源 ID“%1$s”不合法，应形如 0x7f010000。</string>
     <string name="rc_ignored_in_public_group">&lt;public-group> 里的 &lt;public> 不能写 %1$s 属性。</string>
     <string name="rc_invalid_resource_type">&lt;%2$s> 的资源类型“%1$s”不合法。</string>
+    <string name="rc_binding_unknown_name">“%1$s”不是这个布局里声明的变量、导入的类或控件。</string>
+    <string name="rc_binding_unknown_member">“%2$s”里没有“%1$s”。</string>
+    <string name="rc_binding_unknown_class">没有“%1$s”这个类。</string>
 </resources>

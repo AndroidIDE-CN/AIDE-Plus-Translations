@@ -25,6 +25,7 @@
     <string name="java_fix_remove_final">Remover \'final\' de \'%1$s\'</string>
     <string name="java_fix_make_static">Tornar \'%1$s\' estático</string>
     <string name="java_fix_remove_private">Remover \'private\' de \'%1$s\'</string>
+    <string name="java_fix_widen_visibility">Tornar \'%1$s\' %2$s</string>
     <string name="java_fix_remove_cast">Remover a conversão desnecessária</string>
     <string name="java_fix_add_cases">Adicionar os casos ausentes</string>
     <string name="java_fix_add_default">Adicionar um ramo \'default\'</string>
@@ -36,4 +37,6 @@
     <string name="java_fix_remove_declaration">Remover \'%1$s\'</string>
     <string name="java_fix_remove_unreachable">Remover o código inalcançável</string>
     <string name="java_fix_add_serial_version">Adicionar \'serialVersionUID\'</string>
+    <string name="java_fix_add_permits">Adicionar \'%1$s\' aos subtipos permitidos de \'%2$s\'</string>
+    <string name="java_fix_add_supertype">Tornar \'%1$s\' um subtipo de \'%2$s\'</string>
 </resources>

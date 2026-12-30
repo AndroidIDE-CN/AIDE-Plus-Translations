@@ -62,9 +62,21 @@
         <item quantity="one">%1$d linha copiada</item>
         <item quantity="other">%1$d linhas copiadas</item>
     </plurals>
-    <!-- 工具菜单“注入日志”：改由 ADRT 送回日志，旧版加进工程的 liblog 可以移除 -->
+    <!-- Menu “Injetar registo”: adiciona a ferramenta de registo (liblog) ou envia o registo através do ADRT -->
+    <string name="project_logging_inject">Adicionar a ferramenta de registo ao projeto</string>
+    <string name="project_logging_inject_summary">Para aplicações que entrega a outras pessoas: a aplicação grava o próprio registo e quem a usa pode partilhá-lo como ficheiro. Funciona em debug e release.</string>
+    <string name="project_logging_update">Atualizar a ferramenta de registo do projeto</string>
+    <string name="project_logging_update_summary">O módulo liblog deste projeto é antigo ou está incompleto. Os ficheiros que alterou são mantidos.</string>
+    <string name="project_logging_current">A ferramenta de registo já está no projeto</string>
+    <string name="project_logging_current_summary">Toque para ver como os utilizadores partilham o registo.</string>
+    <string name="project_logging_occupied">Este projeto já tem um módulo próprio chamado liblog, por isso não é possível adicionar a ferramenta de registo.</string>
+    <string name="project_logging_unsupported">A ferramenta de registo só pode ser adicionada a um módulo Android de um projeto Gradle (settings.gradle e build.gradle com um bloco android).</string>
+    <string name="project_logging_inject_message">Será adicionado ou alterado:\n%1$s\n\nDepois disso, a aplicação grava o registo e as falhas no dispositivo. Nada é enviado até o utilizador partilhar o ficheiro. Pode removê-la aqui a qualquer momento.</string>
+    <string name="project_logging_usage">Compile e execute novamente a aplicação. Os utilizadores podem partilhar o registo como ficheiro de texto destas formas:\n\n• Depois de uma falha, tocar em “Share log file” na página da falha.\n• Manter premido o ícone da aplicação e escolher “Share log” (Android 7.1 ou posterior).\n• Num botão seu: io.github.zeroaicy.util.Log.share(context)</string>
+    <string name="project_logging_update_kept">Estes ficheiros foram alterados por si e não foram atualizados:\n%1$s</string>
+    <string name="project_logging_inject_failed">Não foi possível adicionar a ferramenta de registo: %1$s</string>
     <string name="project_logging_message">As compilações de depuração executadas a partir do AIDE+ enviam o registo para o LogCat através do ADRT. Nada é adicionado ao projeto e as compilações release não são afetadas. Depois de ativar, compile e execute novamente.</string>
-    <string name="project_logging_old">Este projeto ainda contém o módulo liblog adicionado por uma versão anterior deste comando. Continua a funcionar e pode ser removido.</string>
+    <string name="project_logging_old">Remove o módulo liblog e as referências a ele. Os ficheiros que alterou ou adicionou são mantidos.</string>
     <string name="project_logging_enable">Ativar e abrir o LogCat</string>
     <string name="project_logging_open">Abrir o LogCat</string>
     <string name="project_logging_remove">Remover liblog</string>

@@ -45,4 +45,6 @@
         <item quantity="one">+%d outra sobrecarga</item>
         <item quantity="other">+%d outras sobrecargas</item>
     </plurals>
+    <string name="textmate_js_html_summary">Utilizar o realce de sintaxe TextMate para arquivos .js e .html de projetos normais: JavaScript moderno e também scripts e estilos dentro de HTML. Nos projetos de script mantém-se como antes. Se o TextMate estiver desativado, falhar ou exceder o tempo, o realce original colore o arquivo como antes. Reabra o arquivo após alterar esta opção.</string>
+    <string name="format_xml_invalid">Erro de XML perto da linha %1$d. O arquivo não foi alterado.</string>
 </resources>

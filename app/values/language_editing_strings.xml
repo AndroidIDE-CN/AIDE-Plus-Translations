@@ -14,9 +14,9 @@
     <string name="format_external_failed_title">%1$s could not format this file</string>
     <string name="format_external_exit_code">It exited with code %1$d without printing anything.</string>
     <string name="format_external_missing_title">Install %1$s?</string>
-    <string name="format_external_missing_message">%1$s was not found in the terminal environment “%2$s”. These commands install it there:</string>
+    <string name="format_external_missing_message">%1$s was not found in the terminal environment “%2$s”. If a download or package source fails, AIDE+ repairs it and tries once more, temporarily through another mirror if needed. These commands install it there:</string>
     <string name="format_external_missing_no_steps">%1$s was not found in the terminal environment “%2$s”, and there are no install steps for this kind of environment. Install it in the terminal yourself, then format again.</string>
-    <string name="format_external_no_environment">%1$s runs in a terminal environment. Set up a Termux or Linux environment in the terminal first, then format again.</string>
+    <string name="format_external_no_environment">%1$s runs in a terminal environment. Set up a Linux environment in the terminal first, then format again.</string>
     <string name="editor_lsp_no_implementation">This language server cannot find implementations</string>
     <string name="editor_lsp_no_documentation">This language server has no documentation for this file</string>
     <string name="editor_lsp_documentation_empty">No documentation here</string>

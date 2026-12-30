@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pi_permission">Acesso do plugin à IA</string>
+    <string name="pi_send">%1$s quer enviar conteúdo para %2$s. Isso consome a sua cota do modelo e pode gerar custos. “Só desta vez” vale para esta execução; após um minuto sem solicitações, pergunta de novo.</string>
+    <string name="pi_once">Só desta vez</string>
+    <string name="pi_always">Permitir sempre</string>
+    <string name="pi_deny">Não permitir</string>
+    <string name="pi_revoke">Revogar acesso à IA</string>
+    <string name="pi_review">Revisar alterações</string>
+    <string name="pi_apply">Aplicar</string>
+    <string name="pi_move">Mudar o nome</string>
+    <string name="pi_create">Criar</string>
+    <string name="pi_edit">Alterar</string>
+    <string name="pi_delete">Excluir</string>
+    <string name="pi_line">Linha %1$d: %2$s</string>
+    <string name="pi_notes">Avisos: %1$d</string>
+    <string name="pi_git">Criar um commit Git só com as mudanças de nome</string>
+    <string name="pi_git_details">O commit local inclui apenas as mudanças de nome abaixo, com o conteúdo original. As edições ficam de fora. Não haverá envio remoto.</string>
+    <string name="pi_failed">Não foi possível aplicar as alterações. Verifique os arquivos não salvos e o estado do Git.</string>
+    <string name="pi_restore">Não foi possível restaurar alguns arquivos. Verifique o histórico local.</string>
+    <string name="pi_skipped">Alterações após a pré-visualização: %1$d ignoradas. Primeira: %2$s</string>
+    <string name="pi_diff_error">Não foi possível mostrar as diferenças.</string>
+</resources>

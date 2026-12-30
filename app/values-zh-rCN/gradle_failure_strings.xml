@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="gradle_failure_title">构建失败的原因</string>
+    <string name="gradle_failure_open_environment">终端环境</string>
+    <string name="gradle_failure_google_services">项目用了 Firebase，它的配置文件 google-services.json 一般不放进仓库。在 Firebase 网站上给这个应用新建一个项目，下载后放到应用模块的目录里。</string>
+    <string name="gradle_failure_properties">缺少文件：\n%1$s\n\n这种文件多半写着签名或密钥，作者不放进仓库。看项目的说明里要写哪几项，自己建一个。</string>
+    <string name="gradle_failure_keystore">缺少签名用的密钥：\n%1$s\n\n作者一般不把它放进仓库。自己建一个密钥，把模块的 signingConfigs 改成用它，或者构建 debug 版。</string>
+    <string name="gradle_failure_sdk">Gradle 找不到 Android SDK。在“终端环境”里点开构建用的环境的菜单，选“%1$s”。</string>
+    <string name="gradle_failure_licenses">有的 Android SDK 组件还没有同意许可。在“终端环境”里点开构建用的环境的菜单，选“%1$s”。</string>
+    <string name="gradle_failure_aapt2">Gradle 下载的 aapt2 在手机上运行不了。在“终端环境”里点开构建用的环境的菜单，选“%1$s”，改用 AIDE+ 自带的。</string>
+    <string name="gradle_failure_jdk">这个环境里的 JDK 版本不适合这个项目，完整的输出里写着要哪个版本。“终端环境”里的“%1$s”会装 JDK 17；要别的版本时，在终端里装好，再在构建的环境变量里设 JAVA_HOME。</string>
+    <string name="gradle_failure_killed">构建途中 Gradle 被关掉了，多半是手机内存不够。关掉别的应用再试，或在 gradle.properties 里把 org.gradle.jvmargs 的 -Xmx 改小，并加上 org.gradle.workers.max=1。</string>
+    <string name="gradle_failure_heap">给 Gradle 的内存不够。在 gradle.properties 里把 org.gradle.jvmargs 的 -Xmx 改大，如 -Xmx2g。</string>
+    <string name="gradle_failure_network">有的依赖下载不下来。看看能不能上网；要用代理时，在构建环境的 ~/.gradle/gradle.properties 里写 systemProp.https.proxyHost 与 systemProp.https.proxyPort。</string>
+</resources>

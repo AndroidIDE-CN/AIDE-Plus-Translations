@@ -10,6 +10,7 @@
     <string name="kb_name_files_delete">文件 - 删除</string>
     <string name="kb_name_files_context_menu">文件 - 打开上下文菜单</string>
     <string name="kb_name_files_rename">文件 - 重命名</string>
+    <string name="kb_name_find_action">查找操作</string>
     <string name="kb_name_find_extended_usages">查找扩展用法</string>
     <string name="kb_name_go_back">后退</string>
     <string name="kb_name_go_forward">前进</string>
